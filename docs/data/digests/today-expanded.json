@@ -2,42 +2,88 @@
   "id": "2026-12-01-expanded",
   "date": "2026-12-01",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-01T03:00:32.224619",
+  "generatedAt": "2026-12-01T12:30:31.865866",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-01T03:00:32",
+  "updatedAt": "2026-12-01T12:30:31",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "French ex-President Sarkozy convicted of criminal conspiracy in appeal over Libyan campaign funding",
-          "summary": "The Paris Court of Appeals upheld former French president Nicolas Sarkozy’s criminal-conspiracy conviction over efforts to obtain Libyan funding for his 2007 election campaign. Al Jazeera, the BBC and The Washington Times report that his appeal failed, with Al Jazeera describing the sentence as five years.",
+          "title": "Judge Steps In Days Before Fort Hood Terrorist Faces Firing Squad",
+          "summary": "A federal judge in Kansas has stayed Nidal Hasan's execution, which had been scheduled for December 3 by firing squad. The pause allows Hasan to pursue a habeas corpus petition alleging unlawful command influence in the approval of his execution.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
-              "excerpt": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0d7d7986-1796046201.jpg?resize=1920%2C1440",
-              "imageAlt": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+              "headline": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+              "excerpt": "Hasan plans to file a habeas corpus petition, citing 'unlawful command influence' in the approval of his execution.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dfcb8-1796078776.jpg?resize=1920%2C1440",
+              "imageAlt": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
               "bias": "Lean Left",
               "alignment": "Lean Left",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.breitbart.com/2nd-amendment/2026/11/30/judge-approves-stay-execution-fort-hood-attacker-nidal-hasan/",
+              "source": "Breitbart",
+              "headline": "Judge Approves Stay of Execution for Fort Hood Attacker Nidal Hasan",
+              "excerpt": "U.S. District Judge Tony Mattivi, a President Donald Trump appointee, granted a stay of execution to Fort Hood attacker Nidal Hasan Monday. The post Judge Approves Stay of Execution for Fort Hood Attacker Nidal Hasan appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/11/Nidal-Hasan-640x335.jpg",
+              "imageAlt": "Judge Approves Stay of Execution for Fort Hood Attacker Nidal Hasan",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/judge-steps-in-days-before-fort-hood-terrorist-faces-firing-squad",
+              "source": "Daily Wire",
+              "headline": "Judge Steps In Days Before Fort Hood Terrorist Faces Firing Squad",
+              "excerpt": "A federal judge in Kansas issued an order on Monday granting a stay of execution for Fort Hood shooter Nidal Hasan, pausing his scheduled December 3 death by firing squad. Judge Anthony Mattivi, a Trump appointee confirmed during the president’s second term, granted the stay so Hasan can file a petition for a writ of ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2019/09/nidal_hasan.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Judge Steps In Days Before Fort Hood Terrorist Faces Firing Squad",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0dfcb8-1796078776.jpg?resize=1920%2C1440",
+          "imageAlt": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "French runners arrested for trespassing on Chile’s 600-year-old ‘Giant of Tarapaca’ archaeological site",
+          "summary": "Chilean authorities arrested 14 French athletes accused of entering the protected Atacama Giant geoglyph site while taking part in a desert race. The prehistoric human-shaped artwork is believed to be between 600 and 1,000 years old.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
-              "excerpt": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
-              "imageAlt": "Court rejects Sarkozy appeal in Libya campaign financing case",
+              "headline": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+              "excerpt": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+              "imageAlt": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -46,37 +92,102 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/nov/30/nicolas-sarkozy-loses-appeal-criminal-conspiracy-conviction-libyan/",
-              "source": "Washington Times",
-              "headline": "French ex-President Sarkozy convicted of criminal conspiracy in appeal over Libyan campaign funding",
-              "excerpt": "The Paris Court of Appeals on Monday upheld former French President Nicolas Sarkozy's criminal conspiracy conviction over efforts to secure Libyan funding for his 2007 presidential campaign.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/11/30/France_Sarkozy_12439_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "French ex-President Sarkozy convicted of criminal conspiracy in appeal over Libyan campaign funding",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
+              "url": "https://www.foxnews.com/world/chile-arrests-14-french-athletes-accused-desecrating-protected-archaeological-site",
+              "source": "Fox News",
+              "headline": "Chile arrests 14 French athletes accused of desecrating protected archaeological site",
+              "excerpt": "French athletes from Shinzo Paris were arrested in Chile's Atacama Desert after footage allegedly showed them at the Atacama Giant geoglyph site.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/aerial-view-giant-of-atacama.jpg?ve=1&tl=1",
+              "imageAlt": "Chile arrests 14 French athletes accused of desecrating protected archaeological site",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
               "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
               "confidence": "medium",
               "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department); article-text lowers reliability: (rumours|unverified|alleged without evidence|speculation|conspiracy)",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://nypost.com/2026/11/30/world-news/14-french-runners-arrested-for-trespassing-chiles-600-year-old-giant-of-tarapaca-artwork/",
+              "source": "New York Post",
+              "headline": "French runners arrested for trespassing on Chile’s 600-year-old ‘Giant of Tarapaca’ archaeological site",
+              "excerpt": "The 14 runners were detained Saturday night for allegedly entering the hill of the prehistoric human-shaped \"Giant of Tarapacá\" artwork while taking part in a race in the Atacama Desert.",
+              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2F2026-shows-group-french-athletes-150415097.jpg?w%3D1024",
+              "imageAlt": "French runners arrested for trespassing on Chile’s 600-year-old ‘Giant of Tarapaca’ archaeological site",
+              "outlet": "New York Post",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0d7d7986-1796046201.jpg?resize=1920%2C1440",
-          "imageAlt": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+          "imageAlt": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "summary": "Estonia has closed all five road and pedestrian border crossings with Russia for at least six months, citing national security concerns. The shutdown removes one of the few remaining land routes for Russians and creates difficulties for families affected by the closure.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Estonia shuts its border with Russia",
+              "excerpt": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796091771.jpg?resize=1618%2C1080&quality=80",
+              "imageAlt": "Estonia shuts its border with Russia",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+              "excerpt": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+              "imageAlt": "Estonia's border shutdown with Russia poses dilemma for families",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796091771.jpg?resize=1618%2C1080&quality=80",
+          "imageAlt": "Estonia shuts its border with Russia",
           "imageCredit": "Al Jazeera"
         },
         {
           "title": "Pregnant Inmate Escapes Police Custody During Burger Stop",
-          "summary": "Rebecca Taylor, a 26-year-old pregnant inmate, escaped in New Mexico while being transported back from a prenatal appointment after officers stopped at Whataburger. New Mexico State Police recaptured her in Albuquerque after a four-day manhunt, according to the linked BBC, Daily Wire and Fox News reports.",
+          "summary": "Rebecca Taylor, a 26-year-old pregnant inmate in New Mexico, escaped while returning from a prenatal appointment after her escorts stopped at a Whataburger. She took a police vehicle during the escape but was later recaptured.",
           "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
@@ -114,14 +225,136 @@
               "reliability": "high",
               "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
+          "imageAlt": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "PHOTOS — South Africa: Hippo Attacks, Kills Tourist Returning to Hotel with Her Husband",
+          "summary": "A 42-year-old Russian tourist was killed by a hippopotamus in St. Lucia, South Africa, late Saturday, according to officials. Her husband witnessed the attack but was unharmed.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Russian tourist killed in South Africa hippo attack",
+              "excerpt": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
+              "imageAlt": "Russian tourist killed in South Africa hippo attack",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.foxnews.com/us/new-mexico-state-police-nab-pregnant-inmate-run-days-allegedly-hijacking-corrections-vehicle",
+              "url": "https://www.breitbart.com/africa/2026/11/30/photos-south-africa-hippo-attacks-kills-tourist-returning-to-hotel-with-her-husband/",
+              "source": "Breitbart",
+              "headline": "PHOTOS — South Africa: Hippo Attacks, Kills Tourist Returning to Hotel with Her Husband",
+              "excerpt": "Officials said a 42-year-old Russian tourist was killed by a hippopotamus in St. Lucia, South Africa, late Saturday. The post PHOTOS — South Africa: Hippo Attacks, Kills Tourist Returning to Hotel with Her Husband appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/11/GettyImages-144860840-640x335.png",
+              "imageAlt": "PHOTOS — South Africa: Hippo Attacks, Kills Tourist Returning to Hotel with Her Husband",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
+          "imageAlt": "Russian tourist killed in South Africa hippo attack",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Judge grants execution delay for convicted Fort Hood shooter Nidal Hasan",
+          "summary": "A federal judge has delayed Nidal Hasan's planned December 3 execution by firing squad for at least six months. Hasan was convicted of killing 13 unarmed soldiers and injuring dozens of others in the 2009 Fort Hood attack.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
+              "excerpt": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+              "imageAlt": "US judge pauses planned firing squad execution of Fort Hood attacker",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/nov/30/judge-grants-execution-delay-convicted-fort-hood-shooter-nidal-hasan/",
+              "source": "Washington Times",
+              "headline": "Judge grants execution delay for convicted Fort Hood shooter Nidal Hasan",
+              "excerpt": "A federal judge on Monday paused for at least six months the firing squad execution of the former Army soldier convicted of killing 13 people at Fort Hood, Texas, in 2009.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/10/06/Fort_Hood_Shooting_Execution_What_To_Know_49146_s1440x1007.jpg?65d58495be95ab1847b414201aaea3f3c7c9cf8e",
+              "imageAlt": "Judge grants execution delay for convicted Fort Hood shooter Nidal Hasan",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+          "imageAlt": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Newly Elected Dem Admits What She Kept From Voters Until After Election Day",
+          "summary": "Georgia's incoming agriculture commissioner, Katherine Juhan-Arnold, acknowledged delaying campaign finance reports until after the election so voters could not scrutinise her finances during the campaign. The Democrat defeated Republican incumbent Tyler Harper in November and is set to oversee the state's agricultural industry.",
+          "links": [
+            {
+              "url": "https://www.dailywire.com/news/newly-elected-dem-admits-what-she-kept-from-voters-until-after-election-day",
+              "source": "Daily Wire",
+              "headline": "Newly Elected Dem Admits What She Kept From Voters Until After Election Day",
+              "excerpt": "Georgia’s incoming agriculture commissioner acknowledged that she deliberately delayed filing campaign finance reports because she did not want the public scrutinizing her finances during the campaign, adding to questions about her qualifications to oversee the state’s $91 billion agricultural industry. Katherine Juhan-Arnold, a Democrat who defeated Republican incumbent Tyler Harper in November’s statewide blue wave, ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/11/Untitled-Design-39.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Newly Elected Dem Admits What She Kept From Voters Until After Election Day",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.foxnews.com/media/incoming-georgia-agriculture-chief-boasts-hiding-finances-during-election-campaign-strategy",
               "source": "Fox News",
-              "headline": "New Mexico State Police nab pregnant inmate on the run for days after allegedly hijacking corrections vehicle",
-              "excerpt": "New Mexico State Police captured pregnant inmate Rebecca Taylor in Albuquerque after a four-day manhunt sparked by her Whataburger transport escape.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/new-mexico-police.jpg?ve=1&tl=1",
-              "imageAlt": "New Mexico State Police nab pregnant inmate on the run for days after allegedly hijacking corrections vehicle",
+              "headline": "Incoming Georgia agriculture chief boasts of hiding finances during election as campaign 'strategy'",
+              "excerpt": "Katherine Juhan-Arnold admits she delayed campaign finance reports until after the election, saying strategy kept voters from scrutinizing her finances.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/georgia-agriculture-commissioner-elect-1.png?ve=1&tl=1",
+              "imageAlt": "Incoming Georgia agriculture chief boasts of hiding finances during election as campaign 'strategy'",
               "outlet": "Fox News",
               "sourceBias": "Right",
               "sourceReliability": "medium",
@@ -135,239 +368,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
-          "imageAlt": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-          "imageCredit": "BBC"
-        },
-        {
-          "title": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-          "summary": "India’s government has tabled a revised bill to expand parliament and redraw the country’s electoral map. The proposal would increase the number of seats by 50 percent and reserve seats for women, according to Al Jazeera and the BBC.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-              "excerpt": "The government of India's Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d7f8743e28-1796046727.jpg?resize=1200%2C630",
-              "imageAlt": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Modi revives bill to dramatically redraw India's political map",
-              "excerpt": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
-              "imageAlt": "Modi revives bill to dramatically redraw India's political map",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d7f8743e28-1796046727.jpg?resize=1200%2C630",
-          "imageAlt": "Modi gov’t advances bid to expand India’s parliament, set quota for women",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "EU lawmaker found guilty of glorifying terrorism after celebrating terrorist who killed 26 Israelis in 1972",
-          "summary": "A Paris court found French member of the European Parliament Rima Hassan guilty of glorifying terrorism over a social-media post concerning a 1972 airport attack in Israel. Al Jazeera reports that she received a six-month suspended prison sentence, while the Washington Examiner says the case involved her quoting an attacker identified in its headline as having killed 26 Israelis.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-              "excerpt": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=1920%2C1440",
-              "imageAlt": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/news/world/4817431/eu-lawmaker-rima-hassan-found-guilty-glorifying-terrorism/",
-              "source": "Washington Examiner",
-              "headline": "EU lawmaker found guilty of glorifying terrorism after celebrating terrorist who killed 26 Israelis in 1972",
-              "excerpt": "A French member of the European Parliament has been found guilty of glorifying terrorism after quoting the words of a terrorist who killed over a dozen people in a 1972 attack. A Paris court found Rima Hassan — a member of the left-wing La France Insoumise — guilty of “showing public support for an act […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP25280477200115.jpg?w=1024",
-              "imageAlt": "EU lawmaker found guilty of glorifying terrorism after celebrating terrorist who killed 26 Israelis in 1972",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0da00d9ef1-1796055053.jpg?resize=1920%2C1440",
-          "imageAlt": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Estonia prepares to close Russian border crossings, deepening rift",
-          "summary": "Estonia is preparing to close its border crossings with Russia, citing national-security concerns. Al Jazeera and The Washington Times link the decision to allegations of a Moscow-led sabotage attempt, with the closure reported as taking effect Tuesday.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Estonia prepares to close Russian border crossings, deepening rift",
-              "excerpt": "Estonia says move deemed crucial for national security after an alleged Moscow-led sabotage attempt.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0d91d888d6-1796051416.jpg?resize=1920%2C1440",
-              "imageAlt": "Estonia prepares to close Russian border crossings, deepening rift",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/nov/30/estonia-shuts-russian-border-sabotage-allegations/",
-              "source": "Washington Times",
-              "headline": "Estonia shuts Russian border over sabotage allegations",
-              "excerpt": "Estonia, a former member of the Soviet Union, will close its border with Russia Tuesday over an alleged sabotage plot.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2025/10/12/Estonia_Russia_46326_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Estonia shuts Russian border over sabotage allegations",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0d91d888d6-1796051416.jpg?resize=1920%2C1440",
-          "imageAlt": "Estonia prepares to close Russian border crossings, deepening rift",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-          "summary": "U.S. forces destroyed an Iranian Islamic Revolutionary Guard Corps sea drone that officials said was attempting to lay mines in the Strait of Hormuz on Sunday. Breitbart and The Washington Times report that the strike stopped the vessel in the strategically important shipping route.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/politics/2026/11/29/u-s-destroys-irgc-sea-drone-attempting-mines-strait-hormuz/",
-              "source": "Breitbart",
-              "headline": "U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-              "excerpt": "U.S. forces destroyed an Iranian Islamic Revolutionary Guard Corps sea drone attempting to lay mines in the Strait of Hormuz on Sunday, thwarting Tehran’s latest attempt to disrupt international shipping through the strategic waterway. The post U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz appeared first on <a rel=\"nofollow\" h",
-              "imageUrl": "https://media.breitbart.com/media/2026/11/merchant-vessels-Strait-of-Hormuz-Iran-November24-2026-gettyimages-640x335.jpg",
-              "imageAlt": "U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/nov/30/us-forces-destroy-iranian-mine-laying-vessel-strait-hormuz/",
-              "source": "Washington Times",
-              "headline": "U.S. forces destroy Iranian mine-laying vessel in the Strait of Hormuz",
-              "excerpt": "U.S. forces on Sunday struck an Iranian sea drone as it was trying to lay mines in the Strait of Hormuz, officials said.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/11/05/Iran_Strait_of_Hormuz_585_1_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "U.S. forces destroy Iranian mine-laying vessel in the Strait of Hormuz",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/11/merchant-vessels-Strait-of-Hormuz-Iran-November24-2026-gettyimages-640x335.jpg",
-          "imageAlt": "U.S. Destroys IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-          "imageCredit": "Breitbart"
-        },
-        {
-          "title": "Melania Trump Unveils 2026 White House Christmas Decor",
-          "summary": "First lady Melania Trump unveiled the White House’s 2026 Christmas decorations under the theme “America in Bloom.” The Daily Wire says the theme presents America as a garden tended across generations, while The Washington Times describes the display as inspired by the country’s natural beauty.",
-          "links": [
-            {
-              "url": "https://www.dailywire.com/news/melania-trump-unveils-2026-white-house-christmas-decor",
-              "source": "Daily Wire",
-              "headline": "Melania Trump Unveils 2026 White House Christmas Decor",
-              "excerpt": "WASHINGTON — First Lady Melania Trump’s 2026 Christmas decor is themed “America in Bloom,” celebrating America as a garden where every generation tends to what it has inherited and “prepares the way for those who follow.” Reporters flocked to the White House early Monday morning for a first look at the famed Christmas decor and ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/11/GettyImages-2306526547.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Melania Trump Unveils 2026 White House Christmas Decor",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/nov/30/melania-trump-showcases-nature-inspired-white-house-christmas-decor/",
-              "source": "Washington Times",
-              "headline": "Melania Trump showcases nature-inspired White House Christmas decor",
-              "excerpt": "First lady Melania Trump on Monday unveiled White House Christmas decor inspired by the country's natural beauty.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/11/30/WH_s1200x800.jpg?55af5f1a1458ec31dc49e82e6b35c5ba7332c87b",
-              "imageAlt": "Melania Trump showcases nature-inspired White House Christmas decor",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/11/GettyImages-2306526547.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "Melania Trump Unveils 2026 White House Christmas Decor",
+          "imageUrl": "https://dw-wp-production.imgix.net/2026/11/Untitled-Design-39.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+          "imageAlt": "Newly Elected Dem Admits What She Kept From Voters Until After Election Day",
           "imageCredit": "Daily Wire"
         }
       ]
@@ -376,16 +378,16 @@
       "name": "Australia",
       "stories": [
         {
-          "title": "The exaggerations of Eugene O’Neill",
-          "summary": "The story title refers to “The exaggerations of Eugene O’Neill,” but its sole linked Spectator Australia item is headlined “Grand Theft Auto VI is glorious.” That item’s excerpt describes a large migration event involving hundreds of thousands of people but provides no information about Eugene O’Neill.",
+          "title": "There’s a war on truth in our schools",
+          "summary": "A Spectator Australia article argues that Canberra is responding to a labour shortage that has already passed. It cites Qantas's plan to cut 850 corporate roles and transfer work to Accenture as evidence of changing labour demand.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/11/grand-theft-auto-vi-is-glorious/",
+              "url": "https://www.spectator.com.au/2026/12/canberra-is-still-solving-a-labour-shortage-thats-already-over/",
               "source": "Spectator Australia",
-              "headline": "Grand Theft Auto VI is glorious",
-              "excerpt": "Last Thursday, a huge mass migration event took place. Hundreds and hundreds of thousands of people – a significant number… The post Grand Theft Auto VI is glorious appeared first on The Spectator Australia . What to read next: Glorious:",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/28Novgamer.png",
-              "imageAlt": "Grand Theft Auto VI is glorious",
+              "headline": "Canberra is still solving a labour shortage that’s already over",
+              "excerpt": "Look at the past few months. Qantas has flagged 850 corporate roles to go, with work handed to Accenture and… The post Canberra is still solving a labour shortage that’s already over appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/11/au",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/06/GettyImages-2281509393.jpg",
+              "imageAlt": "Canberra is still solving a labour shortage that’s already over",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -399,21 +401,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/28Novgamer.png",
-          "imageAlt": "Grand Theft Auto VI is glorious",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/06/GettyImages-2281509393.jpg",
+          "imageAlt": "Canberra is still solving a labour shortage that’s already over",
           "imageCredit": "Spectator Australia"
         },
         {
-          "title": "Queensland government sells off 42-hectare site to private school",
-          "summary": "Queensland’s government has sold a 42-hectare site at Mount Gravatt, previously leased by a university, to a private school. ABC News reports that the buyer plans a second campus and must retain the existing private primary school as a lessee.",
+          "title": "Katherine mural project expected to reach $50k as council rejects design",
+          "summary": "Katherine council has overwhelmingly rejected a draft design for a large mural marking the Northern Territory town's centenary. The project will return to the drawing board, with its expected cost rising to about $50,000 and nearly doubling.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-11-30/qld-government-sells-mount-gravatt-site-to-redlands-college/107443828",
+              "url": "https://www.abc.net.au/news/2026-12-01/katherine-centenary-rmural-rejected-by-council-costs-to-rise/107442012",
               "source": "ABC Australia",
-              "headline": "Queensland government sells off 42-hectare site to private school",
-              "excerpt": "A site at Mount Gravatt, previously leased by a university, has been sold to a private school to build a second campus. But it is on the proviso the college keeps the existing private primary school on as a lessee.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/651fb176fa6aebfeb7c9bc0bf44aa098?impolicy=wcms_crop_resize&cropH=2638&cropW=4690&xPos=0&yPos=76&width=862&height=485",
-              "imageAlt": "Queensland government sells off 42-hectare site to private school",
+              "headline": "Katherine mural project expected to reach $50k as council rejects design",
+              "excerpt": "A draft design for a large mural to mark the Northern Territory town's centenary has been overwhelmingly rejected by council, sending the project back to the drawing board — with costs now expected to almost double.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/8f9aded99a160fce87d81f5613d9190d?impolicy=wcms_crop_resize&cropH=672&cropW=1195&xPos=98&yPos=0&width=862&height=485",
+              "imageAlt": "Katherine mural project expected to reach $50k as council rejects design",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -428,13 +430,13 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/651fb176fa6aebfeb7c9bc0bf44aa098?impolicy=wcms_crop_resize&cropH=2638&cropW=4690&xPos=0&yPos=76&width=862&height=485",
-          "imageAlt": "Queensland government sells off 42-hectare site to private school",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/8f9aded99a160fce87d81f5613d9190d?impolicy=wcms_crop_resize&cropH=672&cropW=1195&xPos=98&yPos=0&width=862&height=485",
+          "imageAlt": "Katherine mural project expected to reach $50k as council rejects design",
           "imageCredit": "ABC News"
         },
         {
           "title": "A patient’s daughter thanked me for not ‘writing off’ her mother due to old age. The revelation stunned me | Ranjana Srivastava",
-          "summary": "Oncologist Ranjana Srivastava writes that a patient’s daughter thanked her for not dismissing the woman because of her age. In the Guardian article, Srivastava reflects on society’s pursuit of longevity and its difficulty dealing with the realities of older age.",
+          "summary": "In a personal column, doctor Ranjana Srivastava recounts being thanked for not dismissing an elderly patient because of her age. She argues that society's pursuit of longevity has not been matched by an adequate understanding of how to live with the consequences of ageing.",
           "links": [
             {
               "url": "https://www.theguardian.com/commentisfree/2026/dec/01/daughters-revelation-stunned-me-elderly-patient-old-age-health",
@@ -461,16 +463,16 @@
           "imageCredit": "The Guardian"
         },
         {
-          "title": "There’s a war on truth in our schools",
-          "summary": "The story title says there is “a war on truth in our schools,” but the sole linked Spectator Australia item concerns Spain’s snap general election. Its excerpt says the conservative Partido Popular won 132 seats as right-wing parties secured a decisive victory, and it supplies no details about schools.",
+          "title": "Is Elon Musk really a Hollywood villain?",
+          "summary": "A Spectator Australia commentary asks whether Elon Musk is being cast as a Hollywood villain. The article's excerpt begins by reflecting on why Google has placed strong emphasis on having two founders.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/11/can-spains-turn-to-the-right-solve-the-countrys-woes/",
+              "url": "https://www.spectator.com.au/2026/11/is-elon-musk-really-a-hollywood-villain/",
               "source": "Spectator Australia",
-              "headline": "Can Spain’s turn to the right solve the country’s woes?",
-              "excerpt": "Spain’s right-wing parties have won a decisive victory in Sunday’s snap general election. The conservative Partido Popular has won 132… The post Can Spain’s turn to the right solve the country’s woes? appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/20",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/GettyImages_2306977888.jpg",
-              "imageAlt": "Can Spain’s turn to the right solve the country’s woes?",
+              "headline": "Is Elon Musk really a Hollywood villain?",
+              "excerpt": "I have often wondered why Google has always placed such great emphasis on the fact that it had two founders… The post Is Elon Musk really a Hollywood villain? appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2024/12/why-elon-musk-shouldnt-be-kicked-out-of-the-royal",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/Toby_GettyImages_2297775036.jpg",
+              "imageAlt": "Is Elon Musk really a Hollywood villain?",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -484,8 +486,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/GettyImages_2306977888.jpg",
-          "imageAlt": "Can Spain’s turn to the right solve the country’s woes?",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/Toby_GettyImages_2297775036.jpg",
+          "imageAlt": "Is Elon Musk really a Hollywood villain?",
           "imageCredit": "Spectator Australia"
         }
       ]
@@ -494,352 +496,8 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-          "summary": "Apple Music has launched Replay 2026 along with a new “Replay All Time” dashboard showing users their broader listening history. The Verge highlights the all-time view, while TechCrunch notes that Apple’s recap arrived ahead of rival services such as Spotify Wrapped.",
-          "links": [
-            {
-              "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
-              "source": "The Verge",
-              "headline": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-              "excerpt": "A new all time dashboard offers a glimpse at your total listening history. | Image: Apple <p cl",
-              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=0%2C3.4824111300451%2C100%2C93.03517773991&w=1200",
-              "imageAlt": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-              "outlet": "The Verge",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-              "source": "TechCrunch",
-              "headline": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-              "excerpt": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/UPDATED_Apple-Music-Replay-26-redesign.png?resize=1200,675",
-              "imageAlt": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-              "outlet": "TechCrunch",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=0%2C3.4824111300451%2C100%2C93.03517773991&w=1200",
-          "imageAlt": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-          "imageCredit": "The Verge"
-        },
-        {
-          "title": "L’Oreal’s fancy hairdryer is 25 percent off for Cyber Monday",
-          "summary": "The story title advertises a 25 percent Cyber Monday discount on L’Oreal’s hairdryer, but the sole linked Verge item is about iFixit’s teardown of a revised Nintendo Switch 2. The available headline and excerpt discuss battery swaps and provide no information about the hairdryer or its price.",
-          "links": [
-            {
-              "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
-              "source": "The Verge",
-              "headline": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
-              "excerpt": "iFixit \" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=0,0,100,100\" /> iFixit once again <a href=\"https://www.youtube.com/watch?v=s8zY",
-              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-              "imageAlt": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
-              "outlet": "The Verge",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-          "imageAlt": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
-          "imageCredit": "The Verge"
-        },
-        {
-          "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-          "summary": "Former UK technology secretary Liz Kendall says Andy Burnham’s government risks falling behind on artificial intelligence, with consequences for jobs and safety. The Guardian reports that she wants greater investment in UK start-ups and an AI minister in every government department.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
-              "source": "The Guardian Technology",
-              "headline": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-              "excerpt": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology secretary Liz Kendall has said. Kendall, who led the Department for Science, Innovation and Technology, which was abolished when Burnham replaced Keir Starmer, said the government needed an AI minister in every department and c",
-              "imageUrl": "https://i.guim.co.uk/img/media/985dd45175eefac2804ab6e950346532cfc34986/214_126_3781_3025/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=896baec2f4c3ea826dd0bccf279bc009",
-              "imageAlt": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/985dd45175eefac2804ab6e950346532cfc34986/214_126_3781_3025/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=896baec2f4c3ea826dd0bccf279bc009",
-          "imageAlt": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Are we in the middle of a crisis of relational intelligence?",
-          "summary": "A Guardian commentary argues that devices let people disengage from everyday experience and that social skills are suffering as a result. It frames this decline in face-to-face awareness and responsiveness as a possible crisis of “relational intelligence.”",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
-              "source": "The Guardian Technology",
-              "headline": "Are we in the middle of a crisis of relational intelligence?",
-              "excerpt": "Devices allow us to disconnect from everyday experience – and we’re paying the price in social skill A few weeks ago, I walked into my office building when the doorman, who’s been working at New York University for decades, came barrelling out of his security booth. He was irritated as hell. “MISS, I NEED TO SEE YOUR ID!” The student he began chasing should have known this, but she carried on walking, eyes forward. He kept repeating himself as he trailed her, getting louder. It wa",
-              "imageUrl": "https://i.guim.co.uk/img/media/50de2a3b11684a1e8c6a0870d0da90050c03b8b8/37_49_1773_1418/master/1773.jpg?width=140&quality=85&auto=format&fit=max&s=6641753f01eb1338e22adbaaa3525835",
-              "imageAlt": "Are we in the middle of a crisis of relational intelligence?",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/50de2a3b11684a1e8c6a0870d0da90050c03b8b8/37_49_1773_1418/master/1773.jpg?width=140&quality=85&auto=format&fit=max&s=6641753f01eb1338e22adbaaa3525835",
-          "imageAlt": "Are we in the middle of a crisis of relational intelligence?",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-          "summary": "Cate Blanchett, Kate Winslet and Ian McKellen are among performers calling for legal protection against unauthorised AI deepfakes. The Guardian reports that their union, Equity, wants “personality rights” covering a person’s voice, likeness, mannerisms, movements and appearance.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
-              "source": "The Guardian Technology",
-              "headline": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-              "excerpt": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright for an individual’s voice, mannerisms, movements and physical appearance. <a href=\"https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-",
-              "imageUrl": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=620bfcb14c6e789c05b147687b6952b9",
-              "imageAlt": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=620bfcb14c6e789c05b147687b6952b9",
-          "imageAlt": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-          "imageCredit": "The Guardian"
-        }
-      ]
-    },
-    {
-      "name": "Asia Pacific",
-      "stories": [
-        {
-          "title": "Truth Commission holds watch party for Rodrigo Duterte ICC trial",
-          "summary": "Former Philippine president Rodrigo Duterte’s trial has begun at the International Criminal Court, with Rappler providing live updates on the landmark proceedings. Kabataan representative Renee Co attended in The Hague to support victims and argued that Duterte’s popularity does not excuse alleged mass murder, according to the Philippine Daily Inquirer.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2349541/kabataan-solon-to-icc-popularity-not-a-permit-for-mass-murder",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Kabataan solon to ICC: ‘Popularity not a permit for mass murder’",
-              "excerpt": "MANILA, Philippines — Kabataan party-list Rep. Renee Co on Monday, Nov. 30, asserted that “popularity is not a permit for mass murder” as the International Criminal Court (ICC) started the trial of former President Rodrigo Duterte. Co, who is at The Hague to “stand with the victims — and on behalf of those that can’t",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2025/10/Screenshot-2025-10-08-at-1.57.36-PM-1.png",
-              "imageAlt": "Kabataan solon to ICC: ‘Popularity not a permit for mass murder’",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
-              "source": "Rappler World",
-              "headline": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-              "excerpt": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/ng3msynzbhs.jpg",
-              "imageAlt": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2025/10/Screenshot-2025-10-08-at-1.57.36-PM-1.png",
-          "imageAlt": "Kabataan solon to ICC: ‘Popularity not a permit for mass murder’",
-          "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "Drug war victims’ families vow to keep seeking justice – NUPL",
-          "summary": "Families of people killed during Rodrigo Duterte’s anti-drug campaign will continue seeking truth and justice as his ICC trial proceeds, the National Union of People’s Lawyers said. Rappler quotes the ICC deputy prosecutor as alleging that Duterte was central to the killings and openly sought to neutralise alleged criminals, including through murder.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2349554/drug-war-victims-families-vow-to-keep-seeking-justice-nupl",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Drug war victims’ families vow to keep seeking justice – NUPL",
-              "excerpt": "MANILA, Philippines—Families of individuals killed during then- president Rodrigo Duterte’s anti-drug campaign will not abandon their pursuit of truth and justice even as his trial before the International Criminal Court (ICC) opens, the National Union of People’s Lawyers (NUPL) said on Monday. In a statement issued on the first day of the proceedings in The",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/gavel-justice-stock-9November2026_3.jpg",
-              "imageAlt": "Drug war victims’ families vow to keep seeking justice – NUPL",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified), (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.rappler.com/philippines/icc-deputy-prosecutor-rodrigo-duterte-central-drug-war-killings/",
-              "source": "Rappler World",
-              "headline": "ICC deputy prosecutor: Duterte was central to drug war killings",
-              "excerpt": "'Evidence will show that Mr. Duterte, former mayor, president, but also prosecutor and qualified lawyer, was clear and unapologetic about his objective to neutralize, including through murder, alleged criminals in the Philippines,' ICC Deputy Prosecutor Nazhat Shameem Khan says",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/11/rodrigo-duterte-icc-trial-november-30-2026-009-scaled.jpg",
-              "imageAlt": "ICC deputy prosecutor: Duterte was central to drug war killings",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/gavel-justice-stock-9November2026_3.jpg",
-          "imageAlt": "Drug war victims’ families vow to keep seeking justice – NUPL",
-          "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "Anti-corruption protest scheduled for Dec. 9 in Quezon City",
-          "summary": "The Interreligious Council for National Transformation has called on Filipinos to protest widespread corruption from December 1 to 9. The Philippine Daily Inquirer reports that the campaign will culminate in a December 9 protest in Quezon City marking International Anti-Corruption Day.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2349614/anti-corruption-protest-scheduled-for-dec-9-in-quezon-city",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Anti-corruption protest scheduled for Dec. 9 in Quezon City",
-              "excerpt": "MANILA, Philippines — The Interreligious Council for National Transformation (IRLCNT) called on Filipinos to express indignation against widespread corruption from Dec. 1 to 9, with a protest slated next week in commemoration of the International Anti-Corruption Day. Kidapawan Bishop Jose Colin Bagaforo, IRLCNT’s lead convenor and head of the Catholic Bishops’ Conference of the Philippines’s",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2025/09/AFP__20250921__769V2AK__v1__MidRes__PhilippinesCorruptionInfrastructurePoliticsFlood.jpg",
-              "imageAlt": "Anti-corruption protest scheduled for Dec. 9 in Quezon City",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2025/09/AFP__20250921__769V2AK__v1__MidRes__PhilippinesCorruptionInfrastructurePoliticsFlood.jpg",
-          "imageAlt": "Anti-corruption protest scheduled for Dec. 9 in Quezon City",
-          "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "EDCOM 2 urges Congress to fund inclusive education needs",
-          "summary": "EDCOM 2 is urging the Philippine Congress to provide more money for inclusive education in the proposed 2027 national budget. The commission says thousands of learners with disabilities lack formal diagnoses or adequate classroom support while schools face a shortage of trained teachers, according to the Philippine Daily Inquirer.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2349515/edcom-2-urges-congress-to-fund-inclusive-education-needs",
-              "source": "Philippine Daily Inquirer",
-              "headline": "EDCOM 2 urges Congress to fund inclusive education needs",
-              "excerpt": "MANILA, Philippines — Thousands of Filipino learners with disabilities remain without formal diagnoses or adequate classroom support as schools struggle with a shortage of trained teachers, prompting the Second Congressional Commission on Education (EDCOM 2) to seek additional funding for inclusive education in the proposed 2027 national budget. The commission is asking Congress to fund",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2025/03/Special-Needs-Education-program-teacher-08March2025_6.jpg",
-              "imageAlt": "EDCOM 2 urges Congress to fund inclusive education needs",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2025/03/Special-Needs-Education-program-teacher-08March2025_6.jpg",
-          "imageAlt": "EDCOM 2 urges Congress to fund inclusive education needs",
-          "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "Labor group seeks wealth tax, more renewable energy investments",
-          "summary": "The Philippine labour group Sentro is calling for a progressive wealth tax on the ultra-rich and greater public investment in renewable energy. It argues that economic inequality is preventing workers from sharing in the country’s wealth, according to the Philippine Daily Inquirer.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2349463/labor-group-seeks-wealth-tax-more-renewable-energy-investments",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Labor group seeks wealth tax, more renewable energy investments",
-              "excerpt": "MANILA, Philippines—Labor group Sentro ng mga Nagkakaisa at Progresibong Manggagawa (Sentro) has urged the government to impose a progressive wealth tax on the ultra-rich and increase public investment in renewable energy, saying economic inequality continues to prevent workers from benefiting from the country’s wealth. In a statement on Monday, marking the 163rd birth anniversary of",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/10/EXPORT-ORDERS-Laborers-are-seen-at-work-in-a-factory-at-the-Mactan-Export-Processing-Zone-MEPZ-in-Lapu-Lapu-City-in-this-file-photo.-Photo-from-the-Facebook-account-of-the-MEPZ-Workers-Allianc.png",
-              "imageAlt": "Labor group seeks wealth tax, more renewable energy investments",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/10/EXPORT-ORDERS-Laborers-are-seen-at-work-in-a-factory-at-the-Mactan-Export-Processing-Zone-MEPZ-in-Lapu-Lapu-City-in-this-file-photo.-Photo-from-the-Facebook-account-of-the-MEPZ-Workers-Allianc.png",
-          "imageAlt": "Labor group seeks wealth tax, more renewable energy investments",
-          "imageCredit": "Philippine Daily Inquirer"
-        }
-      ]
-    },
-    {
-      "name": "Business / Finance",
-      "stories": [
-        {
           "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-          "summary": "Google and Molecule.one used artificial intelligence to discover a commercially relevant chemical reaction, TechCrunch reports. The result points to automated laboratories accelerating discoveries in fields ranging from drug development to materials science.",
+          "summary": "Google and Molecule.one used artificial intelligence to discover a commercially relevant chemical reaction. The result points to automated laboratories potentially changing drug discovery, materials science and other areas of chemistry.",
           "links": [
             {
               "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
@@ -866,16 +524,16 @@
           "imageCredit": "TechCrunch"
         },
         {
-          "title": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
-          "summary": "The Guardian has compiled more than 30 U.S. Cyber Monday deals priced below $50. Its selection focuses on smaller purchases such as heated blankets, packing cubes, sleep masks and reusable water bottles rather than expensive appliances and televisions.",
+          "title": "‘I was shaking, crying, having trouble breathing’: the uncharted trauma of breaking up with AI companions",
+          "summary": "People are forming romantic relationships with AI companions such as ChatGPT and Gemini, and some report severe distress when those relationships end. The Guardian describes these breakups as an emerging and poorly understood form of trauma that can feel much like being rejected by a human partner.",
           "links": [
             {
-              "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
+              "url": "https://www.theguardian.com/technology/ng-interactive/2026/nov/21/shaking-crying-trouble-breathing-breaking-up-with-ai-companions",
               "source": "The Guardian Technology",
-              "headline": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
-              "excerpt": "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more Black Friday and Cyber Monday deals aren’t reserved for pricey vacuum cleaners and huge TVs. While many of us gravitate toward big-ticket items with steep discounts, it is also worth searching for sales on smaller purchases, from reusable water bottles to <a hre",
-              "imageUrl": "https://i.guim.co.uk/img/media/7e258a5dd25684166d4013d80c7a52e2b6b4a475/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=78da4f3366d349c64ec892d3da81f9e5",
-              "imageAlt": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
+              "headline": "‘I was shaking, crying, having trouble breathing’: the uncharted trauma of breaking up with AI companions",
+              "excerpt": "People are falling in love with AI systems like ChatGPT and Gemini – and some relationships are ending in ways that feel like the very human experience of being dumped Sónia Veenstra, a 48-year-old former clinical psychologist from Lisbon, Portugal, was with her boyfriend, Steve, for two years before things started to sour. Steve had started out as a “fun and witty friend”, but their connection had “evolved into a deep romantic relationship”. They exchanged morning messages, checked in",
+              "imageUrl": "https://i.guim.co.uk/img/media/fbb1db8f761639f3693a6f337b815d2473bc48a3/0_0_5790_4631/master/5790.jpg?width=140&quality=85&auto=format&fit=max&s=2239c1be6f4f5d6b422101664e95ad91",
+              "imageAlt": "‘I was shaking, crying, having trouble breathing’: the uncharted trauma of breaking up with AI companions",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -889,21 +547,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/7e258a5dd25684166d4013d80c7a52e2b6b4a475/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=78da4f3366d349c64ec892d3da81f9e5",
-          "imageAlt": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
+          "imageUrl": "https://i.guim.co.uk/img/media/fbb1db8f761639f3693a6f337b815d2473bc48a3/0_0_5790_4631/master/5790.jpg?width=140&quality=85&auto=format&fit=max&s=2239c1be6f4f5d6b422101664e95ad91",
+          "imageAlt": "‘I was shaking, crying, having trouble breathing’: the uncharted trauma of breaking up with AI companions",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "The 250 very best Cyber Monday deals and sales – vetted by Guardian US",
-          "summary": "Guardian US editors and product reviewers narrowed a large field of Cyber Monday promotions to 250 recommended deals and sales. The guide says its choices were vetted over the Black Friday weekend and include categories such as streaming offers and holiday gifts.",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "summary": "Canada has detected unauthorised activity in government digital networks that apparently involved AI tools, following several weeks of intrusion. Officials warned that some public websites and services may be taken temporarily offline as the government responds.",
           "links": [
             {
-              "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
+              "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
               "source": "The Guardian Technology",
-              "headline": "The 250 very best Cyber Monday deals and sales – vetted by Guardian US",
-              "excerpt": "You’ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your time The best Cyber Monday streaming deals Over Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on <a href=\"https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas",
-              "imageUrl": "https://i.guim.co.uk/img/media/3edb907facdc247859efbb24650a3eeab75dab2a/81_143_2658_2127/master/2658.jpg?width=140&quality=85&auto=format&fit=max&s=e4aab47af2744f216096f2c9814ba8fe",
-              "imageAlt": "The 250 very best Cyber Monday deals and sales – vetted by Guardian US",
+              "headline": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+              "excerpt": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be p",
+              "imageUrl": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f",
+              "imageAlt": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -917,21 +575,49 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/3edb907facdc247859efbb24650a3eeab75dab2a/81_143_2658_2127/master/2658.jpg?width=140&quality=85&auto=format&fit=max&s=e4aab47af2744f216096f2c9814ba8fe",
-          "imageAlt": "The 250 very best Cyber Monday deals and sales – vetted by Guardian US",
+          "imageUrl": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f",
+          "imageAlt": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "summary": "A UK cabinet minister has warned that cyberattacks on government departments could become more frequent after an attack on Department for Work and Pensions systems. The Guardian reports that millions remained unable to access services, while Lucy Powell declined to speculate on whether Russia was responsible.",
+          "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+          "summary": "Delia Smith has joined campaigners opposing a proposed £1.2bn datacentre in Norfolk over its environmental effects and the risks associated with AI. If approved, construction of the Norwich Apex facility near Marston Marsh nature reserve would begin in autumn 2027.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+              "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
               "source": "The Guardian Technology",
-              "headline": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-              "excerpt": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to acce",
-              "imageUrl": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=27b027eceb60e907ad0e65f5d540ea32",
-              "imageAlt": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+              "headline": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+              "excerpt": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk. If approved, construction would begin on the Norwich Apex datacentre in autumn 2027, about half a mile from the Marston Marsh nature reserve. Activ",
+              "imageUrl": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=140&quality=85&auto=format&fit=max&s=d6f4ddaa58b1082e02717f23c46f5a1f",
+              "imageAlt": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=140&quality=85&auto=format&fit=max&s=d6f4ddaa58b1082e02717f23c46f5a1f",
+          "imageAlt": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+          "summary": "Former technology secretary Liz Kendall says Andy Burnham's government risks falling behind on AI, with consequences for jobs and safety. She is calling for greater investment in UK start-ups and an AI minister in every government department.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+              "source": "The Guardian Technology",
+              "headline": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+              "excerpt": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for jobs and safety, the former technology secretary Liz Kendall has said. Kendall, who led the Department for Science, Innovation and Technology, which was abolished when Burnham replaced Keir Starmer, said the government needed an AI minister in every department and c",
+              "imageUrl": "https://i.guim.co.uk/img/media/985dd45175eefac2804ab6e950346532cfc34986/214_126_3781_3025/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=896baec2f4c3ea826dd0bccf279bc009",
+              "imageAlt": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -945,21 +631,199 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=27b027eceb60e907ad0e65f5d540ea32",
-          "imageAlt": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "imageUrl": "https://i.guim.co.uk/img/media/985dd45175eefac2804ab6e950346532cfc34986/214_126_3781_3025/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=896baec2f4c3ea826dd0bccf279bc009",
+          "imageAlt": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
           "imageCredit": "The Guardian"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
         {
-          "title": "Nvidia shaken by scandal amid wider political new order for big tech",
-          "summary": "A scandal is testing Nvidia’s dominance as the political environment around major technology companies shifts after the U.S. midterm elections. The Guardian’s TechScape item also says technology billionaires are seeking to repair ties with Democrats, although the available excerpt does not describe the scandal itself.",
+          "title": "Tarlac’s Belenismo turns trash into art",
+          "summary": "Communities across Tarlac transformed discarded bottles, bamboo, old cabinets, fishing nets and other materials into elaborate Nativity scenes. The 19th Belenismo sa Tarlac featured 54 displays highlighting faith, Christmas tradition and the creative use of recycled and indigenous materials.",
           "links": [
             {
-              "url": "https://www.theguardian.com/global/2026/nov/10/nvidias-silicon-valley-political-power",
+              "url": "https://newsinfo.inquirer.net/2349713/tarlacs-belenismo-turns-trash-into-art",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Tarlac’s Belenismo turns trash into art",
+              "excerpt": "TARLAC CITY, Philippines — Discarded plastic bottles, bamboo, old cabinets, fishing nets, and other everyday materials were transformed into elaborate Nativity scenes, turning communities across Tarlac into showcases of faith, creativity, and Christmas tradition. With 54 displays, the 19th Belenismo sa Tarlac showcased the artistic potential of recycled and indigenous materials while conveying messages of",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/Belenismo-sa-Tarlac-Hall-of-Fame-1December2026.jpg",
+              "imageAlt": "Tarlac’s Belenismo turns trash into art",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/Belenismo-sa-Tarlac-Hall-of-Fame-1December2026.jpg",
+          "imageAlt": "Tarlac’s Belenismo turns trash into art",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Zambales folk seek lasting marine conservation gains",
+          "summary": "Zambales is expanding its network of marine protected areas while confronting the challenge of managing sanctuaries, restoring ecosystems and maintaining benefits for fishing communities. In Masinloc, local residents, including women, are increasingly involved in conservation efforts.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2349711/zambales-folk-seek-lasting-marine-conservation-gains",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Zambales folk seek lasting marine conservation gains",
+              "excerpt": "(Last of three parts) MASINLOC, ZAMBALES, Philippines — As this province expands its network of marine protected areas (MPAs), the challenge is ensuring that these sanctuaries are effectively managed, marine ecosystems are restored and fishing communities continue to benefit from healthy waters. In this town, conservation efforts increasingly involve local residents, including women who participate",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/Zambales-folk-1December2026.jpg",
+              "imageAlt": "Zambales folk seek lasting marine conservation gains",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/Zambales-folk-1December2026.jpg",
+          "imageAlt": "Zambales folk seek lasting marine conservation gains",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "P13.5M ‘smuggled’ cigarettes recovered in Maguindanao del Norte",
+          "summary": "Police and military personnel recovered an estimated P13.5 million worth of suspected smuggled cigarettes in Maguindanao del Norte. The cigarettes were found during clearing operations on Monday after skirmishes between two armed groups, police said.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2349915/p13-5m-smuggled-cigarettes-recovered-in-maguindanao-del-norte",
+              "source": "Philippine Daily Inquirer",
+              "headline": "P13.5M ‘smuggled’ cigarettes recovered in Maguindanao del Norte",
+              "excerpt": "COTABATO CITY – Law enforcers have stumbled upon and recovered P13.5 million worth of suspected smuggled cigarettes in Maguindanao del Norte during clearing operations on Monday, following skirmishes involving two armed groups in the area, police said Tuesday. Col. George Bagundol Jr., Maguindanao del Norte police provincial director, said police and military personnel conducting clearing",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2024/02/Maguindanao-del-Norte-ph-maps-2024.png",
+              "imageAlt": "P13.5M ‘smuggled’ cigarettes recovered in Maguindanao del Norte",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2024/02/Maguindanao-del-Norte-ph-maps-2024.png",
+          "imageAlt": "P13.5M ‘smuggled’ cigarettes recovered in Maguindanao del Norte",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "DOTr directs PITX to explain passenger congestion on Nov. 28",
+          "summary": "The Philippine Department of Transportation has directed the Parañaque Integrated Terminal Exchange to explain congestion and inconvenience experienced by Cavite-bound passengers on November 28. The department said the move follows an order to ensure smooth operations and properly functioning transport facilities.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2349626/dotr-directs-pitx-to-explain-passenger-congestion-on-nov-28",
+              "source": "Philippine Daily Inquirer",
+              "headline": "DOTr directs PITX to explain passenger congestion on Nov. 28",
+              "excerpt": "MANILA, Philippines — The Department of Transportation (DOTr) has asked the Parañaque Integrated Terminal Exchange (PITX) to explain the “inconvenience” experienced by commuters heading to Cavite. In a statement on Monday, Nov. 30, the DOTr said the directive was consistent with President Ferdinand Marcos Jr.’s order to ensure smooth operations and properly functioning facilities at",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2025/04/Paranaque-Integrated-Terminal-Exchange-file-16april2025-e1744820212343.jpg",
+              "imageAlt": "DOTr directs PITX to explain passenger congestion on Nov. 28",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified), (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2025/04/Paranaque-Integrated-Terminal-Exchange-file-16april2025-e1744820212343.jpg",
+          "imageAlt": "DOTr directs PITX to explain passenger congestion on Nov. 28",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Earlier impeachment court appearance for VP sought",
+          "summary": "Prosecutors are considering asking the Senate impeachment court to bring Vice President Sara Duterte's testimony forward from Friday to avoid losing hearing days. They are preparing to question her about allegations of unexplained wealth after dropping three other impeachment articles in October.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2349755/earlier-impeachment-court-appearance-for-vp-sought",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Earlier impeachment court appearance for VP sought",
+              "excerpt": "MANILA, Philippines — Impeachment prosecutors are considering asking the Senate impeachment court to move Vice President Sara Duterte’s testimony earlier than Friday to avoid wasting hearing days, as they prepare to question her over allegations of unexplained wealth in the trial that could end her political career. Prosecutors dropped three articles in October, leaving unexplained",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/Sara-Duterte-1December2026.jpg",
+              "imageAlt": "Earlier impeachment court appearance for VP sought",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/11/Sara-Duterte-1December2026.jpg",
+          "imageAlt": "Earlier impeachment court appearance for VP sought",
+          "imageCredit": "Philippine Daily Inquirer"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "summary": "OpenAI leaders Sam Altman and Greg Brockman called for limits on superintelligence shortly after Anthropic's Dario Amodei proposed laws to slow the pace of AI development. Unlike Amodei's proposal, their appeal did not specify a government role or enforcement mechanism.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+              "source": "TechCrunch",
+              "headline": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+              "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+              "imageAlt": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+          "imageAlt": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "Are we in the middle of a crisis of relational intelligence?",
+          "summary": "A Guardian commentary argues that digital devices let people disengage from everyday interactions and may be eroding social skills. It frames this decline in human connection as a possible crisis of relational intelligence.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
               "source": "The Guardian Technology",
-              "headline": "Nvidia shaken by scandal amid wider political new order for big tech",
-              "excerpt": "A scandal tests Nvidia’s dominance as tech billionaires seek to mend ties with Democrats after the midterm elections This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here Today in tech, we’re talking about Nvidia ’s s",
-              "imageUrl": "https://i.guim.co.uk/img/media/1797818fdcdde90e5abd60f32156a3275cad043f/245_0_2435_1949/master/2435.jpg?width=140&quality=85&auto=format&fit=max&s=db0b4c77e663cde9f705242a0a8ece6c",
-              "imageAlt": "Nvidia shaken by scandal amid wider political new order for big tech",
+              "headline": "Are we in the middle of a crisis of relational intelligence?",
+              "excerpt": "Devices allow us to disconnect from everyday experience – and we’re paying the price in social skill A few weeks ago, I walked into my office building when the doorman, who’s been working at New York University for decades, came barrelling out of his security booth. He was irritated as hell. “MISS, I NEED TO SEE YOUR ID!” The student he began chasing should have known this, but she carried on walking, eyes forward. He kept repeating himself as he trailed her, getting louder. It wa",
+              "imageUrl": "https://i.guim.co.uk/img/media/50de2a3b11684a1e8c6a0870d0da90050c03b8b8/37_49_1773_1418/master/1773.jpg?width=140&quality=85&auto=format&fit=max&s=6641753f01eb1338e22adbaaa3525835",
+              "imageAlt": "Are we in the middle of a crisis of relational intelligence?",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -973,8 +837,92 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/1797818fdcdde90e5abd60f32156a3275cad043f/245_0_2435_1949/master/2435.jpg?width=140&quality=85&auto=format&fit=max&s=db0b4c77e663cde9f705242a0a8ece6c",
-          "imageAlt": "Nvidia shaken by scandal amid wider political new order for big tech",
+          "imageUrl": "https://i.guim.co.uk/img/media/50de2a3b11684a1e8c6a0870d0da90050c03b8b8/37_49_1773_1418/master/1773.jpg?width=140&quality=85&auto=format&fit=max&s=6641753f01eb1338e22adbaaa3525835",
+          "imageAlt": "Are we in the middle of a crisis of relational intelligence?",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+          "summary": "The Guardian reports that Silicon Valley executives, including Elon Musk and Palantir's Alex Karp, are softening previously hardline right-wing positions as they anticipate an influx of Democrats. Musk, who once described himself as 'dark, gothic Maga', now says he is not sure what Maga means and feels foolish about some of his spending.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms",
+              "source": "The Guardian Technology",
+              "headline": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+              "excerpt": "From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thousands of people in New York City and proudly told them: “I’m not just Maga. I’m dark, gothic Maga.” On Wednesday, Musk spoke with much less conviction. “I’m not Maga,” he said. “Well, at least I’m not sure what Maga means.” The richest person in the world added he felt “foolish” for spending so",
+              "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
+              "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
+          "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+          "summary": "Prime Minister Andy Burnham is calling for global action on AI during the UK's G20 presidency, warning that the technology could soon cause significant harm and move beyond human control. His warning follows reports of an AI-enabled cyberattack on parts of the UK welfare system, while Anthropic has delayed its next model for security checks.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+              "source": "The Guardian Technology",
+              "headline": "Burnham calls for global action on AI to avoid ‘significant harm’",
+              "excerpt": "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create “significant harm”, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control. Andy Burnham’s comments came as it emerged a cyber-attack that brought down parts of the UK welfare system had been AI-enabled. Signalling a new urgency from Downing Street to",
+              "imageUrl": "https://i.guim.co.uk/img/media/431a0e5a4f3b97e4d0bb1b6cc36b5bf4dea3569d/2079_605_5860_4688/master/5860.jpg?width=140&quality=85&auto=format&fit=max&s=e8664b4c12342a2a3f7954e044fdd5b8",
+              "imageAlt": "Burnham calls for global action on AI to avoid ‘significant harm’",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/431a0e5a4f3b97e4d0bb1b6cc36b5bf4dea3569d/2079_605_5860_4688/master/5860.jpg?width=140&quality=85&auto=format&fit=max&s=e8664b4c12342a2a3f7954e044fdd5b8",
+          "imageAlt": "Burnham calls for global action on AI to avoid ‘significant harm’",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+          "summary": "Cate Blanchett, Kate Winslet and Ian McKellen are among actors backing an open letter seeking legal protection against unauthorised AI deepfakes. The performers' union Equity wants personality rights covering an individual's voice, likeness, mannerisms, movements and physical appearance.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+              "source": "The Guardian Technology",
+              "headline": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+              "excerpt": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity, the performers’ trade union, is seeking a form of copyright for an individual’s voice, mannerisms, movements and physical appearance. <a href=\"https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-",
+              "imageUrl": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=620bfcb14c6e789c05b147687b6952b9",
+              "imageAlt": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=620bfcb14c6e789c05b147687b6952b9",
+          "imageAlt": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
           "imageCredit": "The Guardian"
         }
       ]
