@@ -2,24 +2,24 @@
   "id": "2026-12-05-expanded",
   "date": "2026-12-05",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-05T03:00:27.471904",
+  "generatedAt": "2026-12-05T12:30:27.065282",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-05T03:00:27",
+  "updatedAt": "2026-12-05T12:30:27",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-          "summary": "The US economy lost 6,000 jobs in November, far below economists’ expectation that it would add 90,000. The unemployment rate nevertheless fell to 4.0 percent, according to reports from Al Jazeera, the BBC and Breitbart.",
+          "title": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
+          "summary": "Former Trump national security adviser John Bolton was sentenced to six months in prison after pleading guilty to mishandling classified information, including diary entries about high-level briefings and meetings that he shared with family. Daily Wire also reports that U.S. District Judge Theodore Chuang imposed a $2.25 million fine under Bolton’s plea agreement.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-              "excerpt": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12cbdfb9a27-1796393951.jpg?resize=1688%2C1080",
-              "imageAlt": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+              "headline": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+              "excerpt": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796420055.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "Ex-Trump adviser John Bolton sentenced to six months in prison",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -31,6 +31,347 @@
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+              "excerpt": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+              "imageAlt": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/04/john-bolton-sentenced-6-months-prison/",
+              "source": "Breitbart",
+              "headline": "John Bolton Sentenced to 6 Months in Prison",
+              "excerpt": "Former national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information. The post John Bolton Sentenced to 6 Months in Prison appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/John-Bolton-640x335.jpg",
+              "imageAlt": "John Bolton Sentenced to 6 Months in Prison",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/former-trump-national-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
+              "source": "Daily Wire",
+              "headline": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
+              "excerpt": "John Bolton, who served as national security adviser during President Donald Trump’s first term, was sentenced Friday to six months in prison for mishandling classified information. U.S. District Judge Theodore Chuang also ordered Bolton to pay a $2.25 million fine, which Bolton had agreed to under his plea deal. Prosecutors had sought a five-year prison ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2025/10/GettyImages-2241176351.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796420055.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "SCOTUS Rules On Last-Minute Bid To Spare Fort Hood Terrorist From Firing Squad",
+          "summary": "The U.S. Supreme Court declined to halt Nidal Hasan’s execution by firing squad, scheduled for Saturday. Hasan, convicted of killing 13 unarmed soldiers at Fort Hood in 2009, had sought a stay so he could pursue further review of his death sentence.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+              "excerpt": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b131a06-1796413958.jpg?resize=1920%2C1440",
+              "imageAlt": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+              "excerpt": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+              "imageAlt": "US Supreme Court will not stop Fort Hood attacker's execution",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.dailywire.com/news/scotus-rules-on-last-minute-bid-to-spare-fort-hood-terrorist-from-firing-squad",
+              "source": "Daily Wire",
+              "headline": "SCOTUS Rules On Last-Minute Bid To Spare Fort Hood Terrorist From Firing Squad",
+              "excerpt": "The U.S. Supreme Court on Friday denied Muslim Fort Hood terrorist Nidal Hasan’s emergency request to stop his execution by firing squad, which is scheduled for Saturday. Hasan sought a stay so he could challenge his death sentence through a habeas corpus petition, a legal maneuver that could have delayed the execution by months or ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2019/09/nidal_hasan.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "SCOTUS Rules On Last-Minute Bid To Spare Fort Hood Terrorist From Firing Squad",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b131a06-1796413958.jpg?resize=1920%2C1440",
+          "imageAlt": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot",
+          "summary": "A U.S. F-16 went down near the Strait of Hormuz during a mission, and the pilot was rescued with help from a Saronic Corsair drone boat. President Donald Trump said the pilot was in great shape; while one report says the Pentagon suspects an Iranian shootdown, other outlets say the cause remains under investigation and could include mechanical failure.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+              "excerpt": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=1920%2C1440",
+              "imageAlt": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/04/pentagon-suspects-iran-downed-u-s-f-16-near-strait-of-hormuz-trump-says-rescued-pilot-in-great-shape/",
+              "source": "Breitbart",
+              "headline": "Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pilot in ‘Great Shape’",
+              "excerpt": "A U.S. F-16 fighter jet went down near the Strait of Hormuz on Friday in what the Pentagon suspects was an Iranian shootdown, with President Donald Trump confirming that the pilot had been rescued and was in “great shape.” The post Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pi",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/HXGftC2XoAAo4Yp-1-640x335.jpg",
+              "imageAlt": "Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pilot in ‘Great Shape’",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/trump-confirms-u-s-pilot-rescued-after-f-16-goes-down-near-strait-of-hormuz",
+              "source": "Daily Wire",
+              "headline": "Trump Confirms U.S. Pilot Rescued After F-16 Goes Down Near Strait Of Hormuz",
+              "excerpt": "An American pilot was rescued with the help of a drone boat Friday after his F-16 fighter jet went down near the Strait of Hormuz. President Donald Trump said the pilot was in good shape. According to The Wall Street Journal, the pilot was flying a mission near the waterway when the jet went down. ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2152622601-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Trump Confirms U.S. Pilot Rescued After F-16 Goes Down Near Strait Of Hormuz",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+              "source": "Fox News",
+              "headline": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+              "excerpt": "A U.S. F-16 pilot was rescued by a Saronic Corsair drone boat after crashing near the Strait of Hormuz, as officials say the cause remains unknown.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/f-16c-fighting-falcon-nevada-test-training-range.jpg?ve=1&tl=1",
+              "imageAlt": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/policy/defense/4824023/f-16-pilot-survive-down-strait-of-hormuz-drone-boat-rescue/",
+              "source": "Washington Examiner",
+              "headline": "F-16 pilot survives going down near Strait of Hormuz thanks to drone boat rescue",
+              "excerpt": "A U.S. fighter pilot survived his F-16 fighter jet going down near the Strait of Hormuz during a mission for the Iran war on Friday, before being rescued by American forces. President Donald Trump said the pilot is in “great shape” after being downed. The pilot was flying a mission near the waterway when the […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26272633408498.jpg?w=1024",
+              "imageAlt": "F-16 pilot survives going down near Strait of Hormuz thanks to drone boat rescue",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/4/f-16-goes-strait-hormuz-drone-boat-helps-rescue-pilot-says-us/",
+              "source": "Washington Times",
+              "headline": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot",
+              "excerpt": "President Trump said Friday that an F-16 fighter jet crashed in the Middle East but the pilot is \"fine\" and in \"great shape.\" The president, however, said it's unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/04/Strait_of_Hormuz_66464_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=1920%2C1440",
+          "imageAlt": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Russian Nuclear Weapons Center Reports 'Spontaneous' Deadly Gunpowder Explosion",
+          "summary": "Five people were killed in what Russian officials described as a spontaneous gunpowder detonation at the Federal Nuclear Center in Sarov. Officials said the blast occurred in an area without nuclear material and that there was no continuing threat.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+              "excerpt": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+              "imageAlt": "Five killed in explosion at Russian nuclear centre, officials say",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/national-security/2026/12/04/russian-nuclear-weapons-center-reports-spontaneous-deadly-gunpowder-explosion/",
+              "source": "Breitbart",
+              "headline": "Russian Nuclear Weapons Center Reports 'Spontaneous' Deadly Gunpowder Explosion",
+              "excerpt": "Russia’s Emergency Situations Ministry on Friday confirmed five deaths from a “spontaneous” gunpowder detonation at the Russian Federal Nuclear Center in Sarov. The center is Russia’s primary nuclear weapons research facility, but officials said the blast occurred in a part of the installation where no nuclear material was stored. The post <a rel=\"nofollow\" href=\"https://www.breitbart.com/national-security/2026/12/04/russian-nuclear-weapons-center-reports-spontaneous-deadly-gunpowder-e",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/AP26338493125154-640x335.jpg",
+              "imageAlt": "Russian Nuclear Weapons Center Reports 'Spontaneous' Deadly Gunpowder Explosion",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+          "imageAlt": "Five killed in explosion at Russian nuclear centre, officials say",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "World Economic Forum Announces Central Banker Christine Lagarde as Next Chair",
+          "summary": "Outgoing European Central Bank president Christine Lagarde has been selected to chair the World Economic Forum. Al Jazeera reports that she is expected to accept the offer and likely take up the role in March 2027.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+              "excerpt": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b130e9cb8-1796411036.jpg?resize=1920%2C1440",
+              "imageAlt": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.breitbart.com/europe/2026/12/04/world-economic-forum-announces-central-banker-lagarde-as-next-chair/",
+              "source": "Breitbart",
+              "headline": "World Economic Forum Announces Central Banker Christine Lagarde as Next Chair",
+              "excerpt": "The World Economic Forum has announced that outgoing European Central Bank president Christine Lagarde will lead the globalist organisation as its next chairwoman. The post World Economic Forum Announces Central Banker Christine Lagarde as Next Chair appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-631969948-2-640x335.jpg",
+              "imageAlt": "World Economic Forum Announces Central Banker Christine Lagarde as Next Chair",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b130e9cb8-1796411036.jpg?resize=1920%2C1440",
+          "imageAlt": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "summary": "The U.S. economy lost 6,000 jobs in November, contrary to economists’ expectation that 90,000 jobs would be added. The unemployment rate nevertheless fell to 4.0 percent, according to Breitbart’s report.",
+          "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
@@ -70,86 +411,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12cbdfb9a27-1796393951.jpg?resize=1688%2C1080",
-          "imageAlt": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Blast Inside Russia's Main Nuclear Research Center Kills Five",
-          "summary": "Five people were killed in an explosion at Russia’s main nuclear research centre in the secretive city of Sarov. Officials described the blast as an accident, said no radiation was released and told the BBC there was no wider threat.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Five killed in explosion at Russian nuclear centre, officials say",
-              "excerpt": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-              "imageAlt": "Five killed in explosion at Russian nuclear centre, officials say",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.breitbart.com/europe/2026/12/04/blast-inside-russias-main-nuclear-research-center-kills-five/",
-              "source": "Breitbart",
-              "headline": "Blast Inside Russia's Main Nuclear Research Center Kills Five",
-              "excerpt": "A blast at Russia's main nuclear research center in the secretive city of Sarov killed five people, authorities said Friday. Officials called it an accident and said that no radiation was released. The post Blast Inside Russia’s Main Nuclear Research Center Kills Five appeared first on Breitbart .</p",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/AP26338365260177-640x335.jpg",
-              "imageAlt": "Blast Inside Russia's Main Nuclear Research Center Kills Five",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/4/explosion-inside-russias-main-nuclear-research-center-kills-5/",
-              "source": "Washington Times",
-              "headline": "Blast inside Russia's main nuclear research center kills 5, with officials saying no radiation leak",
-              "excerpt": "A blast at Russia's main nuclear research center in the secretive city of Sarov killed five people, authorities said Friday. Officials called it an accident and said that no radiation was released.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/04/Russia_Nuclear__96_5_s1440x816.jpg?0f600a0a2a433846182416e29b528dd8356f8cf6",
-              "imageAlt": "Blast inside Russia's main nuclear research center kills 5, with officials saying no radiation leak",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-          "imageAlt": "Five killed in explosion at Russian nuclear centre, officials say",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+          "imageAlt": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
           "imageCredit": "BBC"
         },
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "summary": "Major technology companies are calling for stronger encryption after a rare cyber-security warning from the US National Security Agency. The warning urged companies linked to national security to upgrade their encryption systems amid concerns about the AI threat.",
+          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "summary": "Small planes were reported over Havana distributing leaflets calling for liberties, prompting condemnation from Cuba’s leadership. President Miguel Díaz-Canel described the incident as a clear counterrevolutionary provocation and a violation of Cuban airspace.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "NSA releases unprecedented alert about cyber security",
-              "excerpt": "The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-5-1796402602.png?resize=1920%2C1080&quality=80",
-              "imageAlt": "NSA releases unprecedented alert about cyber security",
+              "headline": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+              "excerpt": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b132339dc5e-1796416313.jpg?resize=1200%2C675",
+              "imageAlt": "Mystery planes over Havana: What happened and why is Cuba concerned?",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -162,12 +438,12 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "Tech companies issue urgent call for advanced security over AI threat",
-              "excerpt": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-              "imageAlt": "Tech companies issue urgent call for advanced security over AI threat",
+              "headline": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+              "excerpt": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+              "imageAlt": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -182,211 +458,9 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-5-1796402602.png?resize=1920%2C1080&quality=80",
-          "imageAlt": "NSA releases unprecedented alert about cyber security",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b132339dc5e-1796416313.jpg?resize=1200%2C675",
+          "imageAlt": "Mystery planes over Havana: What happened and why is Cuba concerned?",
           "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "FBI’s ‘Most Wanted Fraudster’ arrested after fleeing to Vietnam amid $142M Medicare fraud case",
-          "summary": "Emylee Thai, a former Houston-area laboratory owner accused in a $142 million Medicare fraud scheme, has been returned to Texas from Vietnam to face federal charges. Reports say she had been on the run since 2022 after allegedly cutting off an ankle monitor and fleeing under a false identity.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-              "excerpt": "Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-11-28T193356Z_717139988_RC2U5IAXZUY6_RTRMADP_3_USA-TRUMP-FBI-1796397597.jpg?resize=1920%2C1440",
-              "imageAlt": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/politics/fbi-most-wanted-fraudster-brought-back-us-fleeing-142m-medicare-fraud-case",
-              "source": "Fox News",
-              "headline": "FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case",
-              "excerpt": "Texas woman Emylee Thai, accused of a $142 million Medicare fraud scheme, allegedly cut off her ankle monitor and fled to Vietnam before her U.S. return.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/emylee-thai-1.jpg?ve=1&tl=1",
-              "imageAlt": "FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://nypost.com/2026/12/04/us-news/fbis-most-wanted-fraudster-arrested-after-fleeing-to-vietnam-amid-142m-medicare-fraud-case/",
-              "source": "New York Post",
-              "headline": "FBI’s ‘Most Wanted Fraudster’ arrested after fleeing to Vietnam amid $142M Medicare fraud case",
-              "excerpt": "Authorities brought Emylee Thai, 42, a former Houston-area laboratory owner on the FBI’s Most Wanted Fraudsters list, back to Texas from Vietnam, where prosecutors say she fled nearly four years ago using a false identity.",
-              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F1609314781233669-emylee-thai-42-former-150995926.jpg",
-              "imageAlt": "FBI’s ‘Most Wanted Fraudster’ arrested after fleeing to Vietnam amid $142M Medicare fraud case",
-              "outlet": "New York Post",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-11-28T193356Z_717139988_RC2U5IAXZUY6_RTRMADP_3_USA-TRUMP-FBI-1796397597.jpg?resize=1920%2C1440",
-          "imageAlt": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-          "summary": "The remains of six Indigenous South Americans who died after being exhibited in a Paris ‘human zoo’ are being returned home after 134 years. Reports say people from Amazon villages were lured to France with promises of money and a better life, displayed as ‘savages’, and later had their remains stored in museum vaults.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "‘Human zoos’: How France took 134 years to return Indigenous people",
-              "excerpt": "Victims of Paris's 'human zoos' were displayed as 'savages', their remains later stored in museum vaults.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12973b-1796380475.jpg?resize=1920%2C1440",
-              "imageAlt": "‘Human zoos’: How France took 134 years to return Indigenous people",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/3/134-years-6-indigenous-people-south-america-who-died-paris-human-zoo/",
-              "source": "Washington Times",
-              "headline": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-              "excerpt": "Promises of money and a better life in France lured the men, women and children from their villages and roots in the Amazon. But once in Paris, they were exhibited semi-naked like animals in so-called \"human zoos,\" made to play-act as savages for fee-paying crowds and their prejudices.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/03/France_Returning_Human_Remains_5_682_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12973b-1796380475.jpg?resize=1920%2C1440",
-          "imageAlt": "‘Human zoos’: How France took 134 years to return Indigenous people",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Trump Admin Hits Big Milestone In Crackdown On Foreign Truckers",
-          "summary": "Federal authorities say they have arrested more than 5,000 undocumented migrants who held commercial driver’s licences since September. Homeland Security Secretary Markwayne Mullin put the total at 5,188, describing the arrests as part of the Trump administration’s crackdown on foreign truckers.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/politics/2026/12/03/dhs-chief-says-5188-migrant-truckers-taken-off-the-road/",
-              "source": "Breitbart",
-              "headline": "DHS Chief Says 5,188 Migrant Truckers Taken off the Road",
-              "excerpt": "The Department of Transportation has helped federal agents arrest 5,188 illegal aliens for improperly holding commercial driver's licenses, Homeland Security Secretary Markwayne Mullin said Thursday. The post DHS Chief Says 5,188 Migrant Truckers Taken off the Road appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/Illegal-Alien-Driving-Commercial-Truck-640x335.jpeg",
-              "imageAlt": "DHS Chief Says 5,188 Migrant Truckers Taken off the Road",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=low; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/trump-admin-hits-big-milestone-in-crackdown-on-foreign-truckers",
-              "source": "Daily Wire",
-              "headline": "Trump Admin Hits Big Milestone In Crackdown On Foreign Truckers",
-              "excerpt": "Federal authorities have arrested more than 5,000 illegal immigrants who possessed commercial driver’s licenses since September, marking a major milestone in the Trump administration’s crackdown on foreign truckers. During a press conference Thursday, Department of Homeland Security Secretary Markwayne Mullin, who said he has had a commercial driver’s license since he was 21 years old, ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2304487988.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Trump Admin Hits Big Milestone In Crackdown On Foreign Truckers",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/Illegal-Alien-Driving-Commercial-Truck-640x335.jpeg",
-          "imageAlt": "DHS Chief Says 5,188 Migrant Truckers Taken off the Road",
-          "imageCredit": "Breitbart"
-        },
-        {
-          "title": "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea",
-          "summary": "A US Coast Guard crew seized 19,000 pounds of cocaine valued at $144 million during two incidents in the eastern Pacific over the Thanksgiving weekend. The operations took place on November 27 and 30 in international waters used for drug smuggling and included live fire, according to the reports.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/2nd-amendment/2026/12/04/coast-guard-opens-fire-on-alleged-drug-runners-seizes-over-144-million-worth-of-cocaine/",
-              "source": "Breitbart",
-              "headline": "Coast Guard Opens Fire on Alleged Drug Runners, Seizes Over $144 Million Worth of Cocaine",
-              "excerpt": "During operations on November 27 and 30 that included live fire, the U.S. Coast Guard seized over 140 million dollars of cocaine in the Eastern Pacific Ocean. The post Coast Guard Opens Fire on Alleged Drug Runners, Seizes Over $144 Million Worth of Cocaine appeared first on <a rel=\"nofollow\" href=\"https://www.breitbart",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/USS-Gridley-with-USCG-LEDET-640x335.png",
-              "imageAlt": "Coast Guard Opens Fire on Alleged Drug Runners, Seizes Over $144 Million Worth of Cocaine",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/policy/defense/4823180/coast-guard-seizes-144-million-dollars-worth-cocaine/",
-              "source": "Washington Examiner",
-              "headline": "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea",
-              "excerpt": "A Coast Guard crew assigned to international waters known for drug smuggling intercepted $144 million worth of cocaine in a three-day period during its recent deployment over Thanksgiving weekend. The Coast Guard announced Friday that the crew of the cutter Mohawk seized 19,000 pounds of cocaine coming from Colombia during two incidents in the eastern […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/261129-G-G0211-1003-e1796404453131.png?w=1000",
-              "imageAlt": "Coast Guard crew seizes $144 million worth of cocaine from smugglers at sea",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/USS-Gridley-with-USCG-LEDET-640x335.png",
-          "imageAlt": "Coast Guard Opens Fire on Alleged Drug Runners, Seizes Over $144 Million Worth of Cocaine",
-          "imageCredit": "Breitbart"
         }
       ]
     },
@@ -395,15 +469,15 @@
       "stories": [
         {
           "title": "Letters: Save Scandinavian studies!",
-          "summary": "A Spectator Australia item linked to this story is titled ‘At 75, I have become a Trotskyist again’ and says its author has returned to Trotskyism at age 75. The available excerpt says the change is not about Trotskyist politics or morals, but it provides no details about the digest title’s call to save Scandinavian studies.",
+          "summary": "The digest title calls for saving Scandinavian studies, but its sole linked Spectator Australia item instead presents a former doctor and prisoner’s argument about reforming jails. The excerpt says the author compares two state-run institutions encountered personally: healthcare and prison.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/at-75-i-have-become-a-trotskyist-again/",
+              "url": "https://www.spectator.com.au/2026/12/i-was-a-doctor-then-i-went-to-prison-heres-how-to-save-our-jails/",
               "source": "Spectator Australia",
-              "headline": "At 75, I have become a Trotskyist again",
-              "excerpt": "I have become a Trotskyist again at the age of 75. It is not the politics or morals of Comrade… The post At 75, I have become a Trotskyist again appeared first on The Spectator Australia . What to read next: EU students shou",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Peter-Hitchens-1969.jpg",
-              "imageAlt": "At 75, I have become a Trotskyist again",
+              "headline": "I was a doctor. Then I went to prison. Here’s how to save our jails",
+              "excerpt": "As a doctor who went to prison, I can’t help but compare the two state-run institutions I’ve spent so many… The post I was a doctor. Then I went to prison. Here’s how to save our jails appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/1",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Tim_Kerr_GettyImages_527514448.png",
+              "imageAlt": "I was a doctor. Then I went to prison. Here’s how to save our jails",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -417,21 +491,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Peter-Hitchens-1969.jpg",
-          "imageAlt": "At 75, I have become a Trotskyist again",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Tim_Kerr_GettyImages_527514448.png",
+          "imageAlt": "I was a doctor. Then I went to prison. Here’s how to save our jails",
           "imageCredit": "Spectator Australia"
         },
         {
-          "title": "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
-          "summary": "ABC News reports that US Secretary of State Marco Rubio set in motion a major national-security controversy involving Nvidia. The episode reportedly triggered White House infighting, heated hearings and calls for resignations, while Rubio has so far avoided being drawn into the fallout.",
+          "title": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
+          "summary": "Firefighters are working to contain a bushfire near Triabunna on Tasmania’s East Coast after it spread across 1,500 hectares. On Flinders Island, sustained westerly winds have enabled strategic back-burning ahead of a cold front expected on Monday.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-05/scott-bessent-marco-rubio-and-howard-lutnick-nvidia-scandal/107450666",
+              "url": "https://www.abc.net.au/news/2026-12-05/bushfires-continue-east-coast-flinders-island-tasmania/107465430",
               "source": "ABC Australia",
-              "headline": "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
-              "excerpt": "The US secretary of state set in motion what has become one of the country's biggest national security scandals, triggering White House infighting, fiery hearings and calls for resignations. But Marco Rubio has so far managed to sidestep the saga.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/257504b5d691466f9b875c1b83e8684a?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=75&width=862&height=485",
-              "imageAlt": "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
+              "headline": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
+              "excerpt": "Firefighters are working to contain a bushfire in the Triabunna area on Tasmania's East Coast that has spread to 1,500 hectares. On Flinders Island, sustained westerly winds have provided opportunities for strategic back-burning operations, ahead of a cold front expected on Monday.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/769846414ede39006fcd64b885c3387b?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=86&width=862&height=485",
+              "imageAlt": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -446,49 +520,49 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/257504b5d691466f9b875c1b83e8684a?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=75&width=862&height=485",
-          "imageAlt": "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/769846414ede39006fcd64b885c3387b?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=86&width=862&height=485",
+          "imageAlt": "Bushfire containment continues on Tasmania's East Coast and Flinders Island",
           "imageCredit": "ABC News"
         },
         {
-          "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-          "summary": "Artificial intelligence is reshaping recruitment from job advertisements and cover letters to interviews conducted by faceless avatars. The Guardian reports that jobseekers and recruiters are trying to outsmart one another as automated tools become embedded throughout the hiring process.",
+          "title": "The LNP fanned fury around youth crime to defeat Labor. The alleged Schoolies bashing leaves them exposed to the same rage",
+          "summary": "A Guardian analysis argues that Queensland’s LNP spent years amplifying victims’ stories and public concern about youth crime before winning government on a promise to address the issue. It says the alleged Schoolies bashing could now expose the party to the same anger, while warning that voters may turn to alternatives if they conclude both major parties have mishandled criminal justice.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/05/lnp-fanned-youth-crime-fury-defeat-labor-alleged-schoolies-bashing-queensland-exposed-rage-politics-ntwnfb",
               "source": "The Guardian Australia",
-              "headline": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-              "excerpt": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking “Open different doors. You may find a ‘you’ there that you never knew was yours,” reads my latest job application rejection letter from yet another recruiter. “Anything can happen,” promises the slightly mangled Mary Poppins quote. As a 36-year-old who once worked in communications, I’ve applied for jobs across three separate decades, which m",
-              "imageUrl": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=140&quality=85&auto=format&fit=max&s=6f787b598836f5421b79b60d873d150e",
-              "imageAlt": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+              "headline": "The LNP fanned fury around youth crime to defeat Labor. The alleged Schoolies bashing leaves them exposed to the same rage",
+              "excerpt": "If voters come to think the two major parties have bungled criminal justice issues, they will pivot to alternatives Before the Liberal National party was elected to fix Queensland’s “youth crime crisis”, it devised a relentless bad news strategy to help create the idea of a crisis that needed fixing. For almost four years in opposition, LNP MPs and their staffers spent considerable time and effort finding and amplifying stories about victims of crime, and others whose hardships co",
+              "imageUrl": "https://i.guim.co.uk/img/media/1366af6f98e40cc1044ac64d2333e60e39bc9ca7/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5a10f5b38dce4bb64b558a50c8ef4f35",
+              "imageAlt": "The LNP fanned fury around youth crime to defeat Labor. The alleged Schoolies bashing leaves them exposed to the same rage",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
               "bias": "Lean Left",
               "alignment": "Lean Left",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (shocking|bombshell|you won't believe|secret plot|exposed)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=140&quality=85&auto=format&fit=max&s=6f787b598836f5421b79b60d873d150e",
-          "imageAlt": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+          "imageUrl": "https://i.guim.co.uk/img/media/1366af6f98e40cc1044ac64d2333e60e39bc9ca7/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5a10f5b38dce4bb64b558a50c8ef4f35",
+          "imageAlt": "The LNP fanned fury around youth crime to defeat Labor. The alleged Schoolies bashing leaves them exposed to the same rage",
           "imageCredit": "The Guardian"
         },
         {
           "title": "Kim Jong-un has many reasons to be jolly",
-          "summary": "The Spectator Australia link attached to this story is an item titled ‘AI could be about to break the internet’. Its excerpt cites computer-science professor Scott Aaronson and a dramatically titled blog post, but supplies no details supporting the digest title about Kim Jong-un.",
+          "summary": "The digest title refers to Kim Jong-un, but its sole linked Spectator Australia item instead discusses Nigel Farage’s warning about another migrant wave. The excerpt attributes Europe’s rightward political shift to Angela Merkel’s decision to admit nearly a million migrants.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/ai-could-be-about-to-break-the-internet/",
+              "url": "https://www.spectator.com.au/2026/12/farage-is-smart-to-warn-about-another-migrant-wave/",
               "source": "Spectator Australia",
-              "headline": "AI could be about to break the internet",
-              "excerpt": "In a blog post entitled ‘HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT’ Scott Aaronson, a highly regarded professor of Computer Science… The post AI could be about to break the internet appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/what-the-review-of-the-bbcs-",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2307044081.jpg",
-              "imageAlt": "AI could be about to break the internet",
+              "headline": "Farage is smart to warn about another migrant wave",
+              "excerpt": "Europe’s seismic rightward shift is the result of the ‘idiocy’ of Angela Merkel opening the floodgates to almost a million… The post Farage is smart to warn about another migrant wave appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/farage-to-ram",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2308044345_e1796306597123.jpg",
+              "imageAlt": "Farage is smart to warn about another migrant wave",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -502,8 +576,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2307044081.jpg",
-          "imageAlt": "AI could be about to break the internet",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2308044345_e1796306597123.jpg",
+          "imageAlt": "Farage is smart to warn about another migrant wave",
           "imageCredit": "Spectator Australia"
         }
       ]
@@ -513,7 +587,7 @@
       "stories": [
         {
           "title": "T. Rowe Price raises $880M for late-stage startups",
-          "summary": "T. Rowe Price has raised about $880 million to invest in large late-stage startups before they go public. TechCrunch says the 89-year-old firm, best known for mutual funds, is targeting companies including Anthropic and Databricks.",
+          "summary": "T. Rowe Price has raised about $880 million to invest in large, late-stage startups before they go public. TechCrunch identifies Anthropic and Databricks as examples of the companies the 89-year-old mutual-fund firm is targeting.",
           "links": [
             {
               "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -541,7 +615,7 @@
         },
         {
           "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "summary": "Apple’s latest entry-level AirPods are on sale for $99, according to The Verge. The outlet says they are not its usual recommendation, but at that price Apple users would struggle to find a better set of earbuds.",
+          "summary": "Apple’s latest entry-level AirPods are on sale for $99. The Verge says they are not its usual recommendation but argues that, at this price, Apple users would struggle to find a better pair of earbuds.",
           "links": [
             {
               "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
@@ -568,8 +642,36 @@
           "imageCredit": "The Verge"
         },
         {
+          "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+          "summary": "The Guardian profiles AI minister Kanishka Narayan and credits him with persuading Prime Minister Andy Burnham to engage more seriously with how artificial intelligence could reshape government. The account says a report from the UK’s AI Safety Institute caught Narayan’s attention after he returned from a Silicon Valley conference.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+              "source": "The Guardian Technology",
+              "headline": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+              "excerpt": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he read something that stopped him in his tracks. As he made his way from Heathrow to the first in a series of constituency events across the country, the AI minister read a report from the UK’s AI Safety Institute (AISI) that made it clear the technology was developin",
+              "imageUrl": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e",
+              "imageAlt": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e",
+          "imageAlt": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+          "imageCredit": "The Guardian"
+        },
+        {
           "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-          "summary": "Government officials are making late additions on artificial intelligence to Andy Burnham’s 10-year plan as AI safety rises up the agenda. The Guardian reports that the effort follows a prime ministerial warning of a global ‘tipping point’ and King Charles’s call for ‘real urgency’ at a palace event with technology leaders.",
+          "summary": "Government officials are making late changes to Andy Burnham’s 10-year plan to add more policy on artificial intelligence, according to The Guardian. The push follows warnings from the prime minister about an AI-safety tipping point and a call from King Charles for real urgency.",
           "links": [
             {
               "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
@@ -596,44 +698,16 @@
           "imageCredit": "The Guardian"
         },
         {
-          "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-          "summary": "The European Commission has accused Meta of failing to protect Facebook and Instagram users from scam advertisements and the risk of severe financial losses. EU authorities say the alleged shortcomings put the company in breach of the Digital Services Act.",
+          "title": "Apple MacBook Pro M6 review: probably the last of its generation",
+          "summary": "The Guardian’s review says Apple’s base-model M6 MacBook Pro delivers a solid speed increase and exceptionally long battery life, with many features from higher-end models. It also says the £1,999 laptop is overshadowed by a newer design and may be among the last of its generation.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+              "url": "https://www.theguardian.com/technology/2026/nov/16/apple-macbook-pro-m6-review-battery-laptop",
               "source": "The Guardian Technology",
-              "headline": "EU accuses Meta of failing to protect users of its sites from scam ads",
-              "excerpt": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”. The European Commission said Meta was in breach of the EU’s Digital Services Act (DSA) over alleged failings to protect users from scammers. <a href=\"https://www.theguardi",
-              "imageUrl": "https://i.guim.co.uk/img/media/5bfe8b528cd6dd621f92717f27c4b1bf4683516f/356_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=06c0e52f0fac00d2f3274fc6f08e6196",
-              "imageAlt": "EU accuses Meta of failing to protect users of its sites from scam ads",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (shocking|bombshell|you won't believe|secret plot|exposed)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/5bfe8b528cd6dd621f92717f27c4b1bf4683516f/356_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=06c0e52f0fac00d2f3274fc6f08e6196",
-          "imageAlt": "EU accuses Meta of failing to protect users of its sites from scam ads",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
-          "summary": "The Guardian’s review says the musical levels remain the highlight of Rayman Legends Retold across PC, PlayStation 5, Nintendo Switch systems and Xbox. It argues that the platforming classic’s energetic visual overhaul has made the game worse rather than better.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/games/2026/dec/03/rayman-legends-retold-review",
-              "source": "The Guardian Technology",
-              "headline": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
-              "excerpt": "PC, PlayStation 5, Nintendo Switch/Switch 2, Xbox; Ubisoft Musical levels remain the highlight of this platforming classic, but a fizzing visual revamp has made it worse rather than better Absent limbs aside, there’s not really much remarkable about Rayman. He can run, he can jump, he can punch, he can float for a little while by twirling his quiff around like a helicopter. These kinds of abilities are – in terms of platformer game heroes, at least – pretty much par",
-              "imageUrl": "https://i.guim.co.uk/img/media/81a3a5d8a012c9a6ae860d24dfb9ed30a5f71148/0_19_1169_935/master/1169.jpg?width=140&quality=85&auto=format&fit=max&s=a79ec5df105f7c9edf87f90fa8d3d4d5",
-              "imageAlt": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
+              "headline": "Apple MacBook Pro M6 review: probably the last of its generation",
+              "excerpt": "Spec bump adds power to exceptionally long battery life in base-model Pro laptop, but is overshadowed by a new design Apple’s base-model MacBook Pro gets a solid speed bump, offering most of the features from its top-level siblings but in a design that has just been superseded and may soon be phased out. It is the starting model in Apple’s popular MacBook Pro line, but that doesn’t make it cheap. Costing from £1,999 (€2,299/$1,999/A$3,199) it is £300 or equivalent more than its pr",
+              "imageUrl": "https://i.guim.co.uk/img/media/4c96b521558527ff717e681f29a7b57c2290d1c5/876_477_5176_4141/master/5176.jpg?width=140&quality=85&auto=format&fit=max&s=47df7c2c086a84cc08483ce1acf64604",
+              "imageAlt": "Apple MacBook Pro M6 review: probably the last of its generation",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -647,8 +721,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/81a3a5d8a012c9a6ae860d24dfb9ed30a5f71148/0_19_1169_935/master/1169.jpg?width=140&quality=85&auto=format&fit=max&s=a79ec5df105f7c9edf87f90fa8d3d4d5",
-          "imageAlt": "Rayman Legends Retold review – where else are you going to find an ogre doing the Macarena?",
+          "imageUrl": "https://i.guim.co.uk/img/media/4c96b521558527ff717e681f29a7b57c2290d1c5/876_477_5176_4141/master/5176.jpg?width=140&quality=85&auto=format&fit=max&s=47df7c2c086a84cc08483ce1acf64604",
+          "imageAlt": "Apple MacBook Pro M6 review: probably the last of its generation",
           "imageCredit": "The Guardian"
         }
       ]
@@ -657,16 +731,16 @@
       "name": "Asia Pacific",
       "stories": [
         {
-          "title": "Power utility to build 15-MW solar plant in Oriental Mindoro town",
-          "summary": "The Oriental Mindoro Electric Cooperative plans to build a 15-megawatt solar plant on cooperative-owned land in Barangay Conrazon, Bansud. The project, undertaken with the National Electrification Administration, is intended to improve the province’s energy self-sufficiency and reduce electricity costs.",
+          "title": "Rethinking ayuda: Can cash aid lead to lasting livelihoods?",
+          "summary": "The Philippines has spent an estimated P1.384 trillion on major social-assistance programs as its social-protection system expanded over two decades. The Inquirer article asks how cash aid can move beyond temporary relief to help vulnerable Filipinos build sustainable livelihoods and escape poverty.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2352102/power-utility-to-build-15-mw-solar-plant-in-oriental-mindoro-town",
+              "url": "https://newsinfo.inquirer.net/2352465/rethinking-ayuda-can-cash-aid-lead-to-lasting-livelihoods",
               "source": "Philippine Daily Inquirer",
-              "headline": "Power utility to build 15-MW solar plant in Oriental Mindoro town",
-              "excerpt": "BANSUD, Oriental Mindoro — The Oriental Mindoro Electric Cooperative (ORMECO) will build its own 15‑megawatt solar power plant, fulfilling a long‑term goal to boost the province’s energy self‑sufficiency and lower electricity costs for consumers. The project, being undertaken in partnership with the National Electrification Administration (NEA), will be built on ORMECO‑owned land in Barangay Conrazon,",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/1000034588-scaled.jpg",
-              "imageAlt": "Power utility to build 15-MW solar plant in Oriental Mindoro town",
+              "headline": "Rethinking ayuda: Can cash aid lead to lasting livelihoods?",
+              "excerpt": "After spending an estimated P1.384 trillion on major social assistance programs, the Philippines faces a critical policy question: How can government aid go beyond providing temporary relief to help millions of Filipinos build sustainable livelihoods and escape poverty? Over the past two decades, Philippine social protection programs have expanded considerably, providing essential support to vulnerable",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/rethinking-ayuda-5dec2026.png",
+              "imageAlt": "Rethinking ayuda: Can cash aid lead to lasting livelihoods?",
               "outlet": "Philippine Daily Inquirer",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -680,13 +754,13 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/1000034588-scaled.jpg",
-          "imageAlt": "Power utility to build 15-MW solar plant in Oriental Mindoro town",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/rethinking-ayuda-5dec2026.png",
+          "imageAlt": "Rethinking ayuda: Can cash aid lead to lasting livelihoods?",
           "imageCredit": "Philippine Daily Inquirer"
         },
         {
           "title": "1,076 barangays at risk for flooding, landslides – DENR",
-          "summary": "The Philippines’ Mines and Geosciences Bureau has warned that 1,076 barangays could face flooding or landslides. The geohazard advisory was issued as rainfall associated with a low-pressure area was expected, drawing on forecasts from the national weather service.",
+          "summary": "The Philippines’ Department of Environment and Natural Resources warned that 1,076 barangays could face flooding or landslides. Its Mines and Geosciences Bureau issued the geohazard advisory amid rainfall expected from a low-pressure area, citing forecasts from the national weather service.",
           "links": [
             {
               "url": "https://newsinfo.inquirer.net/2352363/1076-barangays-at-risk-for-flooding-landslides-denr",
@@ -713,16 +787,16 @@
           "imageCredit": "Philippine Daily Inquirer"
         },
         {
-          "title": "DOTr pushes road openings, clearing operations to ease holiday gridlock",
-          "summary": "The digest title says the Department of Transportation is pushing road openings and clearing operations to ease holiday congestion. The linked Philippine Daily Inquirer report instead says Transportation Secretary Vince Dizon is relying on major railway projects due within the Marcos administration’s remaining 18 months to help the Philippines catch up with its Southeast Asian neighbours.",
+          "title": "PCSO chief named top gov’t exec",
+          "summary": "Philippine Charity Sweepstakes Office general manager Melquiades Robles received the Governance Commission for GOCCs’ 2026 Leadership Award at a ceremony in Manila. The PCSO also received three agency distinctions, including a Performance Evaluation System award and recognition among top performers.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2352165/dizon-banks-on-railway-projects-to-help-ph-catch-up-with-asean-neighbors",
+              "url": "https://newsinfo.inquirer.net/2352396/pcso-chief-named-top-govt-exec",
               "source": "Philippine Daily Inquirer",
-              "headline": "Dizon banks on railway projects to help PH catch up with Asean neighbors",
-              "excerpt": "MANILA, Philippines — Transportation Secretary Vince Dizon is banking on the completion of major railway projects within the remaining 18 months of the Marcos administration to help the Philippines catch up with its Southeast Asian neighbors in public transportation. The Philippines continues to lag behind other Southeast Asian countries in road and rail infrastructure, a",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/07/MRT-7-Depot-28July2026_3.jpg",
-              "imageAlt": "Dizon banks on railway projects to help PH catch up with Asean neighbors",
+              "headline": "PCSO chief named top gov’t exec",
+              "excerpt": "Philippine Charity Sweepstakes Office (PCSO) General Manager Melquiades Robles received the 2026 Leadership Award from the Governance Commission for GOCCs (GCG) in ceremonies held Thursday at the Philippine International Convention Center (PICC). The PCSO, as an agency, also earned three distinctions: winning a Performance Evaluation System (PES) award, ranking among the top performers in the",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Front-Page1342988.jpg",
+              "imageAlt": "PCSO chief named top gov’t exec",
               "outlet": "Philippine Daily Inquirer",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -736,21 +810,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/07/MRT-7-Depot-28July2026_3.jpg",
-          "imageAlt": "Dizon banks on railway projects to help PH catch up with Asean neighbors",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Front-Page1342988.jpg",
+          "imageAlt": "PCSO chief named top gov’t exec",
           "imageCredit": "Philippine Daily Inquirer"
         },
         {
-          "title": "Tie white ribbons on Christmas trees to reject corruption, bishop urges",
-          "summary": "Bishop Jose Colin Bagaforo of Kidapawan is urging Filipino families to tie white ribbons to their Christmas decorations as a sign of opposition to corruption. Bagaforo, who chairs the Inter-Religious Council for National Transformation, said the gesture could serve as a household reminder.",
+          "title": "Man nabbed with ‘shabu,’ M16 rifle in Maguindanao del Sur drug bust",
+          "summary": "Anti-narcotics officers, supported by police and military personnel, arrested a suspected high-value drug target in a buy-bust operation in Datu Paglas, Maguindanao del Sur. Operatives reported seizing 14 sachets of suspected crystal meth worth about P81,000 and an M16A4 rifle.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2352053/tie-white-ribbons-on-christmas-trees-to-reject-corruption-bishop-urges",
+              "url": "https://newsinfo.inquirer.net/2352499/man-nabbed-with-shabu-m16-rifle-in-maguindanao-del-sur-drug-bust",
               "source": "Philippine Daily Inquirer",
-              "headline": "Tie white ribbons on Christmas trees to reject corruption, bishop urges",
-              "excerpt": "MANILA, Philippines—A Catholic bishop is encouraging Filipino families to add white ribbons to their Christmas decorations, turning a familiar holiday tradition into a household expression of their opposition to corruption. Bishop Jose Colin Bagaforo of Kidapawan, who chairs the Inter-Religious Council for National Transformation (IRLCNT), said the gesture could serve as a reminder for families",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/02/Jose-Colin-Bagaforo-___PHOTO-FROM-CBCPNEWS.NET-9Feb26.png",
-              "imageAlt": "Tie white ribbons on Christmas trees to reject corruption, bishop urges",
+              "headline": "Man nabbed with ‘shabu,’ M16 rifle in Maguindanao del Sur drug bust",
+              "excerpt": "COTABATO CITY— Anti-narcotics operatives, backed by police and military personnel, arrested a suspected high-value drug target and seized an M16A4 rifle during a joint buy-bust operation in Barangay Mangadeg, Datu Paglas, Maguindanao del Sur, on Friday, Dec. 4. Operatives recovered 14 sachets containing suspected “shabu” (crystal meth), with an estimated street value of P81,000, along",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Man-nabbed-with-shabu-M16-rifle-in-Maguindanao-del-Sur-drug-bust-05December2026.jpg",
+              "imageAlt": "Man nabbed with ‘shabu,’ M16 rifle in Maguindanao del Sur drug bust",
               "outlet": "Philippine Daily Inquirer",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -764,21 +838,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/02/Jose-Colin-Bagaforo-___PHOTO-FROM-CBCPNEWS.NET-9Feb26.png",
-          "imageAlt": "Tie white ribbons on Christmas trees to reject corruption, bishop urges",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Man-nabbed-with-shabu-M16-rifle-in-Maguindanao-del-Sur-drug-bust-05December2026.jpg",
+          "imageAlt": "Man nabbed with ‘shabu,’ M16 rifle in Maguindanao del Sur drug bust",
           "imageCredit": "Philippine Daily Inquirer"
         },
         {
-          "title": "BOC chief lauds PNP for seizing ‘smuggled’ cigarettes in Batangas",
-          "summary": "Customs Commissioner Charlito Martin R. Mendoza praised Philippine police for intercepting eight 40-foot containers of suspected smuggled cigarettes in San Juan, Batangas, on December 3. Verification through the Container Monitoring System found that none of the containers had passed through designated channels, according to the report excerpt.",
+          "title": "Butuan City apologizes over ‘666’ opening act in Christmas show",
+          "summary": "The Butuan City government apologized after a band repeatedly recited “666” during the opening performance of a city-funded Christmas celebration. Following backlash from residents, local officials and online creators, the city pledged stricter vetting for future events.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2352164/boc-chief-lauds-pnp-for-seizing-smuggled-cigarettes-in-batangas",
+              "url": "https://newsinfo.inquirer.net/2352463/butuan-city-apologizes-over-666-opening-act-in-christmas-show",
               "source": "Philippine Daily Inquirer",
-              "headline": "BOC chief lauds PNP for seizing ‘smuggled’ cigarettes in Batangas",
-              "excerpt": "MANILA, Philippines — Customs Commissioner Charlito Martin R. Mendoza commended the Philippine National Police (PNP) on Friday for leading the successful interception of eight 40-foot containers loaded with suspected smuggled cigarettes on Dec. 3 in San Juan, Batangas. According to verification conducted by the Container Monitoring System, none of the eight containers passed through designated",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/07/CharlitoMartinMendoza-13July2026.jpg",
-              "imageAlt": "BOC chief lauds PNP for seizing ‘smuggled’ cigarettes in Batangas",
+              "headline": "Butuan City apologizes over ‘666’ opening act in Christmas show",
+              "excerpt": "SAN FRANCISCO, Agusan del Sur — The Butuan City government on Friday (Dev. 4) apologized and pledged stricter vetting for future events after a band’s opening performance repeatedly reciting the number “666” during a city-funded Christmas celebration drew backlash from residents, local officials, and content creators. In an official statement, city officials acknowledged that the",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2022/09/BUTUAN-AGUSAN-DEL-NORTE-MAP-09132022.jpg.png",
+              "imageAlt": "Butuan City apologizes over ‘666’ opening act in Christmas show",
               "outlet": "Philippine Daily Inquirer",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -787,13 +861,13 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/07/CharlitoMartinMendoza-13July2026.jpg",
-          "imageAlt": "BOC chief lauds PNP for seizing ‘smuggled’ cigarettes in Batangas",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2022/09/BUTUAN-AGUSAN-DEL-NORTE-MAP-09132022.jpg.png",
+          "imageAlt": "Butuan City apologizes over ‘666’ opening act in Christmas show",
           "imageCredit": "Philippine Daily Inquirer"
         }
       ]
@@ -802,8 +876,33 @@
       "name": "Business / Finance",
       "stories": [
         {
+          "title": "The Latest Gaza Hostages Freed: Women Whose Hamas Warnings Were Ignored",
+          "summary": "Four female soldiers stationed at Nahal Oz on the Gaza border were freed in a hostage swap after 15 months in captivity. The Wall Street Journal says their release followed a campaign by their families and identifies them as women whose warnings about Hamas had been ignored.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0",
+              "source": "Wall Street Journal",
+              "headline": "The Latest Gaza Hostages Freed: Women Whose Hamas Warnings Were Ignored",
+              "excerpt": "The swap for four soldiers stationed on the border of the Gaza Strip at Nahal Oz follows 15 months of captivity and a campaign by their families.",
+              "imageUrl": "",
+              "imageAlt": "The Latest Gaza Hostages Freed: Women Whose Hamas Warnings Were Ignored",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        },
+        {
           "title": "Data centers and startups face big changes with new permitting bill",
-          "summary": "The newly enacted Bipartisan American Affordability and Jobs Act is expected to significantly alter permitting for data centres and startups. TechCrunch reports that both sectors face major changes under the legislation.",
+          "summary": "The newly enacted Bipartisan American Affordability and Jobs Act is expected to significantly change permitting for data centers and startups. TechCrunch reports that the law’s effects will reach both large infrastructure projects and young technology companies.",
           "links": [
             {
               "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -830,44 +929,16 @@
           "imageCredit": "TechCrunch"
         },
         {
-          "title": "Hacks, AI and conspiracy theories: why are we having so many outages?",
-          "summary": "A series of outages affecting airlines, banks and technology companies including Microsoft and Apple has fuelled public suspicion that critical systems are under attack. The Guardian examines hacks, artificial intelligence and conspiracy theories in the wake of disruption that included the longest nationwide US aviation shutdown since 9/11.",
+          "title": "Googlebook review: Google’s new laptops are woefully underbaked",
+          "summary": "The Guardian’s review finds Google’s new Googlebook laptops strong on hardware but undermined by software flaws despite their premium pricing. The machines combine ChromeOS and Android, add close links with Android phones, and are positioned against products such as the MacBook Air and Microsoft Surface Laptop.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/nov/22/hacks-ai-internet-outages-airlines-banks-microsoft-apple",
+              "url": "https://www.theguardian.com/technology/2026/oct/20/googlebook-review-google-laptops-chromeos-android",
               "source": "The Guardian Technology",
-              "headline": "Hacks, AI and conspiracy theories: why are we having so many outages?",
-              "excerpt": "After chaos at airlines, banks and companies from Microsoft to Apple, people have become convinced the world’s systems are under attack Nicole Reindorf’s American Airlines flight was ready for takeoff in Phoenix when the pilot came on the intercom and announced what was to become the longest nationwide aviation shutdown since 9/11 . Reindorf, 70, had seen the headlines hours before about a <a href=\"https://www.theguardia",
-              "imageUrl": "https://i.guim.co.uk/img/media/917aeeec17f3bee46d98e2201997eb1f9a0b316c/0_807_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=d4752a8d74606eaec6916b68b2a9c81d",
-              "imageAlt": "Hacks, AI and conspiracy theories: why are we having so many outages?",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (rumours|unverified|alleged without evidence|speculation|conspiracy)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/917aeeec17f3bee46d98e2201997eb1f9a0b316c/0_807_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=d4752a8d74606eaec6916b68b2a9c81d",
-          "imageAlt": "Hacks, AI and conspiracy theories: why are we having so many outages?",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-          "summary": "Bernie Sanders has described the rapid growth of artificial intelligence as a national emergency and urged US lawmakers to heed warnings from scientists and experts. In a Senate floor speech, he argued that AI threatens millions of jobs, privacy rights and emotional wellbeing, and called for action to prevent a wider catastrophe.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-              "source": "The Guardian Technology",
-              "headline": "Let me be clear: AI is a national emergency",
-              "excerpt": "On the Senate floor, Sanders urged lawmakers to take the warnings of scientists and experts seriously, and to act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many millions of jobs. It poses a threat to privacy rights in America. It poses a threat to the emotional well",
-              "imageUrl": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
-              "imageAlt": "Let me be clear: AI is a national emergency | Bernie Sanders",
+              "headline": "Googlebook review: Google’s new laptops are woefully underbaked",
+              "excerpt": "Great hardware let down by software flaws on these pricey machines that combine ChromeOS with Android Google’s attempt to create a new type of laptop to compete with Windows and macOS machines is finally here, combining the best of ChromeOS and Android into the new Googlebook. With advanced links to Android phones and the best of Google built in, can these Googlebooks really compete with a MacBook Air or Surface Laptop? I took two for a spin to find out. For years, Chromebooks hav",
+              "imageUrl": "https://i.guim.co.uk/img/media/ee163d0f417072d3807edd7c97356a837cab552d/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=59d1eaf57c50629ea7031ac8a6d4f572",
+              "imageAlt": "Googlebook review: Google’s new laptops are woefully underbaked",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -881,65 +952,59 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
-          "imageAlt": "Let me be clear: AI is a national emergency | Bernie Sanders",
+          "imageUrl": "https://i.guim.co.uk/img/media/ee163d0f417072d3807edd7c97356a837cab552d/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=59d1eaf57c50629ea7031ac8a6d4f572",
+          "imageAlt": "Googlebook review: Google’s new laptops are woefully underbaked",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "The holidays are here. Our 150 favorite holiday gifts",
-          "summary": "The Guardian has published a holiday gift guide assembled after a year of product testing and several months focused on gifts. Although the headline advertises 150 favourites, the available excerpt says the team curated 145 presents to make gift shopping easier.",
+          "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+          "summary": "Beijing has signaled a willingness to engage with President Trump’s team, including officials who have previously criticized China. The Wall Street Journal reports that China’s foreign minister spoke by phone with Secretary of State Marco Rubio, a longstanding Beijing critic.",
           "links": [
             {
-              "url": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
-              "source": "The Guardian Technology",
-              "headline": "The holidays are here. Our 150 favorite holiday gifts",
-              "excerpt": "The holidays are here. Our team spent a year testing products, and the last few months obsessively testing gifts of all kinds Nothing says holiday cheer quite like panic-browsing websites and p between 47 open tabs in market of the perfect gift . But finding an item that elicits delight is one of the best parts of this time of year, when you have a little help. So we’ve curated 145 presents to reclaim holid",
-              "imageUrl": "https://i.guim.co.uk/img/media/20d2330e5f473bbce3a0a217a7f06fea87fb32a7/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=8c1c1bf27636df70e303038abf60b80c",
-              "imageAlt": "The holidays are here. Our 150 favorite holiday gifts",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
+              "url": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
+              "source": "Wall Street Journal",
+              "headline": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+              "excerpt": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
+              "imageUrl": "",
+              "imageAlt": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
               "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "high",
               "reliability": "high",
               "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/20d2330e5f473bbce3a0a217a7f06fea87fb32a7/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=8c1c1bf27636df70e303038abf60b80c",
-          "imageAlt": "The holidays are here. Our 150 favorite holiday gifts",
-          "imageCredit": "The Guardian"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         },
         {
-          "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-          "summary": "Plans for 140 UK datacentres could give the sector annual electricity demand of 153 terawatt-hours, according to an analysis by the Guardian and SourceMaterial. The pipeline is described as Europe’s largest and could consume more than half the electricity used by the entire UK in 2025.",
+          "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+          "summary": "President Trump said Colombia would accept deportees, bringing a tariff standoff between the two countries to an end. The Wall Street Journal places the dispute within Trump’s early second-term immigration push, during which ICE made more than 900 arrests on Sunday.",
           "links": [
             {
-              "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-              "source": "The Guardian Technology",
-              "headline": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-              "excerpt": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds Plans to build 140 datacentres in the UK could leave the sector using more than half the electricity used by the whole country in 2025, an investigation has found. The UK’s datacentre pipeline is the biggest in Europe, the Guardian and SourceMaterial found in a collaborative",
-              "imageUrl": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=140&quality=85&auto=format&fit=max&s=522302f51ca9e5069f1720088ad69ce0",
-              "imageAlt": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
+              "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+              "source": "Wall Street Journal",
+              "headline": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+              "excerpt": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+              "imageUrl": "",
+              "imageAlt": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
               "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (opinion|op-ed|analysis|sponsored|advertorial|promoted)",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=140&quality=85&auto=format&fit=max&s=522302f51ca9e5069f1720088ad69ce0",
-          "imageAlt": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-          "imageCredit": "The Guardian"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         }
       ]
     }
