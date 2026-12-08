@@ -1,0 +1,985 @@
+{
+  "id": "2026-12-09-expanded",
+  "date": "2026-12-09",
+  "title": "Daily Source Digest",
+  "generatedAt": "2026-12-09T03:00:16.376240",
+  "note": "Daily source-balanced news digest — morning update.",
+  "updatedAt": "2026-12-09T03:00:16",
+  "sections": [
+    {
+      "name": "World / Geopolitics",
+      "stories": [
+        {
+          "title": "Right-Wing Party Scores Historic Breakthrough, Shaking Germany’s Political Establishment",
+          "summary": "The Alternative for Germany has taken control of a German state government for the first time since the Second World War after Ulrich Siegmund was elected governor of Saxony-Anhalt. The BBC says Germany’s chancellor called the result a “profound turning-point”, while the Daily Wire reports that Siegmund secured an absolute majority in a second ballot.",
+          "links": [
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/8/far-right-government-lead-german-state-first-time-since-nazi-era/",
+              "source": "Washington Times",
+              "headline": "A far-right party will lead a German state for the first time since the Nazi era",
+              "excerpt": "A far-right government will lead a German state for the first time since World War II.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/08/APTOPIX_Germany_Far_Right_8_674_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "A far-right party will lead a German state for the first time since the Nazi era",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Left",
+              "alignment": "Left",
+              "alignmentBasis": "article-text: Left cue(s): (far-right|hard-right|right-wing extremis[mt]|authoritarian)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Far right takes power in German state for first time since World War Two",
+              "excerpt": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+              "imageAlt": "Far right takes power in German state for first time since World War Two",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.dailywire.com/news/right-wing-party-scores-historic-breakthrough-shaking-germanys-political-establishment",
+              "source": "Daily Wire",
+              "headline": "Right-Wing Party Scores Historic Breakthrough, Shaking Germany’s Political Establishment",
+              "excerpt": "In a historic political shift, Germany’s right-wing Alternative for Germany (AfD) party is set to lead a state government for the first time since World War II. Regional lawmakers elected AfD candidate Ulrich Siegmund as governor of Saxony-Anhalt. After falling short in the first round, Siegmund secured an absolute majority on the second ballot. The ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2308814323-1-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Right-Wing Party Scores Historic Breakthrough, Shaking Germany’s Political Establishment",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/08/APTOPIX_Germany_Far_Right_8_674_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+          "imageAlt": "A far-right party will lead a German state for the first time since the Nazi era",
+          "imageCredit": "Washington Times"
+        },
+        {
+          "title": "Chinese CEO indicted on charges of conspiring to divert Nvidia tech to China",
+          "summary": "US authorities have charged Chinese businessman Shuwei “Sam” Shao over an alleged conspiracy to divert advanced Nvidia technology to China. The reports link the case to Singaporean cloud-computing company Megaspeed and allege that Shao financed the acquisition and shipment of servers equipped with Nvidia graphics technology.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+              "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+              "imageAlt": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://nypost.com/2026/12/08/business/chinese-businessman-charged-with-conspiring-with-megaspeed-to-divert-nvidia-chips-to-china/",
+              "source": "New York Post",
+              "headline": "Chinese businessman charged with conspiring with Megaspeed to divert Nvidia chips to China",
+              "excerpt": "An indictment unsealed Tuesday alleges Shuwei “Sam” Shao, 52, the owner of several Chinese businesses, conspired to divert Nvidia chips to China.",
+              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Falice-jensen-huang-drinking-png-148137733.jpg?w%3D1024",
+              "imageAlt": "Chinese businessman charged with conspiring with Megaspeed to divert Nvidia chips to China",
+              "outlet": "New York Post",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/justice/4826566/chinese-ceo-indicted-for-conspiring-to-divert-nvidia-tech-to-china/",
+              "source": "Washington Examiner",
+              "headline": "Chinese CEO indicted on charges of conspiring to divert Nvidia tech to China",
+              "excerpt": "The Justice Department announced charges Tuesday against a Chinese CEO accused of participating in a multibillion-dollar conspiracy to illegally divert advanced Nvidia technology to China on behalf of a Singaporean cloud computing company facing mounting scrutiny in Washington. Shuwei “Sam” Shao, 52, allegedly financed the acquisition and shipment of computer servers equipped with Nvidia graphics […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-12-40-PM-1431.jpg?w=1024",
+              "imageAlt": "Chinese CEO indicted on charges of conspiring to divert Nvidia tech to China",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Company",
+              "alignment": "Company",
+              "alignmentBasis": "article-text: company provenance cue(s): (company|startup|earnings|shares|stock|ipo|product launch|quarterly results), (ceo|founder|investors|funding round|acquisition|merger)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department); article-text lowers reliability: (rumours|unverified|alleged without evidence|speculation|conspiracy)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+          "imageAlt": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Christopher Nolan’s ‘The Odyssey’ Leads Golden Globes Nominations with 9 Nods",
+          "summary": "Christopher Nolan’s film The Odyssey leads nominations for the 84th Golden Globes with nine nods. The showing establishes the film as an early awards-season frontrunner as Hollywood’s campaign gets under way.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Snubs and surprises from this year's Golden Globe nominations",
+              "excerpt": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e9/live/524ee6e0-f289-11f1-a094-5fdc692f3e33.jpg",
+              "imageAlt": "Snubs and surprises from this year's Golden Globe nominations",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/entertainment/2026/12/07/christopher-nolans-the-odyssey-leads-golden-globes-nominations-with-9-nods/",
+              "source": "Breitbart",
+              "headline": "Christopher Nolan’s ‘The Odyssey’ Leads Golden Globes Nominations with 9 Nods",
+              "excerpt": "Christopher Nolan’s “The Odyssey” dominated nominations to the 84th Golden Globes on Monday, in an early awards-season show of force for the Oscar front-runner. The post Christopher Nolan’s ‘The Odyssey’ Leads Golden Globes Nominations with 9 Nods appeared first on Breitbart .</p",
+              "imageUrl": "https://media.breitbart.com/media/2026/07/odyssey2-640x335.jpg",
+              "imageAlt": "Christopher Nolan’s ‘The Odyssey’ Leads Golden Globes Nominations with 9 Nods",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e9/live/524ee6e0-f289-11f1-a094-5fdc692f3e33.jpg",
+          "imageAlt": "Snubs and surprises from this year's Golden Globe nominations",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "AOC announces Senate bid, forgoing campaign for president",
+          "summary": "US Representative Alexandria Ocasio-Cortez says she will run for the Senate in 2028 rather than seek the presidency. She is seeking to replace Senate Minority Leader Chuck Schumer, who has announced his retirement.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "AOC announces Senate bid, forgoing campaign for president",
+              "excerpt": "US House Representative and progressive leader Alexandria Ocasio-Cortez says she’ll run for Senate in 2028.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "AOC announces Senate bid, forgoing campaign for president",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+              "excerpt": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
+              "imageAlt": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796750288.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "AOC announces Senate bid, forgoing campaign for president",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Pal of Jacky Liang’s accused murderer, 13, defends subway stomper: ‘He’s a sweet little boy’",
+          "summary": "Charges against teenage suspects in the New York subway killing of Chinese immigrant chef Liang Jie “Jacky” Cai have been upgraded to murder. A friend defended the accused 13-year-old, who was 12 at the time of the attack, saying he had been outside trying to have fun with friends.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+              "excerpt": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+              "imageAlt": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://nypost.com/2026/12/08/us-news/pal-defends-jacky-liangs-accused-murderer-13-as-sweet-little-boy/",
+              "source": "New York Post",
+              "headline": "Pal of Jacky Liang’s accused murderer, 13, defends subway stomper: ‘He’s a sweet little boy’",
+              "excerpt": "The boy — only 12 when he attacked immigrant chef Jie Cai “Jacky” Liang the night before Thanksgiving — \"was outside trying to have fun with his friends,” the friend told reporters.",
+              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnyc-subway-asian-chef-attack-teen-suspect-comp.jpg?quality%3D90%26strip%3Dall",
+              "imageAlt": "Pal of Jacky Liang’s accused murderer, 13, defends subway stomper: ‘He’s a sweet little boy’",
+              "outlet": "New York Post",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+          "imageAlt": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Trump Grants Mamdani's Visa Requests for Families of Jacky Liang and Flatbush Building Collapse Victims",
+          "summary": "The story title says President Trump granted visa requests sought by Mamdani for families affected by Jacky Liang’s killing and a Flatbush building collapse. The linked reports focus on the public response to Liang’s death, saying a fundraiser for his family received more than $6 million, with one outlet putting the total above $7 million.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/tech/2026/12/07/fundraiser-family-slain-brooklyn-chef-jacky-liang-reaches-6-million/",
+              "source": "Breitbart",
+              "headline": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
+              "excerpt": "A fundraiser for the family of Jacky Jie Cai Liang, a 42-year-old Chinese immigrant chef who was fatally assaulted while returning home from work on Thanksgiving Eve, has reached over $6 million in donations. The post Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million appeared first on <a rel=\"nofollow\" href=\"https://w",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/dec5-2026-march-across-Brooklyn-Bridge-Jacky-Jie-Cai-Liang-getty-640x335.jpg",
+              "imageAlt": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/8/7m-donated-gofundme-family-chinese-immigrant-beaten-death-brooklyn/",
+              "source": "Washington Times",
+              "headline": "Over $7M donated to GoFundMe for family of Chinese immigrant beaten to death in Brooklyn subway",
+              "excerpt": "More than $7 million has been donated to GoFundMe for the family of \"Jacky\" Liang Jie Cai after he was beaten and killed in a Brooklyn subway.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/07/New_York_Subway_Attack_466_1_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Over $7M donated to GoFundMe for family of Chinese immigrant beaten to death in Brooklyn subway",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/dec5-2026-march-across-Brooklyn-Bridge-Jacky-Jie-Cai-Liang-getty-640x335.jpg",
+          "imageAlt": "Fundraiser for Family of Slain Brooklyn Chef Jacky Liang Reaches over $6 Million",
+          "imageCredit": "Breitbart"
+        },
+        {
+          "title": "Sen. Murphy to Be Discharged from Rehab After Stroke: 'I'm Going to Be a Better Senator'",
+          "summary": "Connecticut Democratic Senator Chris Murphy says he is leaving a rehabilitation facility and returning home as he recovers from a hemorrhagic stroke suffered in October. Murphy said the experience would make him a better senator.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/07/sen-murphy-to-be-discharged-rehab-after-stroke-im-going-to-be-better-senator/",
+              "source": "Breitbart",
+              "headline": "Sen. Murphy to Be Discharged from Rehab After Stroke: 'I'm Going to Be a Better Senator'",
+              "excerpt": "Sen. Chris Murphy is being discharged from a rehabilitation center and is set to head home this week after suffering a stroke in October. The post Sen. Murphy to Be Discharged from Rehab After Stroke: ‘I’m Going to Be a Better Senator’ appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/Chris-Murphy-640x335.jpg",
+              "imageAlt": "Sen. Murphy to Be Discharged from Rehab After Stroke: 'I'm Going to Be a Better Senator'",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.foxnews.com/politics/sen-chris-murphy-leaving-rehab-facility-stroke-recovery",
+              "source": "Fox News",
+              "headline": "Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery",
+              "excerpt": "Democratic Sen. Chris Murphy of Connecticut, who has been recovering after suffering a stroke, said that he will be departing from rehab.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/chris-murphy-2-1.jpg?ve=1&tl=1",
+              "imageAlt": "Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/Chris-Murphy-640x335.jpg",
+          "imageAlt": "Sen. Murphy to Be Discharged from Rehab After Stroke: 'I'm Going to Be a Better Senator'",
+          "imageCredit": "Breitbart"
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "stories": [
+        {
+          "title": "The cause endures. So do the excuses…",
+          "summary": "A Spectator Australia commentary argues that Australia has a major censorship problem driven by governments. It says authorities seek to censor, shadow-ban and control public discourse.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/australia-has-a-problem-with-the-c-word/",
+              "source": "Spectator Australia",
+              "headline": "Australia has a problem with the C-word",
+              "excerpt": "Australia has a huge problem with censorship. It’s a government problem. Our governments want to censor, shadow ban, control what… The post Australia has a problem with the C-word appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/11/australias-decline-is-accele",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/allan-5-dec_post.jpg",
+              "imageAlt": "Australia has a problem with the C-word",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/allan-5-dec_post.jpg",
+          "imageAlt": "Australia has a problem with the C-word",
+          "imageCredit": "Spectator Australia"
+        },
+        {
+          "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+          "summary": "Australia Post says five million customers were affected by a cyberattack, while Woolworths has temporarily shut online shopping and Everyday Rewards after a separate potential breach affecting Australia and New Zealand. ABC reports that the supermarket’s website and rewards program remained unavailable after its second cyber incident in less than a week.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+              "source": "The Guardian Australia",
+              "headline": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+              "excerpt": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second",
+              "imageUrl": "https://i.guim.co.uk/img/media/f034c27ead66c4e73877c5ee47ed52c78944d21a/1333_0_6663_5331/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=7da6431ae8938a924f6fc286ef1ff32e",
+              "imageAlt": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
+              "source": "ABC Australia",
+              "headline": "Woolworths still reeling from cyber attack as online services remain shut down",
+              "excerpt": "The website and rewards program of Australia's largest supermarket remain \"temporarily unavailable\" after its second cyber incident in under a week.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/a049d40ab19ac4fd71ccc3c6f6f8a2d2?impolicy=wcms_crop_resize&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485",
+              "imageAlt": "Woolworths still reeling from cyber attack as online services remain shut down",
+              "outlet": "ABC News",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/f034c27ead66c4e73877c5ee47ed52c78944d21a/1333_0_6663_5331/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=7da6431ae8938a924f6fc286ef1ff32e",
+          "imageAlt": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "A year on from the Bondi terror attack, the anniversary is just one chapter in the journey of grief for bereaved families | Christopher Hall",
+          "summary": "A year after two gunmen attacked a Hanukkah celebration at Bondi Beach, bereaved families continue to navigate the anniversary in different ways. The Guardian commentary says decisions about commemorating the attack, which killed 15 people and injured 40, should belong to the families, whether they choose public ceremonies or private remembrance.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/09/bondi-beach-shooting-attack-first-anniversary-bereaved-families-ntwnfb",
+              "source": "The Guardian Australia",
+              "headline": "A year on from the Bondi terror attack, the anniversary is just one chapter in the journey of grief for bereaved families",
+              "excerpt": "How the day is marked should belong to the families. Some will want public ceremonies, others a candle lit at home and the door closed On 14 December 2025, two gunmen opened fire on a Hanukah celebration at Bondi beach in Sydney. Fifteen people were killed – the youngest was just 10 and the oldest 87 – and 40 others were injured. In the days that followed, thousands came to the Bondi Pavilion with flowers and handwritten notes. A month later, on 22 January, the country observed a nation",
+              "imageUrl": "https://i.guim.co.uk/img/media/ce9db40ae58dca370ffaba6574d76c034e6714c1/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f798f02ef1035271ef156adc855073a2",
+              "imageAlt": "A year on from the Bondi terror attack, the anniversary is just one chapter in the journey of grief for bereaved families | Christopher Hall",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/ce9db40ae58dca370ffaba6574d76c034e6714c1/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f798f02ef1035271ef156adc855073a2",
+          "imageAlt": "A year on from the Bondi terror attack, the anniversary is just one chapter in the journey of grief for bereaved families | Christopher Hall",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "King Albo is dead, long live King Weathercock",
+          "summary": "A Spectator Australia commentary criticises the direction of the country and its political leadership under the headline “King Albo is dead, long live King Weathercock”. It argues that Australia has long hovered near mediocrity despite its resources, talent and good fortune.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/king-albo-is-dead-long-live-king-weathercock/",
+              "source": "Spectator Australia",
+              "headline": "King Albo is dead, long live King Weathercock",
+              "excerpt": "Australia has always teetered on the edge of mediocrity, despite its incredible resources, talent, and luck. Some of our prime… The post King Albo is dead, long live King Weathercock appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/11/on-any-sunday-under-",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-2306922522.jpg",
+              "imageAlt": "King Albo is dead, long live King Weathercock",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-2306922522.jpg",
+          "imageAlt": "King Albo is dead, long live King Weathercock",
+          "imageCredit": "Spectator Australia"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "title": "Roblox’s AI game-making tool is rolling out in the US",
+          "summary": "Roblox is rolling out its AI-assisted Build game-creation feature in the United States, allowing users to make games on mobile phones through prompts. The company says more than 1.3 million players have already used Build to create over 300,000 games.",
+          "links": [
+            {
+              "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+              "source": "The Verge",
+              "headline": "Roblox’s AI game-making tool is rolling out in the US",
+              "excerpt": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US <a href=\"https://about.",
+              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "imageAlt": "Roblox’s AI game-making tool is rolling out in the US",
+              "outlet": "The Verge",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+              "source": "TechCrunch",
+              "headline": "Roblox brings its AI game creation tool Build to the US",
+              "excerpt": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+              "imageAlt": "Roblox brings its AI game creation tool Build to the US",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "imageAlt": "Roblox’s AI game-making tool is rolling out in the US",
+          "imageCredit": "The Verge"
+        },
+        {
+          "title": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+          "summary": "The Nintendo Wii is being revisited on its 20th anniversary as competitors, marketers and players reflect on the console’s appeal. The retrospective highlights its motion-based controls, playful presentation and the sense of novelty it created when players first encountered games such as virtual tennis.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/games/2026/dec/08/it-felt-like-magic-a-glimpse-of-the-future-the-nintendo-wii-at-20",
+              "source": "The Guardian Technology",
+              "headline": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+              "excerpt": "Jazzy jingles, kinetic controls, chaos for French-speakers … as Nintendo’s most playful console turns 20, its competitors, marketers and appreciators reflect on what made it special I vividly remember the first time I saw the Nintendo Wii. I was Christmas shopping at a Virgin Megastore with my mum in 2006, and we’d noticed a crowd gathering near the escalator. A woman was swinging a strange white remote in front of a giant plasma TV, her movements mirrored on a virtual tennis court. To",
+              "imageUrl": "https://i.guim.co.uk/img/media/607ea7db2881697c813acfaafff2a0788a4669a2/194_0_2226_1782/master/2226.jpg?width=140&quality=85&auto=format&fit=max&s=8f5c30ab25a32c2685783681e961ce15",
+              "imageAlt": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/607ea7db2881697c813acfaafff2a0788a4669a2/194_0_2226_1782/master/2226.jpg?width=140&quality=85&auto=format&fit=max&s=8f5c30ab25a32c2685783681e961ce15",
+          "imageAlt": "‘It felt like magic, a glimpse of the future’: the Nintendo Wii at 20",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+          "summary": "People are increasingly turning to chatbots for relationship advice, including help with breakups and decisions about fidelity. The Guardian reports that large language models are not only assisting users through separations but can also become a factor in couples breaking apart.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+              "source": "The Guardian Technology",
+              "headline": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+              "excerpt": "As people increasingly ask chatbots for relationship advice, LLMs are also becoming the impetus for couples rupturing The breakup text Nik Salah received from a woman he had been casually seeing was straightforward enough, if a little cold. She had been thinking a lot about the relationship, the text said, and while nothing was wrong, her feelings toward Salah had changed. She did not wish to stay friends, and requested no further contact. She also told him this was “hard for [her",
+              "imageUrl": "https://i.guim.co.uk/img/media/a1a875dc0e78fac4505f6c01d622d9bc9a183201/0_0_4028_3221/master/4028.jpg?width=140&quality=85&auto=format&fit=max&s=b69da40c2a776686adf1b8d92b183d08",
+              "imageAlt": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/a1a875dc0e78fac4505f6c01d622d9bc9a183201/0_0_4028_3221/master/4028.jpg?width=140&quality=85&auto=format&fit=max&s=b69da40c2a776686adf1b8d92b183d08",
+          "imageAlt": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
+          "summary": "The Sonos Beam Ultra packs nine speakers into a compact soundbar designed to deliver clearer dialogue, strong music playback, powerful bass and Dolby Atmos sound. The review says a dedicated centre channel and additional speakers improve on the longstanding Beam while keeping the unit small enough for a typical TV setup.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/08/sonos-beam-ultra-review-best-compact-soundbar-tv-upgrade",
+              "source": "The Guardian Technology",
+              "headline": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
+              "excerpt": "New bar packs nine speakers into small footprint for crystal clear dialogue, quality music, surpringly powerful bass and all the Dolby Atmos trimmings Sonos’s latest soundbar squeezes nine speakers for superb sound quality into a compact and light package, capable of filling your room with immersive music without taking up half your TV unit. The new Beam Ultra takes the longstanding fan favourite Beam and adds better dialogue from a dedicated centre channel and two speakers in the",
+              "imageUrl": "https://i.guim.co.uk/img/media/355352c76207d9b060095d8189703701f908591f/1092_720_4406_3525/master/4406.jpg?width=140&quality=85&auto=format&fit=max&s=ead1b5be7059f32f6b35244d2d104a13",
+              "imageAlt": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/355352c76207d9b060095d8189703701f908591f/1092_720_4406_3525/master/4406.jpg?width=140&quality=85&auto=format&fit=max&s=ead1b5be7059f32f6b35244d2d104a13",
+          "imageAlt": "Sonos Beam Ultra review: the best compact soundbar for a serious TV upgrade",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+          "summary": "Incoming US Senate majority leader Chuck Schumer has outlined the Democrats’ priorities for the next Congress in a Senate floor speech. His agenda includes reversing healthcare cuts, ending the war with Iran, rewriting the tax code and regulating artificial intelligence.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+              "source": "The Guardian Technology",
+              "headline": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+              "excerpt": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader, Chuck Schumer, on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor,",
+              "imageUrl": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=140&quality=85&auto=format&fit=max&s=b05b841655bb763aa488fd0b90d6c7d5",
+              "imageAlt": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/55f4173d2eac487826672c5d9ad5db065ecede9d/397_0_3972_3179/master/3972.jpg?width=140&quality=85&auto=format&fit=max&s=b05b841655bb763aa488fd0b90d6c7d5",
+          "imageAlt": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "Pampanga Press Club demands arrest of Reuters stringer’s killer",
+          "summary": "The Pampanga Press Club has demanded the arrest of the suspected killer of Reuters stringer Jesus Malabanan. The call followed Maria Ressa’s mention of Malabanan’s murder during the International Criminal Court trial of former Philippine president Rodrigo Duterte.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+              "source": "Rappler World",
+              "headline": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+              "excerpt": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/s__wyqxqifs.jpg",
+              "imageAlt": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://newsinfo.inquirer.net/2354523/pampanga-press-club-demands-arrest-of-reuters-stringers-killer",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Pampanga Press Club demands arrest of Reuters stringer’s killer",
+              "excerpt": "CITY OF SAN FERNANDO, PAMPANGA, Philippines —The Pampanga Press Club (PPC) on Tuesday, Dec. 8, demanded the arrest of the suspected killer of Reuters stringer Jesus Malabanan after Nobel Peace Prize laureate and Rappler cofounder and CEO Maria Ressa mentioned his murder during the recent trial of former President Rodrigo Duterte in the International Criminal",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/Jesus-Malabanan-8dec2026.jpg",
+              "imageAlt": "Pampanga Press Club demands arrest of Reuters stringer’s killer",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Company",
+              "alignment": "Company",
+              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/s__wyqxqifs.jpg",
+          "imageAlt": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "DENR seizes heavy equipment in Palayan anti-illegal mining operation",
+          "summary": "Philippine environment and military personnel seized heavy equipment during an operation against alleged illegal mining in Barangay Langka, Palayan City, Nueva Ecija. The Department of Environment and Natural Resources said the confiscated equipment included 26 water pumps.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2354073/denr-seizes-heavy-equipment-in-palayan-anti-illegal-mining-operation",
+              "source": "Philippine Daily Inquirer",
+              "headline": "DENR seizes heavy equipment in Palayan anti-illegal mining operation",
+              "excerpt": "CABANATUAN CITY, Nueva Ecija — Environment and military personnel seized equipment during anti-illegal mining operations in Barangay Langka, Palayan City, Nueva Ecija, the Department of Environment and Natural Resources (DENR) said. Lawyer Michael Sabio, chief of the Community Environment and Natural Resources Office (CENRO) in Cabanatuan City, said operatives also confiscated 26 water pumps. READ:",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/DENR-seizes-heavy-equipment-in-Palayan-City-anti-illegal-mining-operation.png",
+              "imageAlt": "DENR seizes heavy equipment in Palayan anti-illegal mining operation",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/DENR-seizes-heavy-equipment-in-Palayan-City-anti-illegal-mining-operation.png",
+          "imageAlt": "DENR seizes heavy equipment in Palayan anti-illegal mining operation",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Ultra Lotto 6/58, Super Lotto 6/49, Lotto 6/42 draw results on Dec. 8",
+          "summary": "No ticket won any of the three major Philippine lotto jackpots drawn on December 8, according to the Philippine Charity Sweepstakes Office. The Ultra Lotto 6/58 numbers were 03-23-47-42-45-13 for a ₱678.17 million jackpot, while 30 players matched five numbers and won ₱50,000 each; the Super Lotto 6/49 numbers were 44-01-27-06-31-20.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2354521/ultra-lotto-6-58-super-lotto-6-49-lotto-6-42-draw-results-on-dec-8",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Ultra Lotto 6/58, Super Lotto 6/49, Lotto 6/42 draw results on Dec. 8",
+              "excerpt": "MANILA, Philippines—No bettor won any of the three major lotto jackpots on Tuesday, December 8, according to the Philippine Charity Sweepstakes Office (PCSO). Ultra Lotto 6/58 draw result: 03-23-47-42-45-13 Jackpot prize: ₱678.17 million Thirty players, however, picked five of the six winning number and won P50,000 each. Super Lotto 6/49 draw result: 44-01-27-06-31-20. Jackpot prize:",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2025/05/lotto-pcso.jpeg",
+              "imageAlt": "Ultra Lotto 6/58, Super Lotto 6/49, Lotto 6/42 draw results on Dec. 8",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2025/05/lotto-pcso.jpeg",
+          "imageAlt": "Ultra Lotto 6/58, Super Lotto 6/49, Lotto 6/42 draw results on Dec. 8",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Watchdog to Marcos: Use clout for clean, transparent budget talks",
+          "summary": "The Philippine House of Representatives says it is committed to opening bicameral conference proceedings on the proposed ₱7.2 trillion national budget for 2027. Appropriations committee chair Mikaela Suansing said the chamber intended to maintain reforms introduced during the previous year’s budget process amid calls for transparency.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2354265/2027-budget-house-backs-open-bicam-amid-calls-for-transparency",
+              "source": "Philippine Daily Inquirer",
+              "headline": "2027 budget: House backs open bicam amid calls for transparency",
+              "excerpt": "MANILA, Philippines — The House of Representatives is committed to opening the bicameral conference committee (bicam) proceedings on the proposed P7.2-trillion national budget for 2027, Nueva Ecija Rep. Mikaela Suansing said on Tuesday. Suansing, who heads the House committee on appropriations, said the chamber remained committed to sustaining the reforms introduced during last year’s budget",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/08/mikaela-suansong-25aug2026.jpg",
+              "imageAlt": "2027 budget: House backs open bicam amid calls for transparency",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/08/mikaela-suansong-25aug2026.jpg",
+          "imageAlt": "2027 budget: House backs open bicam amid calls for transparency",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Three Bukidnon centenarians get P50,000 cash gift each",
+          "summary": "Three Bukidnon residents who reached the age of 100 each received a ₱50,000 cash gift from the provincial government. The Provincial Social Welfare and Development Office distributed the payments, including to Amado Cadlum Laranio of Kitaotao and Teresa Tecson Jondonero of Don Carlos.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2354280/three-bukidnon-centenarians-get-p50000-cash-gift-each",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Three Bukidnon centenarians get P50,000 cash gift each",
+              "excerpt": "MALAYBALAY CITY, Bukidnon — Three Bukidnon centenarians each received a P50,000 cash gift from the provincial government through the Provincial Social Welfare and Development Office (PSWDO). The PSWDO handed the cash gift to newly turned 100-year-olds Amado Cadlum Laranio of Barangay Balocbocan, Kitaotao, and Teresa Tecson Jondonero of Barangay Bocboc, Don Carlos. Last Thursday, the",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/bukidnon-Centenarians-08122026.jpeg",
+              "imageAlt": "Three Bukidnon centenarians get P50,000 cash gift each",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/bukidnon-Centenarians-08122026.jpeg",
+          "imageAlt": "Three Bukidnon centenarians get P50,000 cash gift each",
+          "imageCredit": "Philippine Daily Inquirer"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "summary": "Quiver has launched a newsreader that combines news, podcasts, videos and social-media posts in a single timeline. The app uses on-device AI to organise and filter the material by topic.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+              "source": "TechCrunch",
+              "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+              "excerpt": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+              "imageAlt": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+          "imageAlt": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "British under-16s may be banned from up to 150 social media sites",
+          "summary": "British users under 16 could be barred from as many as 150 online services under social-media restrictions expected to begin on May 26. The proposals are aimed at platforms where users view one another’s content and encounter infinite feeds or recommendation algorithms, potentially including services such as YouTube and Instagram.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+              "source": "The Guardian Technology",
+              "headline": "British under-16s may be banned from up to 150 social media sites",
+              "excerpt": "Restriction expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia. A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instag",
+              "imageUrl": "https://i.guim.co.uk/img/media/9cad43ee181d29a7367e1731dd1f3836eeed7ad3/488_0_4512_3610/master/4512.jpg?width=140&quality=85&auto=format&fit=max&s=7f63e9aa081c2adfc88aa45fe717f12f",
+              "imageAlt": "British under-16s may be banned from up to 150 social media sites",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/9cad43ee181d29a7367e1731dd1f3836eeed7ad3/488_0_4512_3610/master/4512.jpg?width=140&quality=85&auto=format&fit=max&s=7f63e9aa081c2adfc88aa45fe717f12f",
+          "imageAlt": "British under-16s may be banned from up to 150 social media sites",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+          "summary": "The International Trade Union Confederation, which represents 200 million workers through 349 affiliates, is calling for strong AI regulation and worker protections. Its report says AI can improve productivity but warns that using it to manage workers creates significant risks for both employees and employers.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+              "source": "The Guardian Technology",
+              "headline": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+              "excerpt": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could rapidly become a threat to worker rights. The International Trade Union Confederation (ITUC), whose 349 global",
+              "imageUrl": "https://i.guim.co.uk/img/media/a94b9a7f63e83572ebebd7031a316f12ecfb23d4/1097_0_2382_1907/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=9cff44267d10360058e628e795a555f1",
+              "imageAlt": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/a94b9a7f63e83572ebebd7031a316f12ecfb23d4/1097_0_2382_1907/master/2382.jpg?width=140&quality=85&auto=format&fit=max&s=9cff44267d10360058e628e795a555f1",
+          "imageAlt": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+          "summary": "A Guardian analysis argues that powerful US men, including figures in Silicon Valley, increasingly appear confident that sexual scandals will carry few consequences. The article frames that trend as more pronounced under President Trump and opens with Nvidia chief Jensen Huang’s appearance at an AI conference in Washington.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+              "source": "The Guardian Technology",
+              "headline": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+              "excerpt": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an",
+              "imageUrl": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5",
+              "imageAlt": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5",
+          "imageAlt": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+          "summary": "Storage Hunter Simulator turns the reality-TV premise of buying abandoned storage units into an open-world job simulation for PC, PlayStation 5 and Xbox. Players buy, sort and sell discovered items, then expand their operation in what the review describes as a deliberately shabby and surreal setting.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
+              "source": "The Guardian Technology",
+              "headline": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+              "excerpt": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open world The reality TV show Storage Hunters was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practic",
+              "imageUrl": "https://i.guim.co.uk/img/media/a94daf41b693c097b48096d9b99897945221a891/364_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=c5dcb26fa0f0b3e9d04179df5c2e5c41",
+              "imageAlt": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/a94daf41b693c097b48096d9b99897945221a891/364_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=c5dcb26fa0f0b3e9d04179df5c2e5c41",
+          "imageAlt": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    }
+  ]
+}
