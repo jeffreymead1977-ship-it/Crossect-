@@ -2,16 +2,220 @@
   "id": "2026-12-10-expanded",
   "date": "2026-12-10",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-10T03:00:15.257500",
+  "generatedAt": "2026-12-10T12:30:14.924788",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-10T03:00:15",
+  "updatedAt": "2026-12-10T12:30:14",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
+          "title": "Government shutdown looms as Senate test vote on year-end 'megabill' fails",
+          "summary": "The US House passed a stopgap spending bill, but a Senate test vote on the broader funding package failed ahead of Friday's shutdown deadline. Al Jazeera notes that the House measure does not restrict Iran-war funding, while Fox News says Senate Democrats blocked a key step toward advancing the package. The failed vote leaves open the prospect of a federal funding lapse at midnight Friday.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "US House passes stopgap funding bill as government shutdown looms",
+              "excerpt": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1920%2C1440",
+              "imageAlt": "US House passes stopgap funding bill as government shutdown looms",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline",
+              "source": "Fox News",
+              "headline": "Senate Dems block government funding package just days before shutdown deadline",
+              "excerpt": "Senate Democrats blocked a key step to advancing a massive funding package ahead of the government shutdown deadline on Friday.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/thune-senate-shutdown-negotiations.jpg?ve=1&tl=1",
+              "imageAlt": "Senate Dems block government funding package just days before shutdown deadline",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/9/government-shutdown-looms-senate-test-vote-year-end-megabill-fails/",
+              "source": "Washington Times",
+              "headline": "Government shutdown looms as Senate test vote on year-end 'megabill' fails",
+              "excerpt": "The House has passed a stopgap spending bill to avert a government shutdown at midnight Friday, but the Senate is keeping the prospect of a funding lapse alive.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/08/Congress_Government_Funding_83_31_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Government shutdown looms as Senate test vote on year-end 'megabill' fails",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ac0f84c2-1796844559.jpg?resize=1920%2C1440",
+          "imageAlt": "US House passes stopgap funding bill as government shutdown looms",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Eisenkot Clinches Deal with Netanyahu's Ultra-Orthodox Ally Ahead of Vote to Oust Israeli Prime Minister",
+          "summary": "Former Israeli military chief and opposition leader Gadi Eisenkot reached a coalition agreement with the ultra-Orthodox United Torah Judaism party, according to BBC and Breitbart reports. The agreement breaks the party's longstanding alliance with Prime Minister Benjamin Netanyahu ahead of a confidence vote scheduled for Thursday. Eisenkot needs a simple majority to replace Netanyahu.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+              "excerpt": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+              "imageAlt": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/09/eisenkot-clinches-deal-with-netanyahus-ultra-orthodox-ally-ahead-of-vote-to-oust-israeli-prime-minister/",
+              "source": "Breitbart",
+              "headline": "Eisenkot Clinches Deal with Netanyahu's Ultra-Orthodox Ally Ahead of Vote to Oust Israeli Prime Minister",
+              "excerpt": "Former Israeli military chief Gadi Eisenkot clinched a coalition agreement Wednesday with the ultra-Orthodox United Torah Judaism (UTJ) party, breaking its decades-long political alliance with Prime Minister Benjamin Netanyahu ahead of a pivotal parliamentary vote to oust Israel’s longest-serving premier. The post <a rel=\"nofollow\" href=\"https://www.breitbart.com/politics/2026/12/09/eisenkot-clinches-deal-with-netanyahus-ultra-orthodox-ally-ahead-of-vote-to-oust-israeli-prime-minister/",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/Gadi-Eisenkot-640x335.jpeg",
+              "imageAlt": "Eisenkot Clinches Deal with Netanyahu's Ultra-Orthodox Ally Ahead of Vote to Oust Israeli Prime Minister",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+          "imageAlt": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Iraq Bans Grand Theft Auto VI for ‘Harmful Digital Content’",
+          "summary": "Iraq's Communications and Media Commission has banned Grand Theft Auto VI, citing what it calls harmful digital content. The regulator says the measure is intended to protect children. Retailers that breach the ban could face fines of up to $20,000, according to Al Jazeera.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+              "excerpt": "Iraq’s media regulator says the ban aims to protect children, with retailers facing fines of up to $20,000.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b19f86ada-1796864106.jpg?resize=1920%2C1440",
+              "imageAlt": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.breitbart.com/middle-east/2026/12/09/iraq-bans-grand-theft-auto-vi-for-harmful-digital-content/",
+              "source": "Breitbart",
+              "headline": "Iraq Bans Grand Theft Auto VI for ‘Harmful Digital Content’",
+              "excerpt": "Iraq’s Communications and Media Commission (CMC) on Wednesday issued a ban on the smash hit videogame Grand Theft Auto VI, citing the “harmful digital content” it contains. The post Iraq Bans Grand Theft Auto VI for ‘Harmful Digital Content’ appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages2306516029-640x335.jpg",
+              "imageAlt": "Iraq Bans Grand Theft Auto VI for ‘Harmful Digital Content’",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b19f86ada-1796864106.jpg?resize=1920%2C1440",
+          "imageAlt": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Ro Khanna Gets A Push From The Left After AOC Picks The Senate",
+          "summary": "Two progressive groups, RootsAction and Progressive Democrats of America, urged Representative Ro Khanna to seek the 2028 Democratic presidential nomination. Their push came after Representative Alexandria Ocasio-Cortez announced a 2028 Senate run, ending speculation that she might pursue the presidency that year. The groups had previously encouraged both lawmakers to seek the presidential nomination.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "What AOC's Senate run could mean for her political future",
+              "excerpt": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b452/live/18659d60-f34d-11f1-a094-5fdc692f3e33.jpg",
+              "imageAlt": "What AOC's Senate run could mean for her political future",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (rumours|unverified|alleged without evidence|speculation|conspiracy)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.dailywire.com/news/ro-khanna-gets-a-push-from-the-left-after-aoc-picks-the-senate",
+              "source": "Daily Wire",
+              "headline": "Ro Khanna Gets A Push From The Left After AOC Picks The Senate",
+              "excerpt": "Two national left-wing groups urged Rep. Ro Khanna (D-CA) to run for president in 2028 on Wednesday, a day after Rep. Alexandria Ocasio-Cortez (D-NY) announced she would run for the Senate. RootsAction and Progressive Democrats of America had encouraged both lawmakers to seek the Democrat nomination. On Wednesday, the groups singled out Khanna, citing his ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2023/11/GettyImages-1246987737-scaled-e1701107747449.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Ro Khanna Gets A Push From The Left After AOC Picks The Senate",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b452/live/18659d60-f34d-11f1-a094-5fdc692f3e33.jpg",
+          "imageAlt": "What AOC's Senate run could mean for her political future",
+          "imageCredit": "BBC"
+        },
+        {
           "title": "Iran-Backed Houthi Terrorists Hit Saudi Arabia's Kingdom Tower in Riyadh, Injuring 13",
-          "summary": "A Houthi projectile struck and damaged the Kingdom Tower in Riyadh, injuring at least 13 people, according to reports from the BBC, Breitbart and The Washington Times. The BBC says Yemen’s Iran-backed Houthi rebels had warned before Tuesday night’s attack that they were preparing to target the skyscraper.",
+          "summary": "A projectile launched by Yemen's Iran-backed Houthi rebels struck and damaged the Kingdom Tower in Riyadh, injuring at least 13 people, according to BBC and Breitbart reports. The Houthis had warned before Tuesday night's attack that they were preparing to target the skyscraper. Saudi officials reported the casualties.",
           "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -49,24 +253,6 @@
               "reliability": "low",
               "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/9/least-13-injured-houthi-attack-saudi-skyscraper/",
-              "source": "Washington Times",
-              "headline": "At least 13 injured in Houthi attack on Saudi skyscraper",
-              "excerpt": "A Houthi strike on Saudi Arabia's Kingdom Tower in Riyadh injured at least 13 people early Wednesday, according to Saudi authorities.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/09/Mideast_Wars_Saudi_Yemen__73_7_s1440x1034.jpg?ed81d3c6a0f1faa63f50220a3f202002b4ba24a6",
-              "imageAlt": "At least 13 injured in Houthi attack on Saudi skyscraper",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
@@ -75,184 +261,82 @@
           "imageCredit": "BBC"
         },
         {
-          "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-          "summary": "Two Nigerian journalists face prison after exposing alleged corruption. The BBC reports that they initially faced 12 charges, including criminal defamation and conspiracy, but prosecutors dropped seven after the defence challenged them.",
+          "title": "‘It’s Ridiculous’: Trump Takes Aim At The Fed Before Key Decision",
+          "summary": "The US Federal Reserve raised interest rates despite President Donald Trump's public demands for lower borrowing costs. Trump called higher rates “very unfair” and argued that cuts would help the government pay down its debt. The Fed also projected two further quarter-point increases in 2027 as officials seek to return inflation to 2%.",
           "links": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "They exposed alleged corruption, now two Nigerian journalists face prison",
-              "excerpt": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77a0/live/92f4cbc0-f391-11f1-ae66-4d8dfea6e54d.jpg",
-              "imageAlt": "They exposed alleged corruption, now two Nigerian journalists face prison",
+              "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+              "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+              "imageAlt": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
               "bias": "Center",
               "alignment": "Center",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (rumours|unverified|alleged without evidence|speculation|conspiracy), (shocking|bombshell|you won't believe|secret plot|exposed)",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.dailywire.com/news/fed-hikes-rates-despite-trump-pressure-signals-more-to-come",
+              "source": "Daily Wire",
+              "headline": "Fed Hikes Rates Despite Trump Pressure, Signals More To Come",
+              "excerpt": "The Federal Reserve raised interest rates Wednesday despite President Donald Trump’s repeated demands for lower borrowing costs. The Fed’s latest projections point to two more quarter-point hikes in 2027 as officials try to bring inflation back to 2%. The Federal Open Market Committee voted unanimously to increase its target range for the federal funds rate ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/01/GettyImages-2211325619.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Fed Hikes Rates Despite Trump Pressure, Signals More To Come",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77a0/live/92f4cbc0-f391-11f1-ae66-4d8dfea6e54d.jpg",
-          "imageAlt": "They exposed alleged corruption, now two Nigerian journalists face prison",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
+          "imageAlt": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
           "imageCredit": "BBC"
         },
         {
-          "title": "Top secrets come spilling out",
-          "summary": "CNN recounts how British analysts deciphered the Zimmermann Telegram in 1917, revealing Germany’s plan for unrestricted submarine warfare and an offer to help Mexico recover US territory if America entered the war. Its publication caused a sensation and helped propel the United States into the conflict against Germany.",
+          "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
+          "summary": "Colombian President Abelardo de la Espriella said a drone intended for his helicopter crashed in Pasto in a suspected assassination attempt. The blast killed one woman and critically injured a man, according to reports from Al Jazeera and Fox News. The president survived the incident.",
           "links": [
             {
-              "url": "https://www.cnn.com/2023/04/16/opinions/top-secrets-come-spilling-out-opinion-column-galant/index.html",
-              "source": "CNN Top Stories",
-              "headline": "Top secrets come spilling out",
-              "excerpt": "In 1917, British analysts deciphered a coded message the German foreign minister sent to one of his country's diplomats vowing to begin \"unrestricted submarine warfare\" and seeking to win over Mexico with a promise to \"reconquer the lost territory in Texas, New Mexico and Arizona\" if the US entered the world war. When it became public, the Zimmerman Telegram caused a sensation, helping propel the US into the conflict against Germany.",
-              "imageUrl": "https://cdn.cnn.com/cnnnext/dam/assets/230413145300-02-jack-teixeira-super-169.jpg",
-              "imageAlt": "Top secrets come spilling out",
-              "outlet": "CNN",
+              "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Colombia’s president says drone attack targeting his helicopter killed one",
+              "excerpt": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440",
+              "imageAlt": "Colombia’s president says drone attack targeting his helicopter killed one",
+              "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
               "bias": "Lean Left",
               "alignment": "Lean Left",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=medium; article-text lowers reliability: (opinion|op-ed|analysis|sponsored|advertorial|promoted)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://cdn.cnn.com/cnnnext/dam/assets/230413145300-02-jack-teixeira-super-169.jpg",
-          "imageAlt": "Top secrets come spilling out",
-          "imageCredit": "CNN"
-        },
-        {
-          "title": "Biden Judge Hands Trans-Identifying TSA Officer A Win In Fight Over Patting Down Women",
-          "summary": "Breitbart and the Daily Wire report that a federal judge ruled against a TSA policy barring a transgender officer from conducting pat-downs of women. The Daily Wire says Judge Michael Nachmanoff found that the agency had discriminated against the officer, while Breitbart describes the ruling as requiring the federal government to permit the pat-downs.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/law-and-order/2026/12/08/biden-judge-rules-tsa-transgender-patdown-ban-violates-civil-rights-act/",
-              "source": "Breitbart",
-              "headline": "Biden Judge Rules TSA Transgender Patdown Ban Violates Civil Rights Act",
-              "excerpt": "The federal government must allow a male officer to conduct patdowns of women, a federal judge ruled Monday. The post Biden Judge Rules TSA Transgender Patdown Ban Violates Civil Rights Act appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/TSA-Patdown-640x335.jpeg",
-              "imageAlt": "Biden Judge Rules TSA Transgender Patdown Ban Violates Civil Rights Act",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/biden-judge-hands-trans-identifying-tsa-officer-a-win-in-fight-over-patting-down-women",
-              "source": "Daily Wire",
-              "headline": "Biden Judge Hands Trans-Identifying TSA Officer A Win In Fight Over Patting Down Women",
-              "excerpt": "A federal judge ruled on Monday that the Transportation Security Administration discriminated against a transgender-identifying male officer by barring him from conducting pat-downs. Judge Michael Nachmanoff, appointed by former President Joe Biden to the U.S. District Court for the Eastern District of Virginia, ruled that the TSA’s ban on transgender-identifying officers conducting pat-downs violated Title ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-51848339.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Biden Judge Hands Trans-Identifying TSA Officer A Win In Fight Over Patting Down Women",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/TSA-Patdown-640x335.jpeg",
-          "imageAlt": "Biden Judge Rules TSA Transgender Patdown Ban Violates Civil Rights Act",
-          "imageCredit": "Breitbart"
-        },
-        {
-          "title": "‘It’s Ridiculous’: Trump Takes Aim At The Fed Before Key Decision",
-          "summary": "President Donald Trump pressed Federal Reserve officials to lower interest rates ahead of the central bank’s latest decision, according to the Daily Wire and The Washington Times. The Daily Wire says markets expected another rate increase, while The Washington Times reports that Trump contacted Fed members directly over the weekend.",
-          "links": [
-            {
-              "url": "https://www.dailywire.com/news/its-ridiculous-trump-takes-aim-at-the-fed-before-key-decision",
-              "source": "Daily Wire",
-              "headline": "‘It’s Ridiculous’: Trump Takes Aim At The Fed Before Key Decision",
-              "excerpt": "President Donald Trump is turning up the pressure on the Federal Reserve ahead of its latest interest rate decision, demanding that officials lower borrowing costs even as markets widely expect the central bank to raise rates again Wednesday. In a lengthy Truth Social post Tuesday addressed to members of the Federal Reserve Board, Trump argued ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2277127376.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "‘It’s Ridiculous’: Trump Takes Aim At The Fed Before Key Decision",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/dec/9/donald-trump-lobbies-fed-interest-rate-cuts/",
-              "source": "Washington Times",
-              "headline": "Trump lobbies Fed for interest-rate cuts",
-              "excerpt": "President Trump reached out directly to Federal Reserve members over the weekend to push for lower interest rates.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/09/Federal_Reserve_168_2_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Trump lobbies Fed for interest-rate cuts",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2277127376.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "‘It’s Ridiculous’: Trump Takes Aim At The Fed Before Key Decision",
-          "imageCredit": "Daily Wire"
-        },
-        {
-          "title": "Trump’s Legendary Comms Director To Leave White House",
-          "summary": "White House communications director Steven Cheung says he will leave his role at the beginning of 2027 for the private sector. Breitbart and the Daily Wire report that Cheung described serving Trump for a decade, including two years in the White House, as an honour.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/politics/2026/12/08/steven-cheung-stepping-down-as-white-house-communications-director-an-honor-to-be-able-to-serve-trump/",
-              "source": "Breitbart",
-              "headline": "Steven Cheung Stepping Down as White House Communications Director: 'An Honor to Be Able to Serve' Trump",
-              "excerpt": "White House communications director Steven Cheung announced that he will be stepping down from his role in January 2027. The post Steven Cheung Stepping Down as White House Communications Director: ‘An Honor to Be Able to Serve’ Trump appeared first on Breitbar",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/Steven-Cheung-640x335.jpg",
-              "imageAlt": "Steven Cheung Stepping Down as White House Communications Director: 'An Honor to Be Able to Serve' Trump",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/trumps-legendary-comms-director-to-leave-white-house",
-              "source": "Daily Wire",
-              "headline": "Trump’s Legendary Comms Director To Leave White House",
-              "excerpt": "Steven Cheung, the longtime Trump loyalist and White House communications director known for his iconic tirades against Democrats, is leaving the administration. “After two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private sector ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2204003107-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Trump’s Legendary Comms Director To Leave White House",
-              "outlet": "Daily Wire",
+              "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+              "source": "Fox News",
+              "headline": "Colombian president survives suspected assassination attempt as drone strike kills one",
+              "excerpt": "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Colombian-President-Abelardo-De-LaEspriella_001.jpg?ve=1&tl=1",
+              "imageAlt": "Colombian president survives suspected assassination attempt as drone strike kills one",
+              "outlet": "Fox News",
               "sourceBias": "Right",
               "sourceReliability": "medium",
               "bias": "Right",
@@ -265,55 +349,9 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/Steven-Cheung-640x335.jpg",
-          "imageAlt": "Steven Cheung Stepping Down as White House Communications Director: 'An Honor to Be Able to Serve' Trump",
-          "imageCredit": "Breitbart"
-        },
-        {
-          "title": "After 17 Years, Fort Hood’s Overlooked 14th Victim Gets Official Recognition",
-          "summary": "President Donald Trump declared the 2009 Fort Hood shooting an act of terrorism, according to the Daily Wire and The Washington Times. The Daily Wire reports that he also said the official death toll should recognise 14 victims by including the unborn child of Army Private First Class Francheska Velez.",
-          "links": [
-            {
-              "url": "https://www.dailywire.com/news/after-17-years-fort-hoods-overlooked-14th-victim-gets-official-recognition",
-              "source": "Daily Wire",
-              "headline": "After 17 Years, Fort Hood’s Overlooked 14th Victim Gets Official Recognition",
-              "excerpt": "President Donald Trump on Tuesday declared the 2009 Fort Hood shooting an act of terrorism and said the death toll should be recognized as 14, including the unborn child of Army Private First Class Francheska Velez. Trump made the announcement in a Truth Social post following the execution of former Army Major Nidal Hasan, who ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-106573118.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "After 17 Years, Fort Hood’s Overlooked 14th Victim Gets Official Recognition",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/8/trump-declares-fort-hood-shooting-act-terrorism/",
-              "source": "Washington Times",
-              "headline": "Trump declares Fort Hood shooting an act of terrorism",
-              "excerpt": "President Trump announced Tuesday that he has declared the 2009 attack on Fort Hood by executed shooter Nidal Hasan an act of terrorism.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/07/Trump_167_1_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Trump declares Fort Hood shooting an act of terrorism",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-106573118.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "After 17 Years, Fort Hood’s Overlooked 14th Victim Gets Official Recognition",
-          "imageCredit": "Daily Wire"
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440",
+          "imageAlt": "Colombia’s president says drone attack targeting his helicopter killed one",
+          "imageCredit": "Al Jazeera"
         }
       ]
     },
@@ -322,7 +360,7 @@
       "stories": [
         {
           "title": "The rot in Victoria snuffed out",
-          "summary": "The supplied title does not match the linked Spectator Australia item, which is headlined “How to stop Stalinist Albo destroying Australia.” Its excerpt presents an opinion that Australia risks a decline likened to becoming the “Argentina of the South Seas.”",
+          "summary": "A Spectator Australia commentary argues that Australia is in decline under Prime Minister Anthony Albanese and calls for action to reverse that course. The article uses the provocative comparison “the Argentina of the South Seas.” The attached source excerpt does not provide specific details supporting the digest title's reference to Victoria.",
           "links": [
             {
               "url": "https://www.spectator.com.au/2026/12/how-to-stop-stalinist-albo-destroying-australia/",
@@ -349,16 +387,34 @@
           "imageCredit": "Spectator Australia"
         },
         {
-          "title": "Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow",
-          "summary": "ABC News reviews the first day of the opening Test between Australia and New Zealand in Perth. It highlights Jack Clayton’s nervous moments at the beginning and end of his debut Test century, as well as the heat affecting New Zealand’s leading fast bowler.",
+          "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+          "summary": "Despite the digest title's reference to Australia's social-media ban, both attached reports concern media mogul Antony Catalano. The Guardian and ABC report that Catalano pleaded guilty to falsely imprisoning his wife after reaching a deal with prosecutors. ABC says several assault charges were dropped, while The Guardian says all other charges were withdrawn.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-09/australia-new-zealand-test-cricket-first-test-day-one-quick-hits/107479214",
+              "url": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
+              "source": "The Guardian Australia",
+              "headline": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+              "excerpt": "In deal with prosecutors, Catalano pleads guilty to single charge of false imprisonment with all other charges withdrawn Get our breaking news email , free app or daily news podcast Media mogul Antony Catalano has admitted to falsely imprisoning his wife but has",
+              "imageUrl": "https://i.guim.co.uk/img/media/4648d3d5cea4b98ceb3d469360e312c07b30cb3d/380_0_3217_2575/master/3217.jpg?width=140&quality=85&auto=format&fit=max&s=470fcd20edd360011f697a8e645a9e26",
+              "imageAlt": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.abc.net.au/news/2026-12-10/antony-catalano-court-admits-imprisoning-wife/107484312",
               "source": "ABC Australia",
-              "headline": "Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow",
-              "excerpt": "Jack Clayton's heart is firmly in his mouth at the start and end of his debut Test century, as the heat takes down New Zealand's fiercest fast bowler. Here are the quick hits from day one of the first Test between Australia and New Zealand in Perth.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/ff9024a851fa5d601b866c6a5d8f8097?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485",
-              "imageAlt": "Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow",
+              "headline": "Media baron Antony Catalano admits imprisoning his wife",
+              "excerpt": "Prosecutors drop several assault charges against media mogul Antony Catalano after he strikes a plea deal and admits to falsely imprisoning his wife.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/d37e8ef715de0f6aab6cd622a7c794ae?impolicy=wcms_crop_resize&cropH=675&cropW=1200&xPos=0&yPos=0&width=862&height=485",
+              "imageAlt": "Media baron Antony Catalano admits imprisoning his wife",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -367,19 +423,19 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/ff9024a851fa5d601b866c6a5d8f8097?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485",
-          "imageAlt": "Quick hits: Clayton's nervy bookends and the Kiwis' nasty blow",
-          "imageCredit": "ABC News"
+          "imageUrl": "https://i.guim.co.uk/img/media/4648d3d5cea4b98ceb3d469360e312c07b30cb3d/380_0_3217_2575/master/3217.jpg?width=140&quality=85&auto=format&fit=max&s=470fcd20edd360011f697a8e645a9e26",
+          "imageAlt": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+          "imageCredit": "The Guardian"
         },
         {
           "title": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
-          "summary": "Reserve Bank governor Michele Bullock warned that 2027 would be difficult while acknowledging the pressure Australians face from high inflation. The Guardian reports that the cash rate was held at the final meeting of the year, with economists not expecting a sixth increase despite annual inflation nearing 4.9% in October.",
+          "summary": "Reserve Bank governor Michele Bullock warned that 2027 would be difficult as the RBA held the cash rate at its final meeting of the year. She said there was no painless way to bring down high inflation and acknowledged the pressure Australians were facing. Economists had not expected a sixth increase even after fuel costs helped lift annual inflation close to 4.9% in October.",
           "links": [
             {
               "url": "https://www.theguardian.com/business/video/2026/dec/08/rba-interest-rates-michele-bullock-warns-2027-will-be-difficult-year-as-cash-rate-holds-video",
@@ -406,16 +462,16 @@
           "imageCredit": "The Guardian"
         },
         {
-          "title": "Nick Clegg has given up on Britain",
-          "summary": "The supplied title does not match the linked Spectator Australia item, which is headlined “Labour’s ‘Your First Home’ scheme is a gift for rich kids only.” The excerpt says the scheme was launched by Prime Minister Andy Burnham and Chancellor John Healey and argues that it disproportionately benefits wealthy families.",
+          "title": "The cause endures. So do the excuses…",
+          "summary": "A Spectator Australia commentary argues that Channel 4 should have broadcast a documentary about Huw Edwards. The excerpt frames that position as part of the magazine's tradition of supporting unfashionable causes. The attached source provides no further detail connecting the article to the digest title.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/labours-your-first-home-scheme-is-a-gift-for-rich-kids-only/",
+              "url": "https://www.spectator.com.au/2026/12/channel-4-should-have-broadcast-the-huw-edwards-documentary/",
               "source": "Spectator Australia",
-              "headline": "Labour’s ‘Your First Home’ scheme is a gift for rich kids only",
-              "excerpt": "When the Prime Minister Andy Burnham and the Chancellor John Healey launched their ‘Your First Home’ scheme in the October… The post Labour’s ‘Your First Home’ scheme is a gift for rich kids only appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2214116240_e1796743904585.jpg",
-              "imageAlt": "Labour’s ‘Your First Home’ scheme is a gift for rich kids only",
+              "headline": "Channel 4 should have broadcast the Huw Edwards documentary",
+              "excerpt": "This magazine has a proud history of backing unfashionable causes. When the Chartists were condemned as dangerous agitators, we embraced… The post Channel 4 should have broadcast the Huw Edwards documentary appeared first on The Spectator Australia . What to read next: <a href=\"https://www.specta",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Leader_Channel_4.png",
+              "imageAlt": "Channel 4 should have broadcast the Huw Edwards documentary",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -429,8 +485,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2214116240_e1796743904585.jpg",
-          "imageAlt": "Labour’s ‘Your First Home’ scheme is a gift for rich kids only",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Leader_Channel_4.png",
+          "imageAlt": "Channel 4 should have broadcast the Huw Edwards documentary",
           "imageCredit": "Spectator Australia"
         }
       ]
@@ -439,44 +495,16 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Polymarket says gambling on anything is a First Amendment right",
-          "summary": "Polymarket is suing Utah over the state’s attempt to ban prediction markets. The Verge reports that the company argues the ban violates its First Amendment right to free speech.",
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "summary": "Google has launched AI-agent “minis” as Meta expands its Muse assistant into Messenger. TechCrunch says placing Muse inside a familiar messaging app could expose it to more users. The move also removes the need to download a separate application to use the assistant.",
           "links": [
             {
-              "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
-              "source": "The Verge",
-              "headline": "Polymarket says gambling on anything is a First Amendment right",
-              "excerpt": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In <a href=\"https://www.docum",
-              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKB384_POLYMARKET_A.jpg?quality=90&strip=all&crop=0%2C10.728364100735%2C100%2C78.54327179853&w=1200",
-              "imageAlt": "Polymarket says gambling on anything is a First Amendment right",
-              "outlet": "The Verge",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "article-text: Right cue(s): (tax cuts|red tape|small business|property rights|free speech)",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKB384_POLYMARKET_A.jpg?quality=90&strip=all&crop=0%2C10.728364100735%2C100%2C78.54327179853&w=1200",
-          "imageAlt": "Polymarket says gambling on anything is a First Amendment right",
-          "imageCredit": "The Verge"
-        },
-        {
-          "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-          "summary": "Reflection Robotics is developing a deep-learning model intended to learn precise electronics-manufacturing tasks quickly. TechCrunch reports that the company raised a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, after taking a low-profile approach amid wider enthusiasm for physical AI.",
-          "links": [
-            {
-              "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+              "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
               "source": "TechCrunch",
-              "headline": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-              "excerpt": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
-              "imageAlt": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+              "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+              "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+              "imageAlt": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -490,13 +518,69 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
-          "imageAlt": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+          "imageAlt": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
           "imageCredit": "TechCrunch"
         },
         {
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "summary": "AI-enabled attacks targeted unemployment systems in at least 17 US states over six days, according to reports cited by The Guardian. At least seven states took their portals offline after surges in claims filed for deceased people and changes to claimants' details. An official in one affected state said the US Department of Labor had been notified.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+              "source": "The Guardian Technology",
+              "headline": "AI attacks targeted at least 17 US states’ unemployment systems",
+              "excerpt": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a",
+              "imageUrl": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58",
+              "imageAlt": "AI attacks targeted at least 17 US states’ unemployment systems",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58",
+          "imageAlt": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+          "summary": "US Senator Elizabeth Warren said AI executives who release systems that put people at risk should face serious consequences, potentially including jail if someone is harmed. The Massachusetts Democrat warned against allowing technology companies and executives to regulate themselves. The Guardian reports that Warren is poised to become chair of the Senate banking committee.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+              "source": "The Guardian Technology",
+              "headline": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+              "excerpt": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said. The Democratic senator for Massachusetts – poised to become chair of the Senate banking committee – issued a stark warning against allowing technology companies and executives to regulate themselves in a speech on Wedne",
+              "imageUrl": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=140&quality=85&auto=format&fit=max&s=1c48daa823bbdc70dd1dc1205882b33e",
+              "imageAlt": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=140&quality=85&auto=format&fit=max&s=1c48daa823bbdc70dd1dc1205882b33e",
+          "imageAlt": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+          "imageCredit": "The Guardian"
+        },
+        {
           "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-          "summary": "Digital Reef plans to build a large datacentre on 218 hectares of farmland and pasture in east London, with projected capital needs of £14.7 billion. The Guardian reports that the project, described as the size of 56 football pitches, will be financed using a cryptocurrency firm linked to Donald Trump and has drawn opposition from Havering residents over green-belt development.",
+          "summary": "Digital Reef plans to finance a major east London datacentre using a cryptocurrency firm linked to US President Donald Trump, according to The Guardian. The proposed facility would cover an area equivalent to 56 football pitches and require an estimated £14.7bn in capital investment. Havering residents have criticised its planned use of 218 hectares of green-belt farmland and pasture.",
           "links": [
             {
               "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
@@ -524,7 +608,7 @@
         },
         {
           "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-          "summary": "A Scottish Enterprise analysis estimates that £43.8 billion of hyperscale-datacentre investment would create 3,240 direct full-time jobs by 2040. The Guardian says that equates to roughly one job per £13 million invested, raising questions about the direct local benefits of AI infrastructure spending.",
+          "summary": "A Scottish Enterprise analysis estimates that £43.8bn of hyperscale-datacentre investment would create 3,240 direct full-time jobs by 2040. That equates to roughly one job for every £13m invested. The previously unseen 2025 evaluation raises questions about the direct local employment benefits of AI infrastructure spending.",
           "links": [
             {
               "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
@@ -549,34 +633,6 @@
           "imageUrl": "https://i.guim.co.uk/img/media/d834b5b1e67024fd960eec3e30e7377b0fac9c32/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=decddda131732d7ca0fa598399416df1",
           "imageAlt": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
           "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-          "summary": "Nick Clegg has urged ministers to legislate urgently to protect children from agentic AI chatbots that fall outside next year’s under-16 social-media ban. The Guardian reports that he warned children may believe they are interacting with a living being and cited Meta’s child-friendly Muse assistant as an example.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
-              "source": "The Guardian Technology",
-              "headline": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-              "excerpt": "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI chatbots, Nick Clegg has said, as they are not covered by next year’s under-16 social media ban. The former deputy prime minister cited Meta’s Muse, an AI assistant launched in the UK last month with a cuddly-looking child-friendly avatar, when he warned of harms caused",
-              "imageUrl": "https://i.guim.co.uk/img/media/54771ca72dfba09d32535c72c90ff667400f9d2e/405_0_3242_2593/master/3242.jpg?width=140&quality=85&auto=format&fit=max&s=16d8db7d6c55c8ea74f0c30b47e1dd75",
-              "imageAlt": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/54771ca72dfba09d32535c72c90ff667400f9d2e/405_0_3242_2593/master/3242.jpg?width=140&quality=85&auto=format&fit=max&s=16d8db7d6c55c8ea74f0c30b47e1dd75",
-          "imageAlt": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-          "imageCredit": "The Guardian"
         }
       ]
     },
@@ -584,62 +640,16 @@
       "name": "Asia Pacific",
       "stories": [
         {
-          "title": "SC rejects Jinggoy Estrada bid to join Sara Duterte impeachment trial",
-          "summary": "The supplied title does not match either linked report, both of which concern Maria Ressa’s travel to the Netherlands. The Philippine Daily Inquirer says the Supreme Court ordered Ressa to explain an unauthorised trip to The Hague, while Rappler says she had permission to travel to Amsterdam and was not required to notify the court of every activity in the country.",
+          "title": "Negrense entrepreneur champions rural dev’t, empowers farmers",
+          "summary": "Negrense inventor and businessman Ramon Uy Sr., 80, rebuilt a bankrupt foundry into a multibillion-peso agro-industrial hub, according to the Philippine Daily Inquirer. His enterprise combines domestic metal fabrication and organic farming while supporting hundreds of Filipino farmers. The report presents those industries as important contributors to rural livelihoods alongside the Philippines' service and remittance sectors.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2354971/sc-orders-maria-ressa-to-explain-unauthorized-travel-to-the-hague",
+              "url": "https://newsinfo.inquirer.net/2355288/negrense-entrepreneur-champions-rural-devt-empowers-farmers",
               "source": "Philippine Daily Inquirer",
-              "headline": "SC orders Maria Ressa to explain ‘unauthorized travel’ to The Hague",
-              "excerpt": "MANILA, Philippines — The Supreme Court (SC) has ordered Nobel Peace Prize laureate Maria Ressa to explain her “unauthorized travel” to The Hague, the Netherlands, from Dec. 1 to 3. In a press briefing on Wednesday, SC spokesperson Camille Ting said the SC permitted Ressa to travel to Amsterdam in the Netherlands, to “attend Limelight",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2021/10/2021-10-11T051318Z_2_LYNXMPEH9A03Y_RTROPTP_4_NOBEL-PRIZE-PEACE-RESSA-scaled.jpg",
-              "imageAlt": "SC orders Maria Ressa to explain ‘unauthorized travel’ to The Hague",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.rappler.com/philippines/supreme-court-asks-maria-ressa-explain-hague-trip/",
-              "source": "Rappler World",
-              "headline": "Supreme Court asks Maria Ressa to explain Hague trip",
-              "excerpt": "The Supreme Court granted Ressa permission to travel to Amsterdam, Netherlands. Rappler says there is no prior requirement for her to inform the Court of everything that she will be doing in a particular country.",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/maria-ressa-duterte-icc-trial-december-2-2026-003-scaled.jpg",
-              "imageAlt": "Supreme Court asks Maria Ressa to explain Hague trip",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2021/10/2021-10-11T051318Z_2_LYNXMPEH9A03Y_RTROPTP_4_NOBEL-PRIZE-PEACE-RESSA-scaled.jpg",
-          "imageAlt": "SC orders Maria Ressa to explain ‘unauthorized travel’ to The Hague",
-          "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "Ombudsman: Look for ‘recurring vulnerabilities’ to curb corruption",
-          "summary": "Philippine Ombudsman Jesus Crispin Remulla urged public officials to identify recurring vulnerabilities in government agencies and transactions to prevent corruption. The Philippine Daily Inquirer reports that he made the call at the 2026 National Anti-Corruption Summit in Manila.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2355023/ombudsman-look-for-recurring-vulnerabilities-to-curb-corruption",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Ombudsman: Look for ‘recurring vulnerabilities’ to curb corruption",
-              "excerpt": "MANILA, Philippines — Ombudsman Jesus Crispin Remulla has urged fellow public officials to examine “recurring vulnerabilities” within government agencies and transactions in order to prevent corruption. Remulla made the call on Wednesday, during his keynote speech at the 2026 National Anti-Corruption Summit in Manila, which was attended by representatives of various government agencies, civil society",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/10/Jesus-Crispin-Boying-Remulla-13october2026.jpg",
-              "imageAlt": "Ombudsman: Look for ‘recurring vulnerabilities’ to curb corruption",
+              "headline": "Negrense entrepreneur champions rural dev’t, empowers farmers",
+              "excerpt": "BACOLOD CITY—At a time when the Philippine economy relies heavily on service-sector outsourcing and overseas remittances, 80-year-old Negrense inventor and businessman Ramon Uy Sr. is proving that domestic metal fabrication and organic farming remain vital engines for rural survival. He rebuilt his bankrupted foundry into a multibillion-peso agro-industrial hub empowering hundreds of Filipino farmers. As",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/News1343514.jpg",
+              "imageAlt": "Negrense entrepreneur champions rural dev’t, empowers farmers",
               "outlet": "Philippine Daily Inquirer",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -653,21 +663,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/10/Jesus-Crispin-Boying-Remulla-13october2026.jpg",
-          "imageAlt": "Ombudsman: Look for ‘recurring vulnerabilities’ to curb corruption",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/News1343514.jpg",
+          "imageAlt": "Negrense entrepreneur champions rural dev’t, empowers farmers",
           "imageCredit": "Philippine Daily Inquirer"
         },
         {
-          "title": "BIAF-MILF members surrender 4 high powered firearms",
-          "summary": "Members of the Bangsamoro Islamic Armed Forces, the armed wing of the Moro Islamic Liberation Front, surrendered four high-powered firearms to police on Tuesday. The Philippine Daily Inquirer reports that the handover occurred in the Bangsamoro Autonomous Region in Muslim Mindanao.",
+          "title": "Eastern Samar highway reopens to 2-way traffic after landslide",
+          "summary": "The Wright-Taft-Borongan Road in Barangay Binaloan, Taft, Eastern Samar, has reopened to two-way traffic after a landslide. Authorities cleared about 7,500 cubic metres of soil, rocks and other debris from the route. The landslide followed continuous rain generated by a shear line, according to the local public works office.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2355038/biaf-milf-members-surrender-4-high-powered-firearms",
+              "url": "https://newsinfo.inquirer.net/2355282/eastern-samar-highway-reopens-to-2-way-traffic-after-landslide",
               "source": "Philippine Daily Inquirer",
-              "headline": "BIAF-MILF members surrender 4 high powered firearms",
-              "excerpt": "COTABATO CITY – Members of the Bangsamoro Islamic Armed Forces (BIAF), the armed wing of the Moro Islamic Liberation Front (MILF), surrendered on Tuesday four high-powered firearms to police authorities in the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM), officials said. Brig. Gen. Jemuel Siason, Police Regional Office-Bangsamoro Autonomous Region (PRO-BAR) deputy regional director for",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/milf-firearms-9dec2026.jpg",
-              "imageAlt": "BIAF-MILF members surrender 4 high powered firearms",
+              "headline": "Eastern Samar highway reopens to 2-way traffic after landslide",
+              "excerpt": "TACLOBAN CITY – The Wright-Taft-Borongan Road in Barangay Binaloan, Taft, Eastern Samar, has reopened to two-way traffic after authorities cleared about7,500 cubic meters of soil, rocks, and other debris deposited by a landslide triggered by continuous rains spawned by shearline. The Department of Public Works and Highways-Eastern Samar District Engineering Office (DPWH-ESDEO) reported that clearing",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/buray-area.jpg",
+              "imageAlt": "Eastern Samar highway reopens to 2-way traffic after landslide",
               "outlet": "Philippine Daily Inquirer",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -676,18 +686,74 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/milf-firearms-9dec2026.jpg",
-          "imageAlt": "BIAF-MILF members surrender 4 high powered firearms",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/buray-area.jpg",
+          "imageAlt": "Eastern Samar highway reopens to 2-way traffic after landslide",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "UP student Basti Roque died of brainstem compression, PNP says",
+          "summary": "Philippine police say University of the Philippines student Nico Sebastian “Basti” Roque died from brainstem compression. Investigators are treating the 19-year-old fraternity member's death as a suspected hazing case. Police have issued more than 15 subpoenas as the inquiry continues, according to the Philippine Daily Inquirer.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2355165/police-subpoena-15-in-up-hazing-case",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Police subpoena 15 in UP hazing case",
+              "excerpt": "MANILA, Philippines — The police have issued more than 15 subpoenas as they continue to investigate the suspected hazing death of 19-year-old University of the Philippines (UP) student Nico Sebastian “Basti” Roque, a member of the Upsilon Sigma Phi fraternity. Criminal Investigation and Detection Group (CIDG) director Major Gen. Robert Alexander Morico II said on",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/News1348290-scaled.jpeg",
+              "imageAlt": "Police subpoena 15 in UP hazing case",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/News1348290-scaled.jpeg",
+          "imageAlt": "Police subpoena 15 in UP hazing case",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "BIAF-MILF members surrender 4 high powered firearms",
+          "summary": "The digest title says BIAF-MILF members surrendered four high-powered firearms, but the attached Philippine Daily Inquirer report describes a separate fatal shooting. That report says motorcycle-riding gunmen killed village councilor Joharto Alang in the Bangsamoro Autonomous Region in Muslim Mindanao. The available source excerpt provides no details about the reported firearms surrender.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2355130/barmm-village-councilman-slain-in-gun-attack",
+              "source": "Philippine Daily Inquirer",
+              "headline": "BARMM village councilman slain in gun attack",
+              "excerpt": "COTABATO CITY, BARMM, Philippines — Unidentified motorcycle-riding gunmen shot dead Wednesday night a village councilor in the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM), police said. Capt. Steffi Salanguit, speaking for Police Regional Office-Bangsamoro Autonomous Region, identified the slain village official as Councilor Joharto Alang of Barnagay Lagunde, Tugunan town in the BARMM’s Special Geographic",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2023/07/CRIME-SCENE.png",
+              "imageAlt": "BARMM village councilman slain in gun attack",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2023/07/CRIME-SCENE.png",
+          "imageAlt": "BARMM village councilman slain in gun attack",
           "imageCredit": "Philippine Daily Inquirer"
         },
         {
           "title": "House forms team for budget bicam ahead of final Senate vote",
-          "summary": "The Philippine House of Representatives formed a 12-member delegation to the bicameral conference committee that will finalise the proposed P7.2-trillion national budget for next year. The Philippine Daily Inquirer reports that the group was appointed before the Senate’s final vote and will reconcile differences between the two chambers’ versions.",
+          "summary": "The Philippine House of Representatives has appointed a 12-member delegation to the bicameral conference committee for next year's proposed P7.2tn national budget. The team was formed before the Senate's final-reading vote on House Bill No. 10858. Its members will reconcile differences between the House and Senate versions of the spending plan.",
           "links": [
             {
               "url": "https://newsinfo.inquirer.net/2355076/house-forms-team-for-budget-bicam-ahead-of-final-senate-vote",
@@ -712,34 +778,6 @@
           "imageUrl": "https://newsinfo.inquirer.net/files/2023/08/HOUSE-OF-REPRESENTATIVES-LOGO.png",
           "imageAlt": "House forms team for budget bicam ahead of final Senate vote",
           "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "South Luzon Water bags 2026 DOE EEE Award",
-          "summary": "South Luzon Water won a 2026 Department of Energy Energy Efficiency Excellence Award. The Philippine Daily Inquirer reports that the Manila Water Non-East Zone unit received the honour in the Energy Management of Small and Medium Industries category.",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2355080/south-luzon-water-bags-2026-doe-eee-award",
-              "source": "Philippine Daily Inquirer",
-              "headline": "South Luzon Water bags 2026 DOE EEE Award",
-              "excerpt": "MANILA, Philippines — Manila Water Non-East Zone operating unit South Luzon Water has brought another prestigious recognition to the Manila Water Group after winning the 2026 Department of Energy (DOE) Energy Efficiency Excellence (EEE) Awards under the Energy Management of Small and Medium Industries category. Carrying the Energy Efficiency and Sustainability DNA of Manila Water Enterprise,",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/SouthLuzonWater-EEEAwards-09Dec2026.jpg",
-              "imageAlt": "South Luzon Water bags 2026 DOE EEE Award",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/SouthLuzonWater-EEEAwards-09Dec2026.jpg",
-          "imageAlt": "South Luzon Water bags 2026 DOE EEE Award",
-          "imageCredit": "Philippine Daily Inquirer"
         }
       ]
     },
@@ -747,16 +785,16 @@
       "name": "Business / Finance",
       "stories": [
         {
-          "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-          "summary": "Rivian is preparing to roll out an automated-driving feature positioned as an alternative to Tesla’s Full Self-Driving software. TechCrunch reports that the system is designed to let drivers take their hands off the wheel while the vehicle navigates city streets and highways, and that its launch will unlock another $250 million investment from Uber.",
+          "title": "AI’s Jevons paradox may be losing steam",
+          "summary": "Research from Citadel Securities and corporate-spending platform Ramp suggests the AI version of Jevons paradox may be weakening. That theory has helped justify the boom in spending on AI infrastructure by arguing that efficiency gains drive greater overall consumption. TechCrunch reports that the new findings show cracks beginning to appear in that rationale.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+              "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
               "source": "TechCrunch",
-              "headline": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-              "excerpt": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-point-automated.jpg?resize=1200,799",
-              "imageAlt": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+              "headline": "AI’s Jevons paradox may be losing steam",
+              "excerpt": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
+              "imageAlt": "AI’s Jevons paradox may be losing steam",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -770,13 +808,97 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-point-automated.jpg?resize=1200,799",
-          "imageAlt": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
+          "imageAlt": "AI’s Jevons paradox may be losing steam",
           "imageCredit": "TechCrunch"
         },
         {
+          "title": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+          "summary": "Silicon Valley leaders including Elon Musk and Palantir's Alex Karp are softening previously hardline political positions as they anticipate an influx of Democrats, according to The Guardian. Musk, who two years earlier called himself “dark, gothic Maga,” now says he is not sure what Maga means and feels foolish about spending so much. The shift follows what the report describes as a Democratic blue wave.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms",
+              "source": "The Guardian Technology",
+              "headline": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+              "excerpt": "From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thousands of people in New York City and proudly told them: “I’m not just Maga. I’m dark, gothic Maga.” On Wednesday, Musk spoke with much less conviction. “I’m not Maga,” he said. “Well, at least I’m not sure what Maga means.” The richest person in the world added he felt “foolish” for spending so",
+              "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
+              "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
+          "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
+          "summary": "Scammers exploit emotion, and experts warn that believing “it won't happen to me” is itself a risk factor. The Guardian recounts a near-loss of more than $1,000 after a fraudulent “Hey mum” message impersonated the writer's daughter. Bank security questions prompted a direct phone call that exposed the deception before money was transferred.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
+              "source": "The Guardian Technology",
+              "headline": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
+              "excerpt": "Scammers are everywhere and targeting everyone, experts say – and thinking ‘it won’t happen to me’ is a major risk factor “Mum, I can’t believe you fell for that!” I had nearly transferred more than $1,000 to an unknown bank account thinking it was for my daughter. It all started with a text message that had me at “Hey mum”. Fortunately, I snapped out of my trance after security questions from the bank prompted me to call her on the phone that was supposedly out of action. Most o",
+              "imageUrl": "https://i.guim.co.uk/img/media/03b0e7b7ebdfafe03eed9a098d00e7739ea88821/0_0_6141_4912/master/6141.jpg?width=140&quality=85&auto=format&fit=max&s=d143588b6125a62720761c1cef6331ea",
+              "imageAlt": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/03b0e7b7ebdfafe03eed9a098d00e7739ea88821/0_0_6141_4912/master/6141.jpg?width=140&quality=85&auto=format&fit=max&s=d143588b6125a62720761c1cef6331ea",
+          "imageAlt": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+          "summary": "UK Attorney General Ellie Reeves says women and girls are increasingly being targeted, controlled and abused through AI and other technology. She promised support from specially trained prosecutors for victims in England and Wales. Reeves described tech-facilitated violence as a rapidly evolving problem.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+              "source": "The Guardian Technology",
+              "headline": "Abuse of women and girls through tech is increasing, UK attorney general says",
+              "excerpt": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and Wales Women and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said. Ellie Reeves has promised victims they will be supported by specially trained prosecutors in England and Wales to tackle a “rapidly evolving” landscape of tech-facilitated violence. <a href=\"https://www.theguardian.com/technology/2026/dec/09/women",
+              "imageUrl": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47",
+              "imageAlt": "Abuse of women and girls through tech is increasing, UK attorney general says",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47",
+          "imageAlt": "Abuse of women and girls through tech is increasing, UK attorney general says",
+          "imageCredit": "The Guardian"
+        },
+        {
           "title": "Slow internet? The best wifi extenders and mesh systems to boost your home network – tested",
-          "summary": "The Guardian tested 11 Wi-Fi range extenders and mesh systems for speed and reliability across streaming, gaming and working from home. The guide addresses weak coverage caused when a broadband provider’s router is placed in a hallway or corner and its signal does not reach the rest of the home.",
+          "summary": "The Guardian tested 11 Wi-Fi range extenders and mesh systems for speed and reliability across streaming, gaming and working from home. Such devices can improve coverage where a broadband router's signal does not reach the parts of a home where it is needed. The review notes that provider-supplied routers are often placed in a hallway or corner of a lounge, limiting coverage.",
           "links": [
             {
               "url": "https://www.theguardian.com/thefilter/2026/nov/26/best-wifi-extender-repeater-uk",
@@ -800,90 +922,6 @@
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/593be969b42029b62c32996c24e46a5d2eedb6df/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=71cbd1dbee593f3eacc901c0e45b1530",
           "imageAlt": "Slow internet? The best wifi extenders and mesh systems to boost your home network – tested",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-          "summary": "The Guardian reviews Storage Hunter Simulator on PC, PlayStation 5 and Xbox. The game recreates a 2010s reality-TV premise in a shabby open world where players buy storage lots, sort their contents, sell finds and expand their operation.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
-              "source": "The Guardian Technology",
-              "headline": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-              "excerpt": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open world The reality TV show Storage Hunters was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practic",
-              "imageUrl": "https://i.guim.co.uk/img/media/a94daf41b693c097b48096d9b99897945221a891/364_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=c5dcb26fa0f0b3e9d04179df5c2e5c41",
-              "imageAlt": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/a94daf41b693c097b48096d9b99897945221a891/364_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=c5dcb26fa0f0b3e9d04179df5c2e5c41",
-          "imageAlt": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
-          "summary": "Visits to the Bureau of Meteorology website have halved since its contentious $96.5 million redesign, The Guardian reports. The bureau’s chief attributes the fall to users moving to the app and to broader changes in how people access information online, including AI-generated overviews.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
-              "source": "The Guardian Technology",
-              "headline": "Visits to BoM website halve since contentious redesign that cost $96.5m",
-              "excerpt": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website have halved since a contentious $",
-              "imageUrl": "https://i.guim.co.uk/img/media/82eecb81e4f531d1628cc547a97835444b81e97a/174_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=cd4deee24b573b67adecc9bc41982563",
-              "imageAlt": "Visits to BoM website halve since contentious redesign that cost $96.5m",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/82eecb81e4f531d1628cc547a97835444b81e97a/174_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=cd4deee24b573b67adecc9bc41982563",
-          "imageAlt": "Visits to BoM website halve since contentious redesign that cost $96.5m",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "​How to save Christmas when all the games consoles are sold out",
-          "summary": "The Guardian offers alternatives for shoppers unable to find a new games console in the lead-up to Christmas. Its suggestions include secondhand consoles and retro gaming systems as substitutes for sold-out current models.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
-              "source": "The Guardian Technology",
-              "headline": "​How to save Christmas when all the games consoles are sold out",
-              "excerpt": "As the festive season creeps closer, getting a console under the tree could be tricky – but there are still plenty of options, from secondhand machines to throwback gaming systems • Don’t get Pushing Buttons delivered to your inbox? Sign up here Imagine this scenario: with three weeks until Christ",
-              "imageUrl": "https://i.guim.co.uk/img/media/58062b60733012b63c836a1df423f0181bd611a8/567_0_6497_5200/master/6497.jpg?width=140&quality=85&auto=format&fit=max&s=852f58852a1eb3a4e5226ce560af06b1",
-              "imageAlt": "​How to save Christmas when all the games consoles are sold out",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/58062b60733012b63c836a1df423f0181bd611a8/567_0_6497_5200/master/6497.jpg?width=140&quality=85&auto=format&fit=max&s=852f58852a1eb3a4e5226ce560af06b1",
-          "imageAlt": "​How to save Christmas when all the games consoles are sold out",
           "imageCredit": "The Guardian"
         }
       ]
