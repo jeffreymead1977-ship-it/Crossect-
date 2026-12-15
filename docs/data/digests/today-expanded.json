@@ -2,24 +2,24 @@
   "id": "2026-12-15-expanded",
   "date": "2026-12-15",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-15T03:00:25.141917",
+  "generatedAt": "2026-12-15T12:30:24.709725",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-15T03:00:25",
+  "updatedAt": "2026-12-15T12:30:24",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "Who knew what before Oct. 7? Israel launches inquiry with power to compel testimony",
-          "summary": "Israel's cabinet unanimously approved a state commission to examine security and policy failures surrounding Hamas's October 7, 2023 attack. The inquiry is expected to scrutinize decisions made in the preceding years and has the power to compel testimony.",
+          "title": "Donald Trump's Packed Schedule for G20 in Doral, Florida",
+          "summary": "President Donald Trump and other world leaders gathered at Trump National Doral in Florida for a G20 schedule featuring bilateral meetings and informal discussions. Al Jazeera and The Washington Times reported US trade agreements with India and Vietnam, including an Indian commitment to buy $500 billion in goods over five years and tariff reductions benefiting US agriculture, defence and aerospace.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+              "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "Israeli cabinet approves state inquiry into October 7 attack failures",
-              "excerpt": "The inquiry is expected to focus on decision-making in the years before the 2023 attack.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fc394-1797243796.jpg?resize=1920%2C1440",
-              "imageAlt": "Israeli cabinet approves state inquiry into October 7 attack failures",
+              "headline": "US and India announce trade deal at G20 summit",
+              "excerpt": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=1920%2C1440",
+              "imageAlt": "US and India announce trade deal at G20 summit",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -31,6 +31,52 @@
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/14/donald-trumps-packed-schedule-for-g20-in-doral-florida/",
+              "source": "Breitbart",
+              "headline": "Donald Trump's Packed Schedule for G20 in Doral, Florida",
+              "excerpt": "President Donald Trump and world leaders have a packed schedule for the G20 at Trump National Doral in Miami-Dade County, Florida, to begin the week, inlcuding multiple bilateral meetings and pull-asides with other heads of state. The post Donald Trump’s Packed Schedule for G20 in Doral, Florida appeared first on <a rel=\"nofollow\" href=\"https://www.breitba",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2309863227-640x335.png",
+              "imageAlt": "Donald Trump's Packed Schedule for G20 in Doral, Florida",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/14/trump-delivers-trade-pacts-india-vietnam-first-day-g20-summit/",
+              "source": "Washington Times",
+              "headline": "Trump delivers trade pacts with India, Vietnam on first day of G20 summit",
+              "excerpt": "The U.S. inked new trade deals with India and Vietnam on Monday that reduce tariffs on American goods and benefit the agricultural, defense and aerospace industries.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/G2__Summit_Trump_64388_s1440x961.jpg?6ffc4d3d57b058013256ad5bbd6d52434af2a762",
+              "imageAlt": "Trump delivers trade pacts with India, Vietnam on first day of G20 summit",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=1920%2C1440",
+          "imageAlt": "US and India announce trade deal at G20 summit",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+          "summary": "Israel's new government unanimously approved a state commission to investigate the security and policy failures surrounding the Hamas-led attack of 7 October 2023. The BBC said it will be Israel's first investigation of the authorities' failures that enabled the attack, while Breitbart reported former prime minister Benjamin Netanyahu called the inquiry a political whitewash and was considering a boycott.",
+          "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
@@ -51,123 +97,12 @@
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/dec/14/israels-new-government-approving-official-inquiry-security-failures/",
-              "source": "Washington Times",
-              "headline": "Israel's new government approves official inquiry into security failures around the Oct. 7 attack",
-              "excerpt": "Israel's new government on Monday unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas' Oct. 7, 2023, attack, fulfilling a major campaign pledge. The surprise attack was the deadliest in Israel's history and sparked the war in Gaza.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/12/Israel_Politics_6846__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Israel's new government approves official inquiry into security failures around the Oct. 7 attack",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fc394-1797243796.jpg?resize=1920%2C1440",
-          "imageAlt": "Israeli cabinet approves state inquiry into October 7 attack failures",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Which G20 leaders are actually staying at Trump Doral",
-          "summary": "President Donald Trump is hosting the two-day G20 summit at Trump National Doral in Miami, where multiple world leaders are staying and some leaders are absent. The meetings are focused on trade, artificial intelligence, and the wars in Ukraine and Iran.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "LIVE: G20 summit kicks off in Florida with some leaders missing",
-              "excerpt": "The US president is hosting some of the world's most powerful leaders at his Florida golf resort.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T181656Z_1412678499_RC2R7PA0L2M4_RTRMADP_3_G20-SUMMIT-1797273171.jpg?resize=1920%2C1440",
-              "imageAlt": "LIVE: G20 summit kicks off in Florida with some leaders missing",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/news/world/4833319/which-g20-leaders-staying-trump-doral/",
-              "source": "Washington Examiner",
-              "headline": "Which G20 leaders are actually staying at Trump Doral",
-              "excerpt": "Multiple global leaders are spending this week at President Donald Trump’s golf resort, where he is hosting the Group of 20 summit in Florida. The high-profile summit featuring the world’s economic powers is taking place Monday and Tuesday at Trump National Doral in Miami, where they are being greeted by a giant golden statue of […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348579211925.jpg?w=1024",
-              "imageAlt": "Which G20 leaders are actually staying at Trump Doral",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/14/world-leaders-walk-red-carpet-trump-resort-florida-g20-meetings/",
-              "source": "Washington Times",
-              "headline": "World leaders walk the red carpet at Trump resort in Florida for G20 meetings",
-              "excerpt": "Leaders of the world's largest economies arrived in style Monday at President Trump's golf resort in South Florida for a two-day summit focused on trade, artificial intelligence and the wars in Ukraine and Iran.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/Trump_52962_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "World leaders walk the red carpet at Trump resort in Florida for G20 meetings",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T181656Z_1412678499_RC2R7PA0L2M4_RTRMADP_3_G20-SUMMIT-1797273171.jpg?resize=1920%2C1440",
-          "imageAlt": "LIVE: G20 summit kicks off in Florida with some leaders missing",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Australia Mourns One Year Anniversary of Bondi Beach Terrorist Massacre",
-          "summary": "Hundreds gathered at Sydney's Bondi Beach to mark one year since the December 2025 shooting at a Jewish festival. The attack killed 15 people, and a 16th victim died from her injuries last month.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Bondi surf lifesavers reflect on first anniversary of shooting",
-              "excerpt": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg",
-              "imageAlt": "Bondi surf lifesavers reflect on first anniversary of shooting",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.breitbart.com/europe/2026/12/14/australia-marks-one-year-anniversary-of-bondi-beach-massacre-with-day-of-mourning/",
+              "url": "https://www.breitbart.com/politics/2026/12/14/israel-approves-october-7-state-commission-inquiry-netanyahu-slams-political-whitewash-weighs-boycott/",
               "source": "Breitbart",
-              "headline": "Australia Mourns One Year Anniversary of Bondi Beach Terrorist Massacre",
-              "excerpt": "Hundreds of Australians gathered at Sydney's Bondi ​Beach on Monday to mark the first anniversary of the December 2025 terrorist shooting at a Jewish festival and mourn the victims of the worst attack on domestic soil in Australia for decades. The post Australia Mourns One Year Anniversary of Bondi Beach Terrorist Massacre appeared",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/bondi-beach-640x335.jpg",
-              "imageAlt": "Australia Mourns One Year Anniversary of Bondi Beach Terrorist Massacre",
+              "headline": "Israel Approves October 7 State Commission of Inquiry — Netanyahu Slams as ‘Political Whitewash,’ Weighs Boycott",
+              "excerpt": "Israel’s new government has unanimously approved a state commission of inquiry into the October 7, 2023, Hamas massacre, which former Prime Minister Benjamin Netanyahu says will be a “political whitewash.” The post Israel Approves October 7 State Commission of Inquiry — Netanyahu Slams as ‘Political Whitewash,’ Wei",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/Benjamin-Netanyahu-640x335.jpg",
+              "imageAlt": "Israel Approves October 7 State Commission of Inquiry — Netanyahu Slams as ‘Political Whitewash,’ Weighs Boycott",
               "outlet": "Breitbart",
               "sourceBias": "Right",
               "sourceReliability": "low",
@@ -178,90 +113,14 @@
               "reliability": "low",
               "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f93/live/0ff27de0-f75f-11f1-8195-9b194497d3ab.jpg",
-          "imageAlt": "Bondi surf lifesavers reflect on first anniversary of shooting",
-          "imageCredit": "BBC"
-        },
-        {
-          "title": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-          "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal. Relatives gathered near the site as anger and anxiety grew after 24 hours without contact.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-              "excerpt": "Relatives gather near the coal mine as anger and anxiety grow with no contact 24 hours after the explosion.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fd650-1797248592.jpg?resize=1611%2C1080",
-              "imageAlt": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Race to find survivors as dozens feared trapped in India coal mine",
-              "excerpt": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1336/live/6afb3cb0-f78f-11f1-9763-ff4dc6fa8c92.jpg",
-              "imageAlt": "Race to find survivors as dozens feared trapped in India coal mine",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fd650-1797248592.jpg?resize=1611%2C1080",
-          "imageAlt": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-          "summary": "A strong earthquake in rural northwestern China killed at least 62 people and injured more than 120, with stone houses and other buildings collapsing in Gansu. Rescuers worked in freezing temperatures, and later reporting said the search was largely complete.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-              "excerpt": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-              "imageAlt": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/14/strong-earthquake-northwest-china-kills-least-62-people-rescuers/",
+              "url": "https://www.washingtontimes.com/news/2026/dec/14/israels-new-government-approves-powerful-state-inquiry-failures/",
               "source": "Washington Times",
-              "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-              "excerpt": "A strong earthquake struck a rural area of northwestern China early Monday, toppling houses made of stone, killing at least 62 people and injuring more than 120 as authorities rescued dozens in freezing temperatures.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/China_Earthquake_52769_s1440x1080.jpg?d091f0ac6a77bac1b6357990e6e1f57b58a17971",
-              "imageAlt": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+              "headline": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+              "excerpt": "Israel's new government on Monday unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas' Oct. 7, 2023, attack, fulfilling a major campaign pledge. The surprise attack was the deadliest in Israel's history and sparked the war in Gaza.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/Israel_Oct_7_Inquiry_46563_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
               "outlet": "Washington Times",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -275,78 +134,32 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-          "imageAlt": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+          "imageAlt": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "imageCredit": "BBC"
         },
         {
-          "title": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-          "summary": "Seventeen-year-old Naizaya Gaddist pleaded not guilty in Brooklyn to charges arising from the fatal subway beating of chef Jacky Liang. Prosecutors say the group involved began its Thanksgiving Eve rampage by evading the fare, while Gaddist faces murder, manslaughter, and assault charges as an adult.",
-          "links": [
-            {
-              "url": "https://www.dailywire.com/news/teen-thug-enters-plea-in-brutal-killing-of-jacky-liang",
-              "source": "Daily Wire",
-              "headline": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-              "excerpt": "Naizaya Gaddist, the 17-year-old accused in the brutal killing of immigrant chef Jacky Liang, pleaded not guilty to murder charges in Kings County Supreme Court in Brooklyn on Monday. Gaddist was charged as an adult and faces first-degree manslaughter and assault charges in addition to two counts of second-degree murder. If convicted, Gaddist faces 25 ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/subwaychefmurder-1.avif?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang",
-              "source": "Fox News",
-              "headline": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
-              "excerpt": "The 17-year-old suspect in chef Jacky Liang's subway killing was arraigned on Monday in Kings County Supreme Court.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/justice-for-jacky-liang.jpg?ve=1&tl=1",
-              "imageAlt": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://nypost.com/2026/12/14/us-news/jacky-liang-murder-started-as-a-fare-beat-prosecutors-say-as-video-of-teens-slipping-through-subway-door-revealed/",
-              "source": "New York Post",
-              "headline": "Jacky Liang murder ‘started as a fare beat,’ prosecutors say as video of teens slipping through subway door revealed",
-              "excerpt": "The marauding pack of teens charged in the beating death of chef Jacky Liang began their deadly Thanksgiving Eve rampage by farebeating, Brooklyn prosecutors said Monday.",
-              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fvideo-obtained-post-shows-teenage-150877955_95f164.jpg?w%3D819",
-              "imageAlt": "Jacky Liang murder ‘started as a fare beat,’ prosecutors say as video of teens slipping through subway door revealed",
-              "outlet": "New York Post",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/subwaychefmurder-1.avif?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
-          "imageCredit": "Daily Wire"
-        },
-        {
           "title": "SCOTUS Hands States Major Win On Ten Commandments In Schools",
-          "summary": "The US Supreme Court declined to hear three challenges to laws requiring the Ten Commandments to be displayed in public-school classrooms in Texas and Louisiana. The decision leaves the laws in effect for now without the court ruling on their merits.",
+          "summary": "The US Supreme Court declined to hear three challenges to laws requiring the Ten Commandments to be displayed in public-school classrooms. The Daily Wire said the appealed lower-court rulings concerned Texas and Louisiana, while Al Jazeera noted that rights groups had hoped the court would strike down such requirements.",
           "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+              "excerpt": "Rights groups had hoped the high court would strike down state laws requiring schools to display religious texts.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2014e50d11f-1797264613.jpg?resize=1920%2C1440",
+              "imageAlt": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
             {
               "url": "https://www.dailywire.com/news/scotus-hands-states-major-win-on-ten-commandments-in-schools",
               "source": "Daily Wire",
@@ -364,14 +177,89 @@
               "reliability": "high",
               "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2014e50d11f-1797264613.jpg?resize=1920%2C1440",
+          "imageAlt": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
+          "summary": "Seventeen-year-old Naizaya Gaddist pleaded not guilty in Brooklyn to charges over the killing of chef Jacky Liang in a New York subway attack. The BBC said Gaddist will be tried as an adult while two younger suspects, aged 13 and 15, will face family-court proceedings; the Daily Wire reported charges including two counts of second-degree murder, first-degree manslaughter and assault.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Teenager pleads not guilty to murder of chef in New York subway attack",
+              "excerpt": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+              "imageAlt": "Teenager pleads not guilty to murder of chef in New York subway attack",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.washingtonexaminer.com/news/supreme-court/4833278/supreme-court-declines-to-hear-challenges-to-ten-commandments-laws-in-louisiana-and-texas/",
+              "url": "https://www.dailywire.com/news/teen-thug-enters-plea-in-brutal-killing-of-jacky-liang",
+              "source": "Daily Wire",
+              "headline": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
+              "excerpt": "Naizaya Gaddist, the 17-year-old accused in the brutal killing of immigrant chef Jacky Liang, pleaded not guilty to murder charges in Kings County Supreme Court in Brooklyn on Monday. Gaddist was charged as an adult and faces first-degree manslaughter and assault charges in addition to two counts of second-degree murder. If convicted, Gaddist faces 25 ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/subwaychefmurder-1.avif?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Teen Thug Enters Plea In Brutal Killing Of Jacky Liang",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+          "imageAlt": "Teenager pleads not guilty to murder of chef in New York subway attack",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants",
+          "summary": "The supplied reports concern federal workforce disputes rather than the FEMA-grant ruling named in the story title. The Washington Times reported that the Federal Labor Relations Authority found Trump's return-to-work orders were not automatically subject to collective bargaining, while the Washington Examiner reported a proposed settlement, subject to court approval, over mass federal-worker firings.",
+          "links": [
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/14/labor-board-grants-trump-win-return-work-fight-unions/",
+              "source": "Washington Times",
+              "headline": "Labor board grants Trump win in return-to-work fight with unions",
+              "excerpt": "The Federal Labor Relations Authority has granted a significant win to the administration with a new ruling that President Trump's return-to-work orders for government workers are not automatically subject to collective bargaining.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2020/08/14/virus_outbreak_65376_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Labor board grants Trump win in return-to-work fight with unions",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Left",
+              "alignment": "Left",
+              "alignmentBasis": "article-text: Left cue(s): (union-backed|labour union|strike action|collective bargaining)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/justice/4834223/unions-trump-administration-settlement-doge-mass-firings/",
               "source": "Washington Examiner",
-              "headline": "Supreme Court declines to hear challenges to Ten Commandments laws in Louisiana and Texas",
-              "excerpt": "The Supreme Court declined on Monday to take up a trio of challenges to laws in Texas and Louisiana mandating the display of the Ten Commandments in public schools, allowing the two laws to remain in effect for now. The high court denied three petitions for review regarding the two laws in an orders list […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26229674670152.jpg?w=1024",
-              "imageAlt": "Supreme Court declines to hear challenges to Ten Commandments laws in Louisiana and Texas",
+              "headline": "Unions and Trump administration reach settlement over mass federal worker firings",
+              "excerpt": "The Trump administration reached a proposed settlement with a coalition of labor unions and nonprofit organizations, and local governments on Monday, bringing an end to a nearly two-year legal battle over President Donald Trump’s efforts to dramatically reduce the size of the federal workforce. The agreement, which is subject to court approval, requires the administration […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/04/AP25161602575055.jpg?w=1024",
+              "imageAlt": "Unions and Trump administration reach settlement over mass federal worker firings",
               "outlet": "Washington Examiner",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -382,30 +270,105 @@
               "reliability": "high",
               "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2020/08/14/virus_outbreak_65376_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+          "imageAlt": "Labor board grants Trump win in return-to-work fight with unions",
+          "imageCredit": "Washington Times"
+        },
+        {
+          "title": "Trump treats G20 leaders and guests to filets and Bocelli at Mar-a-Lago",
+          "summary": "President Donald Trump ended the first night of the 2026 G20 Leaders' Summit with a gala at Mar-a-Lago in West Palm Beach. The Washington Examiner said he had spent most of Monday at the separate Trump National Doral venue in Miami, while the BBC described the summit as a collision of diplomacy and Trump branding.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Diplomacy and Trump branding collide at G20 summit",
+              "excerpt": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+              "imageAlt": "Diplomacy and Trump branding collide at G20 summit",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/dec/14/supreme-court-allows-texas-schools-display-ten-commandments/",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4834261/trump-g20-leaders-filets-bocelli-mar-a-lago/",
+              "source": "Washington Examiner",
+              "headline": "Trump treats G20 leaders and guests to filets and Bocelli at Mar-a-Lago",
+              "excerpt": "President Donald Trump capped off the first night of the 2026 G20 Leaders’ Summit with a gala at Mar-a-Lago, his prized private club in West Palm Beach, Florida. The president spent the bulk of Monday at Miami’s Trump National Doral Golf Club, a separate venue a short helicopter flight from West Palm Beach, for the […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/donald-trump-mar-a-lago-g20-dinner.jpg?w=1024",
+              "imageAlt": "Trump treats G20 leaders and guests to filets and Bocelli at Mar-a-Lago",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+          "imageAlt": "Diplomacy and Trump branding collide at G20 summit",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+          "summary": "Authorities dropped a traffic citation against a 70-year-old Oklahoma woman who was shocked three times with a Taser during a traffic stop. The Washington Times said the viral incident led the small town's police chief and all its officers to resign, while Al Jazeera reported that the officer also used pepper spray.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Entire police department resigns after 70-year-old woman is tasered",
+              "excerpt": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797305850.jpg?resize=1918%2C1080&quality=80",
+              "imageAlt": "Entire police department resigns after 70-year-old woman is tasered",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/14/traffic-citation-thrown-oklahoma-woman-shocked-3-times-taser-traffic/",
               "source": "Washington Times",
-              "headline": "Supreme Court allows Texas schools to display Ten Commandments",
-              "excerpt": "The Supreme Court declined Monday to hear a case challenging a Texas law requiring public schools to display the Ten Commandments in classrooms, allowing the state to carry on.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/Supreme_Court_Parental_Rights__419_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Supreme Court allows Texas schools to display Ten Commandments",
+              "headline": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+              "excerpt": "Authorities dropped a traffic citation Monday against a 70-year-old Oklahoma woman who was shocked with a Taser three times during a traffic stop earlier this month - an incident that went viral and led the police chief and all the officers of a small town to resign.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/US_Oklahoma_Police_Taser_Arrest_37496_s1440x810.jpg?b902618a5575a8db94b5c0b671b87a203a26ff30",
+              "imageAlt": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
               "outlet": "Washington Times",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
               "bias": "Lean Right",
               "alignment": "Lean Right",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_2pphir2pphir2pph.jpeg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "SCOTUS Hands States Major Win On Ten Commandments In Schools",
-          "imageCredit": "Daily Wire"
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797305850.jpg?resize=1918%2C1080&quality=80",
+          "imageAlt": "Entire police department resigns after 70-year-old woman is tasered",
+          "imageCredit": "Al Jazeera"
         }
       ]
     },
@@ -413,16 +376,16 @@
       "name": "Australia",
       "stories": [
         {
-          "title": "More than 24 hours in emergency not unusual for northern Tasmanian patients",
-          "summary": "A report says Tasmanian hospitals are deteriorating on almost every measured indicator. At northern hospitals, patients regularly spend more than 24 hours in emergency departments before admission to a ward.",
+          "title": "Ex-councillor's phone had 'self defence case' search before alleged murder",
+          "summary": "A former Queensland councillor charged with murdering his stepfather had searched his phone for information about a domestic-violence self-defence case in the weeks before the alleged killing. ABC News reported that the phone also contained a search asking how investigators detect when someone is lying.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-15/emergency-department-wait-times-tasmanian-hospitals/107486200",
+              "url": "https://www.abc.net.au/news/2026-12-15/ryan-bayldon-lumsden-trial-google-searches-detailed/107496274",
               "source": "ABC Australia",
-              "headline": "More than 24 hours in emergency not unusual for northern Tasmanian patients",
-              "excerpt": "A report shows Tasmanian hospitals are going in the wrong direction on almost all indicators, with patients at northern hospitals regularly waiting more than a day in emergency departments before they're admitted to a ward.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e801b7f1d01d3d4ffd432f643368900f?impolicy=wcms_crop_resize&cropH=2682&cropW=4769&xPos=0&yPos=78&width=862&height=485",
-              "imageAlt": "More than 24 hours in emergency not unusual for northern Tasmanian patients",
+              "headline": "Ex-councillor's phone had 'self defence case' search before alleged murder",
+              "excerpt": "Searches on the phone of a former Queensland councillor charged with the murder of his stepfather included asking how investigators detected \"when someone is lying\" and \"domestic violence self defence case\" in the weeks before the alleged killing.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/91f9a09f4e538dc39ab482b44a4074aa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+              "imageAlt": "Ex-councillor's phone had 'self defence case' search before alleged murder",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -431,27 +394,55 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified), (public broadcaster|regulator|court|ministry|department)",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e801b7f1d01d3d4ffd432f643368900f?impolicy=wcms_crop_resize&cropH=2682&cropW=4769&xPos=0&yPos=78&width=862&height=485",
-          "imageAlt": "More than 24 hours in emergency not unusual for northern Tasmanian patients",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/91f9a09f4e538dc39ab482b44a4074aa?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+          "imageAlt": "Ex-councillor's phone had 'self defence case' search before alleged murder",
           "imageCredit": "ABC News"
         },
         {
-          "title": "Lorena Allam on truth-telling, treaty and the real work ahead for Australia — podcast",
-          "summary": "A Guardian podcast with Lorena Allam examines truth-telling and treaty after a grim year for First Nations Australians. It highlights record deaths in custody, a proposal to repeal Victoria's treaty, a parliamentary inquiry into racism and violence, and concern that online hate is spilling into real-world harm.",
+          "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+          "summary": "Guardian reporters answered readers' questions about cybersecurity in Australia as one of the country's two largest supermarkets remained offline after a cyberattack. The outlet said the incident had cost the supermarket $180 million while reports of breaches continued at other affected businesses.",
           "links": [
             {
-              "url": "https://www.theguardian.com/australia-news/audio/2026/dec/14/lorena-allam-on-truth-telling-treaty-and-the-real-work-ahead-for-australia-full-story-podcast",
+              "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
               "source": "The Guardian Australia",
-              "headline": "Lorena Allam on truth-telling, treaty and the real work ahead for Australia — podcast",
-              "excerpt": "Record deaths in custody, a plan to repeal Victoria’s treaty and a sobering new parliamentary inquiry into racism and violence towards Aboriginal and Torres Strait Islander people have capped off a grim year for First Nations Australians. As online hate increasingly spills into real-world violence, can community-led truth telling close Australia’s empathy gap where federal politics won’t? Industry professor at Jumbunna Institute and former Guardian Indigenous affairs editor <stro",
-              "imageUrl": "https://i.guim.co.uk/img/media/8b24445d0119d9a9bbfb3cf6a7f1dc4a485bf5bd/313_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=2c366f4d33ef76290e46c292154c34c7",
-              "imageAlt": "Lorena Allam on truth-telling, treaty and the real work ahead for Australia — podcast",
+              "headline": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+              "excerpt": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions Australian reader callout:",
+              "imageUrl": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80",
+              "imageAlt": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/5c5e3f40a9237863f873724d062230c647ab393a/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1eb28dc9c1421e0a4cd8b0d2bb7c8f80",
+          "imageAlt": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+          "summary": "Former rugby league player and BookTok creator Luke Bateman postponed the tour for his debut fantasy novel after criticism of inaccessible ticket prices. The Guardian reported that Bateman accepted responsibility and said he hoped to bring the novel to every person.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+              "source": "The Guardian Australia",
+              "headline": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+              "excerpt": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has postponed the book tou",
+              "imageUrl": "https://i.guim.co.uk/img/media/1bf2c87eee7f9590865bebf411569ba6901eea54/595_0_5945_4756/master/5945.jpg?width=140&quality=85&auto=format&fit=max&s=58e22f31dcc2f485de75e3a29b425542",
+              "imageAlt": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -465,49 +456,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/8b24445d0119d9a9bbfb3cf6a7f1dc4a485bf5bd/313_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=2c366f4d33ef76290e46c292154c34c7",
-          "imageAlt": "Lorena Allam on truth-telling, treaty and the real work ahead for Australia — podcast",
+          "imageUrl": "https://i.guim.co.uk/img/media/1bf2c87eee7f9590865bebf411569ba6901eea54/595_0_5945_4756/master/5945.jpg?width=140&quality=85&auto=format&fit=max&s=58e22f31dcc2f485de75e3a29b425542",
+          "imageAlt": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-          "summary": "Russian cryptocurrency operators Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik are fighting extradition from Australia to the United States after being arrested at Sydney airport. The FBI alleges they helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars through a cryptocurrency operation.",
+          "title": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start | Tom McIlroy",
+          "summary": "A Guardian Australia commentary argued that the mid-year economic and fiscal outlook offered politics but too few measures to repair the budget. It said economists and MPs had identified missed savings and proposed a gas tax as a place to begin, while judging the update unlikely to materially affect inflation soon.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+              "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/12/mid-year-budget-myefo-jim-chalmers-albanese-labor-budget-cost-of-living-inflation-savings-tax",
               "source": "The Guardian Australia",
-              "headline": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-              "excerpt": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars are fighting extradition to the US. Little is known about the arrest of the two men, Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik, why they were in Australia, and the",
-              "imageUrl": "https://i.guim.co.uk/img/media/557a4b7ba8d4a7ac4ffdc68894f2b3caa276f344/415_0_2957_2367/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=b6e1a347f393ef4aa5b41a8bc3a852f0",
-              "imageAlt": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (opinion|op-ed|analysis|sponsored|advertorial|promoted)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/557a4b7ba8d4a7ac4ffdc68894f2b3caa276f344/415_0_2957_2367/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=b6e1a347f393ef4aa5b41a8bc3a852f0",
-          "imageAlt": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-          "summary": "Fifteen endangered Australian sea lions, including pups and adults, will receive an H5 bird-flu vaccine in a Kangaroo Island trial. The program is intended to protect the population from the potentially catastrophic risk posed by H5N1.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
-              "source": "The Guardian Australia",
-              "headline": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-              "excerpt": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Australian sea lions and their “irresistibly cute” pups will receive their first shot of H5 bi",
-              "imageUrl": "https://i.guim.co.uk/img/media/f8ec3f41180cf0366738686ea9407a04b76ed2d3/375_27_1648_1318/master/1648.jpg?width=140&quality=85&auto=format&fit=max&s=63d50cca598715d2a680e67bf3bf9d99",
-              "imageAlt": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+              "headline": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start",
+              "excerpt": "Jim Chalmers’ mid-year budget is unlikely to move the needle on inflation anytime soon as economists and MPs point to ‘obvious and easy’ savings that were missed Sign up for Guardian Australia’s Politics, really newsletter here Jim Chalmers might have revealed more than he intended when spruiking <",
+              "imageUrl": "https://i.guim.co.uk/img/media/c79a7412ce28870d82d2af1ce32af05223dbf531/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=ec4d6b0b839e774f3387de87906c62d2",
+              "imageAlt": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start | Tom McIlroy",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -521,8 +484,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/f8ec3f41180cf0366738686ea9407a04b76ed2d3/375_27_1648_1318/master/1648.jpg?width=140&quality=85&auto=format&fit=max&s=63d50cca598715d2a680e67bf3bf9d99",
-          "imageAlt": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+          "imageUrl": "https://i.guim.co.uk/img/media/c79a7412ce28870d82d2af1ce32af05223dbf531/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=ec4d6b0b839e774f3387de87906c62d2",
+          "imageAlt": "Myefo was long on politics and short on steps to repair the budget. A gas tax would be a good place to start | Tom McIlroy",
           "imageCredit": "The Guardian"
         }
       ]
@@ -531,36 +494,54 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
-          "summary": "Dozens of US government websites have been hit in a new wave of AI-assisted hacking linked to a security flaw in Microsoft-made web servers. Researchers say the flaw makes vulnerable government domains easier to breach and that hundreds of exposed systems remain.",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "summary": "OpenAI is rolling out Skydive, an upgrade that lets ChatGPT control a computer through spoken instructions. The Verge reported that the feature is coming to the macOS desktop app and is billed as faster than human operation, while TechCrunch described it as high-speed, voice-controlled computer use.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "source": "The Verge",
+              "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+              "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a hu",
+              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+              "imageAlt": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+              "outlet": "The Verge",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
               "source": "TechCrunch",
-              "headline": "A fresh wave of AI-led hacks hit dozens of US government websites",
-              "excerpt": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
-              "imageAlt": "A fresh wave of AI-led hacks hit dozens of US government websites",
+              "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+              "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+              "imageAlt": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
               "bias": "Center",
               "alignment": "Center",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=medium; article-text lowers reliability: (shocking|bombshell|you won't believe|secret plot|exposed)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
-          "imageAlt": "A fresh wave of AI-led hacks hit dozens of US government websites",
-          "imageCredit": "TechCrunch"
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+          "imageAlt": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "imageCredit": "The Verge"
         },
         {
           "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-          "summary": "Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their services, according to a Nairobi-based research organisation. The findings show organised groups known locally as “goons” moving their political intimidation activity online.",
+          "summary": "Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their services, according to research cited by The Guardian. The organised groups, known locally as goons, have been linked to chaos at political rallies.",
           "links": [
             {
               "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
@@ -587,8 +568,36 @@
           "imageCredit": "The Guardian"
         },
         {
+          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
+          "summary": "Two Russian cryptocurrency operators arrested at Sydney airport are fighting extradition from Australia to the United States. The Guardian reported that the FBI alleges Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+              "source": "The Guardian Technology",
+              "headline": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
+              "excerpt": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion-dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of millions of dollars are fighting extradition to the US. Little is known about the arrest of the two men, Roman Vitalyevich Ostapenko and Alexander Evgenievich Oleynik, why they were in Australia, and the",
+              "imageUrl": "https://i.guim.co.uk/img/media/557a4b7ba8d4a7ac4ffdc68894f2b3caa276f344/415_0_2957_2367/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=b6e1a347f393ef4aa5b41a8bc3a852f0",
+              "imageAlt": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=high; article-text lowers reliability: (opinion|op-ed|analysis|sponsored|advertorial|promoted)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/557a4b7ba8d4a7ac4ffdc68894f2b3caa276f344/415_0_2957_2367/master/2957.jpg?width=140&quality=85&auto=format&fit=max&s=b6e1a347f393ef4aa5b41a8bc3a852f0",
+          "imageAlt": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
+          "imageCredit": "The Guardian"
+        },
+        {
           "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
-          "summary": "Merriam-Webster named “agency” its word of the year amid public unease about artificial intelligence. Its editor at large said the choice speaks to a fundamental understanding of what it means to be human.",
+          "summary": "Merriam-Webster named agency its word of the year amid public unease over artificial intelligence. The Guardian reported that the dictionary's editor at large said the word speaks to a fundamental understanding of being human, in a year marked by AI doomsday fears.",
           "links": [
             {
               "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
@@ -616,7 +625,7 @@
         },
         {
           "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-          "summary": "Paris Hilton is urging Congress to pass the bipartisan Defiance Act targeting pornographic deepfakes. Her campaign follows her own experience of an intimate video being leaked without consent more than two decades ago.",
+          "summary": "Paris Hilton is campaigning for US legislation against pornographic deepfakes more than two decades after a former boyfriend released an intimate video of her without consent. The Guardian reported that she has joined lawmakers on Capitol Hill to urge passage of the bipartisan Defiance Act.",
           "links": [
             {
               "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
@@ -641,10 +650,213 @@
           "imageUrl": "https://i.guim.co.uk/img/media/738dd16c9266bb194bf1e8b35aea5a7739cfd36c/228_0_5908_4727/master/5908.jpg?width=140&quality=85&auto=format&fit=max&s=04d6be922a07c3fe6403b0734451f28d",
           "imageAlt": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
           "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "House admits budget bill it passed had P318M in DPWH projects lacking docs",
+          "summary": "The Philippine House acknowledged that its budget bill contained P318 million in Department of Public Works and Highways projects lacking documentation. Rappler reported that the bicameral conference realigned those funds to the National Irrigation Administration and said other flagged projects now had documents, though a budget watchdog called the action too little and too late.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/house-admits-budget-bill-passed-contained-millions-dpwh-projects-lacking-documents/",
+              "source": "Rappler World",
+              "headline": "House admits budget bill it passed had P318M in DPWH projects lacking docs",
+              "excerpt": "The bicam realigns the funds to the NIA, saying other initially flagged DPWH projects now have the required documents. But a budget watchdog calls the move 'too little, too late.'",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/angry-nerds-bicam-december-14-2026.jpg",
+              "imageAlt": "House admits budget bill it passed had P318M in DPWH projects lacking docs",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/angry-nerds-bicam-december-14-2026.jpg",
+          "imageAlt": "House admits budget bill it passed had P318M in DPWH projects lacking docs",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Bullet hole reminds widow how cops killed her sleeping husband",
+          "summary": "Ma. Theresa Dimpas of Mandaue City continues to live with the memory of police killing her husband while he slept. Rappler reported that her faith and support from other bereaved families through Rise Up-Cebu have helped her carry on despite the pain.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/human-interest/widow-bullet-hole-reminder-husband-killed-drug-war-mandaue-cebu/",
+              "source": "Rappler World",
+              "headline": "Bullet hole reminds widow how cops killed her sleeping husband",
+              "excerpt": "Ma. Theresa Dimpas of Mandaue City says, despite the pain, her faith in God and the support of other grieving families through Rise Up-Cebu have helped her carry on",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/theresa-dimpas-drug-war-story-cebu-december-14-2026-003-scaled.jpg",
+              "imageAlt": "Bullet hole reminds widow how cops killed her sleeping husband",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/theresa-dimpas-drug-war-story-cebu-december-14-2026-003-scaled.jpg",
+          "imageAlt": "Bullet hole reminds widow how cops killed her sleeping husband",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "[New Rx] Health ayuda or investment? The economic choices facing Philippine LGUs",
+          "summary": "Philippine local governments face a choice between temporary medical assistance and longer-term investment in healthcare systems as donor funding shrinks. A Rappler commentary argues that local authorities should prioritise the enduring economic gains of system investment over short-term aid.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/voices/thought-leaders/new-rx-health-aid-investment-local-governments-choices-philippines/",
+              "source": "Rappler World",
+              "headline": "[New Rx] Health ayuda or investment? The economic choices facing Philippine LGUs",
+              "excerpt": "With shrinking donor funds, local governments should focus on long-term economic gains from healthcare system investments over temporary medical aid",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/investment-o-ayuda-1.jpg",
+              "imageAlt": "[New Rx] Health ayuda or investment? The economic choices facing Philippine LGUs",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/investment-o-ayuda-1.jpg",
+          "imageAlt": "[New Rx] Health ayuda or investment? The economic choices facing Philippine LGUs",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "FACT CHECK: Bato dela Rosa still wanted by ICC; arrest warrant remains active",
+          "summary": "The International Criminal Court's arrest warrant for Senator Bato dela Rosa remains active and has not been withdrawn or voided. Rappler reported that the Philippine government's manhunt for him is also continuing.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/newsbreak/fact-check/bato-dela-rosa-still-wanted-icc-arrest-warrant-remains-active/",
+              "source": "Rappler World",
+              "headline": "FACT CHECK: Bato dela Rosa still wanted by ICC; arrest warrant remains active",
+              "excerpt": "The ICC has not withdrawn or voided the warrant against the senator, and the government manhunt for him is ongoing",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-02-5.jpg",
+              "imageAlt": "FACT CHECK: Bato dela Rosa still wanted by ICC; arrest warrant remains active",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-02-5.jpg",
+          "imageAlt": "FACT CHECK: Bato dela Rosa still wanted by ICC; arrest warrant remains active",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "LIST: Sara Duterte defense’s evidence against the impeachment article",
+          "summary": "Sara Duterte's defence submitted its final offer of evidence concerning the impeachment article. Rappler reported that the prosecution has up to five days from receiving the submission to file its comment.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/newsbreak/explainers/sara-duterte-defense-evidence-impeachment-article/",
+              "source": "Rappler World",
+              "headline": "LIST: Sara Duterte defense’s evidence against the impeachment article",
+              "excerpt": "The prosecution has up to five days from receipt to submit its comment on the defense's final offer of evidence",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/sara-duterte-impeachment-trial-december-4-2026-026-scaled.jpg",
+              "imageAlt": "LIST: Sara Duterte defense’s evidence against the impeachment article",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/sara-duterte-impeachment-trial-december-4-2026-026-scaled.jpg",
+          "imageAlt": "LIST: Sara Duterte defense’s evidence against the impeachment article",
+          "imageCredit": "Rappler"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "Rwanda-Backed Rebels Enter Congo's Safe-Haven City",
+          "summary": "Rwanda-backed rebels entered Goma after overrunning Congolese troops, with residents reporting gunfire and shelling. The Wall Street Journal said UN officials estimated that more than one million displaced people were inside the city.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/rwanda-backed-rebels-enter-congo-safe-haven-city-aid-hub-09fdccb8",
+              "source": "Wall Street Journal",
+              "headline": "Rwanda-Backed Rebels Enter Congo's Safe-Haven City",
+              "excerpt": "Residents of Goma reported gunfire and shelling after rebels overran Congolese troops. U.N. officials estimated that more than one million displaced people were now inside the city.",
+              "imageUrl": "",
+              "imageAlt": "Rwanda-Backed Rebels Enter Congo's Safe-Haven City",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        },
+        {
+          "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+          "summary": "A wave of AI-led attacks has hit dozens of US government websites by exploiting a newly discovered flaw in Microsoft-made web servers. TechCrunch reported that researchers found hundreds of exposed systems and said the vulnerability allows attackers to enter affected government domains and sites with ease.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+              "source": "TechCrunch",
+              "headline": "A fresh wave of AI-led hacks hit dozens of US government websites",
+              "excerpt": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
+              "imageAlt": "A fresh wave of AI-led hacks hit dozens of US government websites",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=medium; article-text lowers reliability: (shocking|bombshell|you won't believe|secret plot|exposed)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
+          "imageAlt": "A fresh wave of AI-led hacks hit dozens of US government websites",
+          "imageCredit": "TechCrunch"
         },
         {
           "title": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
-          "summary": "The Game Awards 2026 featured trailers and announcements including a return to BioShock's Rapture and a major Witcher IV reveal. The Los Angeles event also showcased millennial-era revivals, the return of Ace Attorney, and new projects, while GTA VI dominated the awards.",
+          "summary": "The 2026 Game Awards featured new trailers and announcements including a return to BioShock's Rapture, a major Witcher IV reveal and the return of Ace Attorney. The Guardian also highlighted millennial-focused revivals and new projects, while noting that GTA VI swept the awards.",
           "links": [
             {
               "url": "https://www.theguardian.com/games/2026/dec/11/bioshock-the-simpsons-and-lady-gaga-the-biggest-trailers-and-announcements-from-the-game-awards-2026",
@@ -669,160 +881,35 @@
           "imageUrl": "https://i.guim.co.uk/img/media/fc0e4e448b38e9d7fb6f282f061283f5c173b302/686_23_2671_2137/master/2671.jpg?width=140&quality=85&auto=format&fit=max&s=a087e641ef68f59ef679a7398d29f1bc",
           "imageAlt": "BioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026",
           "imageCredit": "The Guardian"
-        }
-      ]
-    },
-    {
-      "name": "Asia Pacific",
-      "stories": [
-        {
-          "title": "LOOK BACK: Incumbent senators who also sat in Corona trial all convicted him",
-          "summary": "A Rappler retrospective notes that all incumbent Philippine senators who also served as judges in Renato Corona's impeachment trial voted to convict him over failures to truthfully disclose assets. It asks whether those senators will apply the same logic when deciding Sara Duterte's case.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/philippines/look-back-sara-duterte-trial-senator-judges-voted-convict-corona/",
-              "source": "Rappler World",
-              "headline": "LOOK BACK: Incumbent senators who also sat in Corona trial all convicted him",
-              "excerpt": "These senator-judges voted 'guilty' in the Corona trial due to his failure to truthfully disclose his assets. Will this logic stand when they decide on Sara Duterte's case?",
-              "imageUrl": "https://www.rappler.com/i.ytimg.com/vi/TGquUgPPZkQ/hqdefault.jpg",
-              "imageAlt": "LOOK BACK: Incumbent senators who also sat in Corona trial all convicted him",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/i.ytimg.com/vi/TGquUgPPZkQ/hqdefault.jpg",
-          "imageAlt": "LOOK BACK: Incumbent senators who also sat in Corona trial all convicted him",
-          "imageCredit": "Rappler"
         },
         {
-          "title": "LIVESTREAM: Bicam deliberations on 2027 budget — Day 3",
-          "summary": "Philippine bicameral deliberations on the 2027 budget extended into a third day. Representatives from the two chambers had not yet reconciled allocations for several agencies with contentious budget items.",
+          "title": "Suspected Sabotage of Deep-Sea Cable Triggers First NATO-Led Response",
+          "summary": "NATO mounted its first coordinated response to a suspected sabotage campaign against critical infrastructure after another deep-sea cable was cut in the Baltic Sea. The Wall Street Journal described the incident as suspected sabotage and the operation as the alliance's first response of its kind.",
           "links": [
             {
-              "url": "https://www.rappler.com/philippines/livestream-bicam-deliberations-2027-budget-day-3/",
-              "source": "Rappler World",
-              "headline": "LIVESTREAM: Bicam deliberations on 2027 budget — Day 3",
-              "excerpt": "The bicam extends to a third day as representatives from both chambers have yet to reconcile the allocations for several government agencies with contentious budget items.",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/2027-budget-bicam-december-12-2026.jpeg",
-              "imageAlt": "LIVESTREAM: Bicam deliberations on 2027 budget — Day 3",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "url": "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba",
+              "source": "Wall Street Journal",
+              "headline": "Suspected Sabotage of Deep-Sea Cable Triggers First NATO-Led Response",
+              "excerpt": "The alliance mounted its first coordinated response to a suspected sabotage campaign against critical infrastructure after another cable was severed in the Baltic Sea.",
+              "imageUrl": "",
+              "imageAlt": "Suspected Sabotage of Deep-Sea Cable Triggers First NATO-Led Response",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/2027-budget-bicam-december-12-2026.jpeg",
-          "imageAlt": "LIVESTREAM: Bicam deliberations on 2027 budget — Day 3",
-          "imageCredit": "Rappler"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         },
-        {
-          "title": "Israel’s new government launches inquiry into October 7 security lapses",
-          "summary": "Israel's new government has launched an inquiry into the security lapses surrounding the October 7 attack. The commission will examine policies and decisions by Israel's political and military leadership concerning Hamas and the Palestinian Authority.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/world/middle-east/israel-new-government-inquiry-october-7-security-lapses/",
-              "source": "Rappler World",
-              "headline": "Israel’s new government launches inquiry into October 7 security lapses",
-              "excerpt": "The commission will scrutinize the policies and decisions of Israel's political leadership and its military regarding Hamas and the Palestinian Authority",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/home-burned-october-7-2023-attack-december-14-2026-reuters.jpg",
-              "imageAlt": "Israel’s new government launches inquiry into October 7 security lapses",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/home-burned-october-7-2023-attack-december-14-2026-reuters.jpg",
-          "imageAlt": "Israel’s new government launches inquiry into October 7 security lapses",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "[Rappler’s Best] Follow the money",
-          "summary": "A Rappler review describes a turbulent year that tested Philippine officials' resolve over the handling of public funds. It also focuses on accountability for how private wealth is disclosed.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/voices/newsletters/best-senate-house-representatives-bicameral-meetings-national-budget-shadow-pork-2027/",
-              "source": "Rappler World",
-              "headline": "[Rappler’s Best] Follow the money",
-              "excerpt": "It's been rough-and-tumble year that tested our officials' resolve to make things right on how public funds are spent and how private wealth is disclosed",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/pokemon-laundering.jpg",
-              "imageAlt": "[Rappler’s Best] Follow the money",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/pokemon-laundering.jpg",
-          "imageAlt": "[Rappler’s Best] Follow the money",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "Basti Roque’s frat batchmates declined to undergo physical exam — police",
-          "summary": "Police say eight fraternity neophytes who were batchmates of Basti Roque declined to undergo physical examinations. The refusal came after they appeared before investigators at Camp Karingal in Quezon City to submit a joint affidavit.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/people/crimes/nico-sebastian-roque-fraternity-batchmates-decline-physical-exam/",
-              "source": "Rappler World",
-              "headline": "Basti Roque’s frat batchmates declined to undergo physical exam — police",
-              "excerpt": "The refusal comes after the eight neophytes appeared before investigators at Camp Karingal in Quezon City to submit their joint affidavit",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Nico-Sebastian-Roque-hearse-scaled.jpg",
-              "imageAlt": "Basti Roque’s frat batchmates declined to undergo physical exam — police",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Nico-Sebastian-Roque-hearse-scaled.jpg",
-          "imageAlt": "Basti Roque’s frat batchmates declined to undergo physical exam — police",
-          "imageCredit": "Rappler"
-        }
-      ]
-    },
-    {
-      "name": "Business / Finance",
-      "stories": [
         {
           "title": "The Latest Gaza Hostages Freed: Women Whose Hamas Warnings Were Ignored",
-          "summary": "Four female Israeli soldiers stationed at Nahal Oz on the Gaza border were freed after 15 months in captivity. Their release in a swap followed a campaign by their families, after warnings they had made about Hamas before their capture were reportedly ignored.",
+          "summary": "Four female soldiers stationed at Nahal Oz on the Gaza border were freed in a hostage swap after 15 months in captivity. The Wall Street Journal reported that their release followed a campaign by their families and described them as women whose warnings about Hamas had been ignored.",
           "links": [
             {
               "url": "https://www.wsj.com/articles/the-next-hostages-to-be-freed-women-whose-hamas-warnings-were-ignored-f17682a0",
@@ -831,112 +918,6 @@
               "excerpt": "The swap for four soldiers stationed on the border of the Gaza Strip at Nahal Oz follows 15 months of captivity and a campaign by their families.",
               "imageUrl": "",
               "imageAlt": "The Latest Gaza Hostages Freed: Women Whose Hamas Warnings Were Ignored",
-              "outlet": "Wall Street Journal",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "high",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
-        },
-        {
-          "title": "Disney+ will soon include TikTok videos from fans and creators",
-          "summary": "Disney+ will begin carrying TikTok videos made by fans and creators through a new partnership. It will launch with fan videos about Avengers: Doomsday, while selected creators will be invited to Disney's Creator Ambassador Program.",
-          "links": [
-            {
-              "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-              "source": "TechCrunch",
-              "headline": "Disney+ will soon include TikTok videos from fans and creators",
-              "excerpt": "The partnership kicks off with fan videos about Avengers: Doomsday; select creators will also be invited to Disney’s Creator Ambassador Program.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675",
-              "imageAlt": "Disney+ will soon include TikTok videos from fans and creators",
-              "outlet": "TechCrunch",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675",
-          "imageAlt": "Disney+ will soon include TikTok videos from fans and creators",
-          "imageCredit": "TechCrunch"
-        },
-        {
-          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-          "summary": "World leaders arriving in Miami for the G20 urged major AI companies to produce solutions to AI-enhanced cyberattacks. Technology executives sought to reassure governments as the unchecked growth of AI was expected to dominate the summit agenda.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-              "source": "The Guardian Technology",
-              "headline": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-              "excerpt": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of G20 middle powers Australia, Canada, Germany and Mexico met with",
-              "imageUrl": "https://i.guim.co.uk/img/media/a3b637068fa03a08aeb3003d6600e95ef471ae88/463_0_4628_3703/master/4628.jpg?width=140&quality=85&auto=format&fit=max&s=8bea2ac75a730cfab2da255895f9b9f9",
-              "imageAlt": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/a3b637068fa03a08aeb3003d6600e95ef471ae88/463_0_4628_3703/master/4628.jpg?width=140&quality=85&auto=format&fit=max&s=8bea2ac75a730cfab2da255895f9b9f9",
-          "imageAlt": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-          "summary": "Beijing signalled that it is ready to engage with President Trump's team, including officials who have previously criticised China. China's foreign minister spoke by phone with new US Secretary of State Marco Rubio, a longstanding critic of Beijing.",
-          "links": [
-            {
-              "url": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
-              "source": "Wall Street Journal",
-              "headline": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-              "excerpt": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
-              "imageUrl": "",
-              "imageAlt": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
-              "outlet": "Wall Street Journal",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "high",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
-        },
-        {
-          "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-          "summary": "President Trump said Colombia would accept deportees, ending a tariff standoff between the two countries. The development came as immigration became an early priority of his second term and ICE reported more than 900 arrests on Sunday.",
-          "links": [
-            {
-              "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
-              "source": "Wall Street Journal",
-              "headline": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
-              "excerpt": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
-              "imageUrl": "",
-              "imageAlt": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
               "outlet": "Wall Street Journal",
               "sourceBias": "Lean Right",
               "sourceReliability": "high",
