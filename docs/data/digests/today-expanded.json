@@ -2,89 +2,24 @@
   "id": "2026-12-17-expanded",
   "date": "2026-12-17",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-17T03:00:23.335760",
+  "generatedAt": "2026-12-17T12:30:50.291588",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-17T03:00:23",
+  "updatedAt": "2026-12-17T12:30:50",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "At least two U.N. peacekeepers killed by Israel's friendly fire",
-          "summary": "Two Nepalese U.N. peacekeepers were killed when Israeli artillery fire struck a U.N. facility in southern Syria near Mount Hermon. The Israeli military described the strike as inadvertent, while reports characterised it as friendly fire.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-              "excerpt": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2PT37Q__v2__HighRes__IsraelSyriaConflictUnNepal-1-1797441854.jpg?resize=1920%2C1440",
-              "imageAlt": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-              "excerpt": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
-              "imageAlt": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/16/least-two-un-peacekeepers-killed-israels-friendly-fire/",
-              "source": "Washington Times",
-              "headline": "At least two U.N. peacekeepers killed by Israel's friendly fire",
-              "excerpt": "Two members of a United Nations peacekeeping force stationed near Mount Hermon in Syria were killed on Wednesday after coming under friendly fire from an Israeli artillery battery, according to Israeli reports.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/15/APTOPIX_Israel_Politics_92731_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "At least two U.N. peacekeepers killed by Israel's friendly fire",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2PT37Q__v2__HighRes__IsraelSyriaConflictUnNepal-1-1797441854.jpg?resize=1920%2C1440",
-          "imageAlt": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
-          "imageCredit": "Al Jazeera"
-        },
-        {
           "title": "Supreme Court Gives New Life To Trump’s Bid To Overturn $83M E. Jean Carroll Judgment",
-          "summary": "The U.S. Supreme Court has agreed to hear an attempt to appeal the roughly $83 million defamation judgment awarded to writer E. Jean Carroll against President Donald Trump. The Justice Department is seeking to overturn the penalty, and no date for oral arguments has been set.",
+          "summary": "Two Nepalese U.N. peacekeepers were killed when Israeli artillery fire struck a U.N. facility in southern Syria near Mount Hermon. The Israeli military described the strike as inadvertent, while reports characterised it as friendly fire.",
           "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+              "headline": "US Supreme Court to review E Jean Carroll judgement against Trump",
               "excerpt": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
               "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-              "imageAlt": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+              "imageAlt": "US Supreme Court to review E Jean Carroll judgement against Trump",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -132,42 +67,24 @@
               "reliability": "high",
               "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/16/supreme-court-decide-whether-doj-appeal-e-jean-carrolls-83-million/",
-              "source": "Washington Times",
-              "headline": "Supreme Court to decide whether DOJ can appeal E. Jean Carroll's $83 million verdict vs. Trump",
-              "excerpt": "The Supreme Court said Wednesday it will hear the Justice Department's attempt to appeal the $83 million defamation penalty a lower court ordered President Trump to pay E. Jean Carroll.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/16/Supreme_Court_Carroll_26889_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Supreme Court to decide whether DOJ can appeal E. Jean Carroll's $83 million verdict vs. Trump",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-          "imageAlt": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "imageAlt": "US Supreme Court to review E Jean Carroll judgement against Trump",
           "imageCredit": "BBC"
         },
         {
-          "title": "The Alex Pretti Prosecutor’s Plea Deal That Went Too Far Even For Walz",
-          "summary": "Border Patrol agent Jesus Ochoa has been charged with two counts of second-degree murder over the fatal shooting of Minneapolis nurse and U.S. citizen Alex Pretti, whose death prompted nationwide protests. Hennepin County Attorney Mary Moriarty announced the charges; the Daily Wire also highlighted an earlier case in which Governor Tim Walz considered her proposed plea deal too lenient.",
+          "title": "New Mexico Refiles Charges Accusing Actor Timothy Busfield of Criminal Sexual Contact with a Child",
+          "summary": "The U.S. Supreme Court has agreed to hear an attempt to appeal the roughly $83 million defamation judgment awarded to writer E. Jean Carroll against President Donald Trump. The Justice Department is seeking to overturn the penalty, and no date for oral arguments has been set.",
           "links": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "US immigration agent charged with murder over Alex Pretti shooting",
-              "excerpt": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-              "imageAlt": "US immigration agent charged with murder over Alex Pretti shooting",
+              "headline": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+              "excerpt": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+              "imageAlt": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -181,12 +98,12 @@
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.breitbart.com/local/2026/12/15/democrat-prosecutor-charges-border-agent-with-murder-in-pretti-shooting/",
+              "url": "https://www.breitbart.com/entertainment/2026/12/16/new-mexico-refiles-charges-accusing-actor-timothy-busfield-of-criminal-sexual-contact-with-a-child/",
               "source": "Breitbart",
-              "headline": "Democrat Prosecutor Charges Border Agent with Murder in Pretti Shooting",
-              "excerpt": "A federal immigration officer accused of killing Minneapolis nurse Alex Pretti in January was charged Tuesday with two counts of second-degree murder, Democrat Hennepin County Attorney Mary Moriarty announced. The post Democrat Prosecutor Charges Border Agent with Murder in Pretti Shooting appeared first on <a rel=\"nofollow\" href=\"https://www.",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages2257614840-640x335.jpg",
-              "imageAlt": "Democrat Prosecutor Charges Border Agent with Murder in Pretti Shooting",
+              "headline": "New Mexico Refiles Charges Accusing Actor Timothy Busfield of Criminal Sexual Contact with a Child",
+              "excerpt": "ALBUQUERQUE, N.M. -- New Mexico prosecutors refiled charges Tuesday accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him. The post New Mexico Refiles Charges Accusing Actor Timothy Busfield of Criminal Sexual Contact with a Child app",
+              "imageUrl": "https://media.breitbart.com/media/2026/01/TimothyBusfield-1-640x335.jpg",
+              "imageAlt": "New Mexico Refiles Charges Accusing Actor Timothy Busfield of Criminal Sexual Contact with a Child",
               "outlet": "Breitbart",
               "sourceBias": "Right",
               "sourceReliability": "low",
@@ -197,42 +114,24 @@
               "reliability": "low",
               "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/prosecutor-in-alex-pretti-case-is-too-liberal-even-for-tim-walz",
-              "source": "Daily Wire",
-              "headline": "The Alex Pretti Prosecutor’s Plea Deal That Went Too Far Even For Walz",
-              "excerpt": "The Minnesota official prosecuting the Border Patrol agent who fatally shot Alex Pretti once lost control of a case because Democrat Governor Tim Walz believed she was being too lenient on a teenager who murdered a 23-year-old woman. Hennepin County Attorney Mary Moriarty announced Tuesday that her office charged 44-year-old Border Patrol agent Jesus Ochoa ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2308877189.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "The Alex Pretti Prosecutor’s Plea Deal That Went Too Far Even For Walz",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-          "imageAlt": "US immigration agent charged with murder over Alex Pretti shooting",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+          "imageAlt": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
           "imageCredit": "BBC"
         },
         {
-          "title": "Iran Flaunts Plan To Break U.S. Blockade As Economic Pressure Squeezes Regime",
-          "summary": "Iranian security official Mohsen Rezaei says orders have been issued to the armed forces to challenge the U.S. naval blockade of Iranian ports. The claim comes as Iran faces mounting economic pressure, with Rezaei saying steps to neutralise and break the blockade are under way.",
+          "title": "Alaska officials close criminal investigation into U.S. Senate race, find no laws broken",
+          "summary": "Border Patrol agent Jesus Ochoa has been charged with two counts of second-degree murder over the fatal shooting of Minneapolis nurse and U.S. citizen Alex Pretti, whose death prompted nationwide protests. Hennepin County Attorney Mary Moriarty announced the charges; the Daily Wire also highlighted an earlier case in which Governor Tim Walz considered her proposed plea deal too lenient.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "Iran says it has begun to break the US naval blockade: What are its options?",
-              "excerpt": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b228580-1797424512.jpg?resize=1920%2C1440",
-              "imageAlt": "Iran says it has begun to break the US naval blockade: What are its options?",
+              "headline": "Alaska says no criminality in same-name US Senate race investigation",
+              "excerpt": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22e88f-1797449871.jpg?resize=1920%2C1440",
+              "imageAlt": "Alaska says no criminality in same-name US Senate race investigation",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -245,18 +144,18 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.dailywire.com/news/iran-flaunts-plan-to-break-u-s-blockade-as-economic-pressure-squeezes-regime",
-              "source": "Daily Wire",
-              "headline": "Iran Flaunts Plan To Break U.S. Blockade As Economic Pressure Squeezes Regime",
-              "excerpt": "Mohsen Rezaei, the secretary of Iran’s Supreme National Security Council, claimed on Tuesday that Iran has begun moving to break the U.S. naval blockade of its ports. “Alongside measures to neutralize the blockade, steps to BREAK it are already underway. The armed forces have received their orders, and the next steps will be carried out ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2025/08/GettyImages-179438899-scaled.jpeg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Iran Flaunts Plan To Break U.S. Blockade As Economic Pressure Squeezes Regime",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
+              "url": "https://www.washingtontimes.com/news/2026/dec/16/alaska-officials-close-criminal-investigation-us-senate-race-find-no/",
+              "source": "Washington Times",
+              "headline": "Alaska officials close criminal investigation into U.S. Senate race, find no laws broken",
+              "excerpt": "Alaska authorities said Wednesday that they have closed a criminal investigation into the state's U.S. Senate election, finding no evidence that laws were broken when a candidate with the same name as the incumbent appeared on the ballot.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/16/Election_2_26_Alaska_Senate_88259_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Alaska officials close criminal investigation into U.S. Senate race, find no laws broken",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
               "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
@@ -264,78 +163,13 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b228580-1797424512.jpg?resize=1920%2C1440",
-          "imageAlt": "Iran says it has begun to break the US naval blockade: What are its options?",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22e88f-1797449871.jpg?resize=1920%2C1440",
+          "imageAlt": "Alaska says no criminality in same-name US Senate race investigation",
           "imageCredit": "Al Jazeera"
         },
         {
-          "title": "The Warning Sign Weeks Before Daycare’s Pet Raccoon Killed Baby",
-          "summary": "A four-month-old baby was killed by a pet raccoon at an unlicensed home daycare in Florida, and the couple operating the facility has been charged with aggravated manslaughter. Police allege the animal was allowed to roam freely and had bitten another child weeks earlier without that incident being reported.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Florida couple charged after pet raccoon kills baby at nursery",
-              "excerpt": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-              "imageAlt": "Florida couple charged after pet raccoon kills baby at nursery",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.breitbart.com/pre-viral/2026/12/15/pet-raccoon-kills-4-month-old-baby-at-florida-home-day-care/",
-              "source": "Breitbart",
-              "headline": "Pet Raccoon Kills 4-Month-Old Baby at Florida Home Day Care",
-              "excerpt": "A pet raccoon reportedly killed a 4-month-old baby at a Florida home day care, resulting in the couple who runs the facility being arrested and charged with aggravated manslaughter. The post Pet Raccoon Kills 4-Month-Old Baby at Florida Home Day Care appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/pexels-andrey-yudkin-63325015-9179705-640x335.png",
-              "imageAlt": "Pet Raccoon Kills 4-Month-Old Baby at Florida Home Day Care",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/the-warning-sign-weeks-before-daycares-pet-raccoon-killed-baby",
-              "source": "Daily Wire",
-              "headline": "The Warning Sign Weeks Before Daycare’s Pet Raccoon Killed Baby",
-              "excerpt": "The pet raccoon that killed a 4-month-old baby this week had previously bitten another child at the unlicensed home day care in Florida, police revealed. Highlands County Sheriff Paul Blackman said Tuesday that the child suffered a “superficial wound” from the raccoon in November, but no one reported the attack. Blackman said they made the ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/Untitled-1200-x-675-px-1.png?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "The Warning Sign Weeks Before Daycare’s Pet Raccoon Killed Baby",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-          "imageAlt": "Florida couple charged after pet raccoon kills baby at nursery",
-          "imageCredit": "BBC"
-        },
-        {
-          "title": "Anthrax-infected hippo meat kills 5 people, 23 hospitalized in Kenya",
-          "summary": "Five people died and 23 were hospitalised after eating meat from an anthrax-infected hippopotamus in Kenya's coastal Kilifi County. Authorities announced quarantine measures and urged residents not to slaughter livestock at home.",
+          "title": "5 People Dead, 23 Hospitalized in Kenya After Consuming Anthrax-Infected Hippo Meat",
+          "summary": "Iranian security official Mohsen Rezaei says orders have been issued to the armed forces to challenge the U.S. naval blockade of Iranian ports. The claim comes as Iran faces mounting economic pressure, with Rezaei saying steps to neutralise and break the blockade are under way.",
           "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
@@ -357,21 +191,21 @@
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://nypost.com/2026/12/16/world-news/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/",
-              "source": "New York Post",
-              "headline": "Anthrax-infected hippo meat kills 5 people, 23 hospitalized in Kenya",
-              "excerpt": "Five people died, and 23 others were hospitalized after consuming meat from a hippo contaminated with anthrax in Kenya’s coastal Kilifi County, an official said.",
-              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ffile-a-baby-hippo-bobs-152312027.jpg?w%3D1024",
-              "imageAlt": "Anthrax-infected hippo meat kills 5 people, 23 hospitalized in Kenya",
-              "outlet": "New York Post",
+              "url": "https://www.breitbart.com/health/2026/12/16/5-people-dead-23-hospitalized-in-kenya-after-consuming-anthrax-infected-hippo-meat/",
+              "source": "Breitbart",
+              "headline": "5 People Dead, 23 Hospitalized in Kenya After Consuming Anthrax-Infected Hippo Meat",
+              "excerpt": "Five people have died and nearly two dozen have been hospitalized after eating hippo meat contaminated with anthrax in Kilifi County, Kenya, officials said. The post 5 People Dead, 23 Hospitalized in Kenya After Consuming Anthrax-Infected Hippo Meat appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/pexels-regan-dsouza-1315522347-32238326-640x335.png",
+              "imageAlt": "5 People Dead, 23 Hospitalized in Kenya After Consuming Anthrax-Infected Hippo Meat",
+              "outlet": "Breitbart",
               "sourceBias": "Right",
-              "sourceReliability": "medium",
+              "sourceReliability": "low",
               "bias": "Right",
               "alignment": "Right",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
@@ -381,35 +215,64 @@
           "imageCredit": "BBC"
         },
         {
-          "title": "Trump Official’s Christmas Message Gets A New Defender After Judge Says It Went Too Far",
-          "summary": "Agriculture Secretary Brooke Rollins says she will appeal to the U.S. Supreme Court after a federal judge blocked her from sending Christian holiday messages to USDA employees. The dispute concerns her 2025 Christmas messages and an April 2026 agency-wide Easter email, with Florida defending her in the legal battle.",
+          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "summary": "A four-month-old baby was killed by a pet raccoon at an unlicensed home daycare in Florida, and the couple operating the facility has been charged with aggravated manslaughter. Police allege the animal was allowed to roam freely and had bitten another child weeks earlier without that incident being reported.",
           "links": [
             {
-              "url": "https://www.dailywire.com/news/trump-officials-christmas-message-gets-a-new-defender-after-judge-says-it-went-too-far",
-              "source": "Daily Wire",
-              "headline": "Trump Official’s Christmas Message Gets A New Defender After Judge Says It Went Too Far",
-              "excerpt": "Florida is jumping into a heated legal battle over religious expression in the federal workplace, defending Agriculture Secretary Brooke Rollins after a Biden-appointed judge ruled that some of her Christian messages to employees likely violated the Constitution. The dispute centers on Rollins’ 2025 Christmas messages and April 2026 agency-wide Easter email proclaiming, “He is risen.” ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2279394671-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Trump Official’s Christmas Message Gets A New Defender After Judge Says It Went Too Far",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Israeli attack on UN troops raises questions over Syria mission",
+              "excerpt": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797467055.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "Israeli attack on UN troops raises questions over Syria mission",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
               "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.foxnews.com/media/agriculture-secretary-brooke-rollins-vows-supreme-court-fight-judge-blocks-christian-holiday-emails",
-              "source": "Fox News",
-              "headline": "Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails",
-              "excerpt": "Agriculture Secretary Brooke Rollins vowed to appeal to the Supreme Court after a federal judge blocked her from sending religious holiday messages to USDA employees.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brooke-rollins-usda-fox-news.png?ve=1&tl=1",
-              "imageAlt": "Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails",
-              "outlet": "Fox News",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "excerpt": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+              "imageAlt": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797467055.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "Israeli attack on UN troops raises questions over Syria mission",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Daily Wire Asks If ICE Critics Have A Leg To Stand On",
+          "summary": "Five people died and 23 were hospitalised after eating meat from an anthrax-infected hippopotamus in Kenya's coastal Kilifi County. Authorities announced quarantine measures and urged residents not to slaughter livestock at home.",
+          "links": [
+            {
+              "url": "https://www.dailywire.com/news/daily-wire-asks-if-ice-critics-have-a-leg-to-stand-on",
+              "source": "Daily Wire",
+              "headline": "Daily Wire Asks If ICE Critics Have A Leg To Stand On",
+              "excerpt": "The Department of Justice sued the city of Houston on Wednesday, challenging a policy that limits when local police officers can contact federal immigration authorities and warning other jurisdictions against restricting cooperation with Immigration and Customs Enforcement. The lawsuit targets an executive order signed by Democrat Mayor John Whitmire on November 6, three days ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2286220106.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Daily Wire Asks If ICE Critics Have A Leg To Stand On",
+              "outlet": "Daily Wire",
               "sourceBias": "Right",
               "sourceReliability": "medium",
               "bias": "Right",
@@ -419,12 +282,76 @@
               "reliability": "high",
               "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/16/houston-sued-putting-limits-ice-cooperation-democrats-win-texas/",
+              "source": "Washington Times",
+              "headline": "Houston is sued over putting limits on ICE cooperation after Democrats win in Texas",
+              "excerpt": "The Justice Department on Wednesday sued Houston over newly limiting cooperation with federal immigration enforcement officers, a change ordered by the mayor in response to Democrats reclaiming power in Texas for the first time in decades.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/16/Justice_Department_Houston_66132_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Houston is sued over putting limits on ICE cooperation after Democrats win in Texas",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2279394671-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "Trump Official’s Christmas Message Gets A New Defender After Judge Says It Went Too Far",
+          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2286220106.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+          "imageAlt": "Daily Wire Asks If ICE Critics Have A Leg To Stand On",
           "imageCredit": "Daily Wire"
+        },
+        {
+          "title": "Bush recalls McConnell’s ‘stronger than mule piss’ remark at portrait unveiling",
+          "summary": "Agriculture Secretary Brooke Rollins says she will appeal to the U.S. Supreme Court after a federal judge blocked her from sending Christian holiday messages to USDA employees. The dispute concerns her 2025 Christmas messages and an April 2026 agency-wide Easter email, with Florida defending her in the legal battle.",
+          "links": [
+            {
+              "url": "https://www.washingtonexaminer.com/news/senate/4837061/bush-mitch-mcconnell-stronger-than-mule-piss/",
+              "source": "Washington Examiner",
+              "headline": "Bush recalls McConnell’s ‘stronger than mule piss’ remark at portrait unveiling",
+              "excerpt": "Former President George W. Bush recalled a humorous remark from retiring Sen. Mitch McConnell (R-KY) at the former Senate majority leader’s portrait unveiling in the Capitol on Wednesday. “When Justice Kavanaugh was unfairly attacked, Mitch proclaimed that his support for Brett was stronger than mule piss,” Bush said, drawing laughter from the audience. People in […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26350773993910.jpg?w=1024",
+              "imageAlt": "Bush recalls McConnell’s ‘stronger than mule piss’ remark at portrait unveiling",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/16/mitch-mcconnells-official-portrait-unveiled-final-senate-farewell/",
+              "source": "Washington Times",
+              "headline": "McConnell's official portrait unveiled in a final Senate farewell",
+              "excerpt": "For an unveiling of his official portrait on Wednesday, former Majority Leader Mitch McConnell was surrounded by members of the Republican Party - his Republican Party.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/16/Senate_McConnell_67353_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "McConnell's official portrait unveiled in a final Senate farewell",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26350773993910.jpg?w=1024",
+          "imageAlt": "Bush recalls McConnell’s ‘stronger than mule piss’ remark at portrait unveiling",
+          "imageCredit": "Washington Examiner"
         }
       ]
     },
@@ -432,16 +359,34 @@
       "name": "Australia",
       "stories": [
         {
-          "title": "Landmark law recognising Aboriginal land rights marks 50 years",
+          "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
           "summary": "The Aboriginal Land Rights (Northern Territory) Act has marked 50 years since its passage through Australia's federal parliament. ABC reports that the landmark law followed decades of struggle and reshaped the legal, cultural and economic lives of Indigenous Territorians.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-16/aboriginal-land-rights-act-nt-50-years-land-councils/107503982",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
+              "source": "The Guardian Australia",
+              "headline": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+              "excerpt": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Get our breaking news email , free app or daily news podcast Former Bachelor star Sam Wood has pleaded guilty to strangling",
+              "imageUrl": "https://i.guim.co.uk/img/media/18d722af1faba6bbe16899a45e2ae5953b6138d9/441_0_4398_3520/master/4398.jpg?width=140&quality=85&auto=format&fit=max&s=ace7faa125c9f707c7119fff505f6605",
+              "imageAlt": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018",
               "source": "ABC Australia",
-              "headline": "Landmark law recognising Aboriginal land rights marks 50 years",
-              "excerpt": "Fifty years ago today, the Aboriginal Land Rights (Northern Territory) Act was passed by federal parliament after decades of struggle. Its legacy has reshaped history and the lives of Indigenous Territorians, legally, culturally and economically.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/4e10138c06de45d7baad3459481437cc?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=67&width=862&height=485",
-              "imageAlt": "Landmark law recognising Aboriginal land rights marks 50 years",
+              "headline": "Sam Wood pleads guilty to strangling his wife",
+              "excerpt": "The Melbourne entrepreneur has been in custody since being arrested and charged with two offences on the Sunshine Coast.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/b05e8fd97861c0e8e68489494488ff2e?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=157&width=862&height=485",
+              "imageAlt": "Sam Wood pleads guilty to strangling his wife",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -456,13 +401,60 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/4e10138c06de45d7baad3459481437cc?impolicy=wcms_crop_resize&cropH=720&cropW=1280&xPos=0&yPos=67&width=862&height=485",
-          "imageAlt": "Landmark law recognising Aboriginal land rights marks 50 years",
-          "imageCredit": "ABC News"
+          "imageUrl": "https://i.guim.co.uk/img/media/18d722af1faba6bbe16899a45e2ae5953b6138d9/441_0_4398_3520/master/4398.jpg?width=140&quality=85&auto=format&fit=max&s=ace7faa125c9f707c7119fff505f6605",
+          "imageAlt": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+          "summary": "Guardian columnist Zoe Daniel argues that Labor missed an opportunity to rebuild voter support through the midyear economic and fiscal outlook after its Victorian election loss. She criticises the government for rejecting a gas tax and retaining diesel-fuel rebates for large mining companies, describing those choices as favouring corporate interests.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+              "source": "The Guardian Australia",
+              "headline": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+              "excerpt": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a",
+              "imageUrl": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=140&quality=85&auto=format&fit=max&s=84d9f253cf1a84ee5fc264bf5f2b4962",
+              "imageAlt": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556",
+              "source": "ABC Australia",
+              "headline": "Former fighter pilot on way to US as part of extradition",
+              "excerpt": "The family of former United States fighter pilot Daniel Duggan, who lost a court bid to avoid extradition, says he is now on his way to the US.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/380602bc478cc2b8abb41ff7f4b70c43?impolicy=wcms_crop_resize&cropH=995&cropW=1768&xPos=0&yPos=0&width=862&height=485",
+              "imageAlt": "Former fighter pilot on way to US as part of extradition",
+              "outlet": "ABC News",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/fe484715492f218ccb5ce8bee6eec0a36165254b/217_0_2169_1735/master/2169.jpg?width=140&quality=85&auto=format&fit=max&s=84d9f253cf1a84ee5fc264bf5f2b4962",
+          "imageAlt": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+          "imageCredit": "The Guardian"
         },
         {
           "title": "Labor needed Myefo to win back voters. Instead it sided with corporate interests – again | Zoe Daniel",
-          "summary": "Guardian columnist Zoe Daniel argues that Labor missed an opportunity to rebuild voter support through the midyear economic and fiscal outlook after its Victorian election loss. She criticises the government for rejecting a gas tax and retaining diesel-fuel rebates for large mining companies, describing those choices as favouring corporate interests.",
+          "summary": "The defence in Alan Jones's trial has begun its closing argument, attacking the media coverage and the motivations behind the case. Defence barrister Gabrielle Bashir urged Judge Glenn Walsh to dismiss all 21 offences as he prepares to adjourn for the year and review extensive notes, evidence and testimony.",
           "links": [
             {
               "url": "https://www.theguardian.com/commentisfree/2026/dec/13/labor-myefo-betrayed-voters-again-midyear-budget-update-2026-jim-chalmers",
@@ -486,34 +478,6 @@
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/6c281f2e20206a90b8ffdeaa71d23da460503004/280_0_6538_5230/master/6538.jpg?width=140&quality=85&auto=format&fit=max&s=de163ff4afcccb4abd13a1b04e05f7c2",
           "imageAlt": "Labor needed Myefo to win back voters. Instead it sided with corporate interests – again | Zoe Daniel",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Alan Jones on Trial: Rivalry, treachery & opportunism detailed as the defence make their final case - Full Story podcast",
-          "summary": "The defence in Alan Jones's trial has begun its closing argument, attacking the media coverage and the motivations behind the case. Defence barrister Gabrielle Bashir urged Judge Glenn Walsh to dismiss all 21 offences as he prepares to adjourn for the year and review extensive notes, evidence and testimony.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/australia-news/audio/2026/dec/17/alan-jones-on-trial-rivalry-treachery-opportunism-detailed-as-the-defence-make-their-final-case-full-story-podcast-ntwnfb",
-              "source": "The Guardian Australia",
-              "headline": "Alan Jones on Trial: Rivalry, treachery & opportunism detailed as the defence make their final case - Full Story podcast",
-              "excerpt": "In the final stages in the trial of Alan Jones, the defence has launched its closing argument, taking aim at media and motivations. As Judge Glenn Walsh prepares to adjourn for the year and comb through thousands of pages of notes, evidence and testimony, defence barrister Gabrielle Bashir has commenced her final argument, urging Walsh to dismiss all 21 offences levelled against the veteran broadcaster. Nour Haydar and Taylah Strano are back to unpack t",
-              "imageUrl": "https://i.guim.co.uk/img/media/353d7620d07d010110dc441bf59c383b5c02aca8/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=745d0742f257c7a0e7d79d842a74c481",
-              "imageAlt": "Alan Jones on Trial: Rivalry, treachery & opportunism detailed as the defence make their final case - Full Story podcast",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/353d7620d07d010110dc441bf59c383b5c02aca8/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=745d0742f257c7a0e7d79d842a74c481",
-          "imageAlt": "Alan Jones on Trial: Rivalry, treachery & opportunism detailed as the defence make their final case - Full Story podcast",
           "imageCredit": "The Guardian"
         },
         {
@@ -550,16 +514,34 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
           "summary": "Adobe will add a setting that lets Photoshop and Lightroom users disable generative-AI features such as Generative Fill. The change follows complaints from photographers about AI editing tools and concerns that they could undermine the authenticity of images.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+              "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+              "source": "The Verge",
+              "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+              "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commissio",
+              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+              "imageAlt": "Google scraps plan to force schools to allow AI summaries to use search",
+              "outlet": "The Verge",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
               "source": "TechCrunch",
-              "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-              "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-              "imageAlt": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+              "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+              "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+              "imageAlt": "Google will let schools switch off AI in Search after $1B FTC settlement",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -573,13 +555,59 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-          "imageAlt": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "imageCredit": "TechCrunch"
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+          "imageAlt": "Google scraps plan to force schools to allow AI summaries to use search",
+          "imageCredit": "The Verge"
+        },
+        {
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "summary": "British Sign Language has added 100 AI-related words and phrases, including signs for “deepfake,” “AI slop” and “machine learning.” Deaf teachers, sign linguists and computer experts developed the additions so users can discuss the technology without fingerspelling each term.",
+          "links": [
+            {
+              "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+              "source": "The Verge",
+              "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+              "excerpt": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores,",
+              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "imageAlt": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+              "outlet": "The Verge",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+              "source": "TechCrunch",
+              "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+              "excerpt": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200",
+              "imageAlt": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "imageAlt": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "imageCredit": "The Verge"
         },
         {
           "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-          "summary": "British Sign Language has added 100 AI-related words and phrases, including signs for “deepfake,” “AI slop” and “machine learning.” Deaf teachers, sign linguists and computer experts developed the additions so users can discuss the technology without fingerspelling each term.",
+          "summary": "A new analysis says at least 130 gas-fired power plants are planned to meet the rising energy demand of U.S. AI datacentres. The study estimates they could release 864 million tonnes of greenhouse-gas emissions a year, an amount compared with the annual emissions of Canada or Germany.",
           "links": [
             {
               "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
@@ -607,7 +635,7 @@
         },
         {
           "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-          "summary": "A new analysis says at least 130 gas-fired power plants are planned to meet the rising energy demand of U.S. AI datacentres. The study estimates they could release 864 million tonnes of greenhouse-gas emissions a year, an amount compared with the annual emissions of Canada or Germany.",
+          "summary": "British Prime Minister Andy Burnham has warned that cyberattacks could prevent people from accessing bank accounts or withdrawing cash. Speaking after the G20 summit in Miami, he said a catastrophic event could occur within weeks and cited concerns raised by other world leaders.",
           "links": [
             {
               "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
@@ -635,7 +663,7 @@
         },
         {
           "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-          "summary": "British Prime Minister Andy Burnham has warned that cyberattacks could prevent people from accessing bank accounts or withdrawing cash. Speaking after the G20 summit in Miami, he said a catastrophic event could occur within weeks and cited concerns raised by other world leaders.",
+          "summary": "Apple has withheld the public release of watch features that could create AI summaries of nearby conversations and save transcripts from the previous 15 seconds. The company halted the rollout of features including Live Rewind after serious privacy concerns were raised.",
           "links": [
             {
               "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
@@ -660,34 +688,6 @@
           "imageUrl": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
           "imageAlt": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
           "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-          "summary": "Apple has withheld the public release of watch features that could create AI summaries of nearby conversations and save transcripts from the previous 15 seconds. The company halted the rollout of features including Live Rewind after serious privacy concerns were raised.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
-              "source": "The Guardian Technology",
-              "headline": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-              "excerpt": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns. Earlier this year, Apple unveiled plans to allow owners of its Watch Series 12 and Watch Ultra 4 pr",
-              "imageUrl": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
-              "imageAlt": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
-          "imageAlt": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-          "imageCredit": "The Guardian"
         }
       ]
     },
@@ -695,16 +695,16 @@
       "name": "Asia Pacific",
       "stories": [
         {
-          "title": "Cavite flood control: 5 firms corner P14 billion — none finished projects on time",
+          "title": "Yes, victims directly participate in Duterte’s ICC trial. Here’s how it works.",
           "summary": "Five companies secured a combined 14 billion Philippine pesos in Cavite flood-control contracts from 2016 to 2025, but none completed its projects on time. Each received an average of 2.8 billion pesos in contracts, compared with an average of 74 million pesos for the province's other contractors.",
           "links": [
             {
-              "url": "https://www.rappler.com/philippines/luzon/contractors-corner-billions-cavite-flood-control-projects-delayed/",
+              "url": "https://www.rappler.com/philippines/things-to-know-victims-participation-rodrigo-duterte-icc-case/",
               "source": "Rappler World",
-              "headline": "Cavite flood control: 5 firms corner P14 billion — none finished projects on time",
-              "excerpt": "In the period 2016 to 2025, the five companies each secured an average of P2.8 billion in contracts. The rest of the contractors in the province got an average of only P74 million each.",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/08/Revilla-family-and-Graia-Construction.jpg",
-              "imageAlt": "Cavite flood control: 5 firms corner P14 billion — none finished projects on time",
+              "headline": "Yes, victims directly participate in Duterte’s ICC trial. Here’s how it works.",
+              "excerpt": "'It's important because our role is really to be the voices of victims, we take instruction for victims, and we try our best in order for them to be heard the way in which they want their story to be told,' public counsel for the victims Paolina Massidda tells Rappler",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/rodrigo-duterte-icc-trial-december-3-2026-008-scaled.jpg",
+              "imageAlt": "Yes, victims directly participate in Duterte’s ICC trial. Here’s how it works.",
               "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -718,105 +718,49 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/08/Revilla-family-and-Graia-Construction.jpg",
-          "imageAlt": "Cavite flood control: 5 firms corner P14 billion — none finished projects on time",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/rodrigo-duterte-icc-trial-december-3-2026-008-scaled.jpg",
+          "imageAlt": "Yes, victims directly participate in Duterte’s ICC trial. Here’s how it works.",
           "imageCredit": "Rappler"
         },
         {
-          "title": "SC ruling paves way for Junjun Binay’s political comeback",
+          "title": "Labung’s Lucky Star: Tracing a Pampanga mayor’s government contracts",
           "summary": "The Philippine Supreme Court has reversed a Court of Appeals ruling that found former Makati mayor Junjun Binay guilty of administrative charges. The charges stemmed from the Makati Science High School building project, and the decision opens a path for Binay's political comeback.",
           "links": [
             {
-              "url": "https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/",
+              "url": "https://www.rappler.com/philippines/luzon/ferdinand-labung-lucky-star-pampanga-mayor-government-contracts/",
               "source": "Rappler World",
-              "headline": "SC ruling paves way for Junjun Binay’s political comeback",
-              "excerpt": "The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg",
-              "imageAlt": "SC ruling paves way for Junjun Binay’s political comeback",
+              "headline": "Labung’s Lucky Star: Tracing a Pampanga mayor’s government contracts",
+              "excerpt": "Lucky Star Construction & Trading, owned by Santa Ana Mayor Ferdinand 'Dinan' Labung, secured at least ₱1.1 billion in government infrastructure contracts from 2016 to 2025, including projects awarded while he was serving as a Pampanga provincial board member",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/bacolor-municipal-hall-dec-17-2026.jpg",
+              "imageAlt": "Labung’s Lucky Star: Tracing a Pampanga mayor’s government contracts",
               "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
               "bias": "Center",
               "alignment": "Center",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/08/supreme-court.jpeg",
-          "imageAlt": "SC ruling paves way for Junjun Binay’s political comeback",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/bacolor-municipal-hall-dec-17-2026.jpg",
+          "imageAlt": "Labung’s Lucky Star: Tracing a Pampanga mayor’s government contracts",
           "imageCredit": "Rappler"
         },
         {
-          "title": "Ayala to sell full stake in IMI to Indian firm for up to P9.23B",
+          "title": "FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip",
           "summary": "Ayala plans to sell its entire stake in Integrated Micro-Electronics Inc. to an Indian company for as much as 9.23 billion Philippine pesos. The proposed deal would put another Philippine electronics business under foreign ownership as the country pursues manufacturing initiatives such as Pax Silica.",
           "links": [
             {
-              "url": "https://www.rappler.com/business/ayala-imi-sell-stake-india-motherson/",
+              "url": "https://www.rappler.com/newsbreak/fact-check/chiz-escudero-july-ruling-conviction-threshold-reframed-new-clip/",
               "source": "Rappler World",
-              "headline": "Ayala to sell full stake in IMI to Indian firm for up to P9.23B",
-              "excerpt": "IMI is set to follow Cirtek Electronics' transfer to foreign hands even as the Philippines pins its manufacturing ambitions on initiatives like Pax Silica",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/10/jaza-philippines-oct-16-2026.jpg",
-              "imageAlt": "Ayala to sell full stake in IMI to Indian firm for up to P9.23B",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/10/jaza-philippines-oct-16-2026.jpg",
-          "imageAlt": "Ayala to sell full stake in IMI to Indian firm for up to P9.23B",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
-          "summary": "Israeli Prime Minister Gadi Eisenkot has promised a crackdown after anti-government protests in Jerusalem turned violent. He called the incidents severe and racist, saying they crossed a red line and had no place in Israeli society.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/world/middle-east/israel-eisenkot-crackdown-anti-government-protests/",
-              "source": "Rappler World",
-              "headline": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
-              "excerpt": "'Last night's severe and racist incidents in Jerusalem cross a red line and have no place in Israeli society,' says Israeli Prime Minister Gadi Eisenkot",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/israel-anti-government-protests-december-12-2026-reuters.jpg",
-              "imageAlt": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/israel-anti-government-protests-december-12-2026-reuters.jpg",
-          "imageAlt": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
-          "summary": "Sara Duterte's defence has told the impeachment court that prosecutors failed to prove the claims against her. Lead counsel Sheila Sison specifically argued that the prosecution had not presented evidence establishing allegations of unexplained wealth.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/philippines/defense-closing-argument-sara-duterte-impeachment-trial/",
-              "source": "Rappler World",
-              "headline": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
-              "excerpt": "Lead defense counsel Sheila Sison argues the prosecution failed to present evidence to prove unexplained wealth allegations vs Duterte",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/sara-duterte-impeachment-closing-argument-luistro-shiela-sison-december-16-2026-001-scaled.jpg",
-              "imageAlt": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
+              "headline": "FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip",
+              "excerpt": "On September 23, the impeachment court overruled the July 6 ruling and lowered the conviction voting threshold for Vice President Sara Duterte’s impeachment trial",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg",
+              "imageAlt": "FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip",
               "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -830,8 +774,64 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/sara-duterte-impeachment-closing-argument-luistro-shiela-sison-december-16-2026-001-scaled.jpg",
-          "imageAlt": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-inline-01-3.jpg",
+          "imageAlt": "FACT CHECK: Escudero’s July ruling on 16-vote threshold reframed as new clip",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "DigiPlus set to take control of New Coast Hotel Manila, casino",
+          "summary": "Israeli Prime Minister Gadi Eisenkot has promised a crackdown after anti-government protests in Jerusalem turned violent. He called the incidents severe and racist, saying they crossed a red line and had no place in Israeli society.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/business/digiplus-control-new-coast-hotel-manila-lavie-resort-casino/",
+              "source": "Rappler World",
+              "headline": "DigiPlus set to take control of New Coast Hotel Manila, casino",
+              "excerpt": "The P12-billion deal will expand DigiPlus’ land-based gaming business after setbacks in its international ambitions in Brazil and New Zealand",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/digiplus-new-coast-hotel-December-17-2026.jpg",
+              "imageAlt": "DigiPlus set to take control of New Coast Hotel Manila, casino",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/digiplus-new-coast-hotel-December-17-2026.jpg",
+          "imageAlt": "DigiPlus set to take control of New Coast Hotel Manila, casino",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
+          "summary": "Sara Duterte's defence has told the impeachment court that prosecutors failed to prove the claims against her. Lead counsel Sheila Sison specifically argued that the prosecution had not presented evidence establishing allegations of unexplained wealth.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/",
+              "source": "Rappler World",
+              "headline": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
+              "excerpt": "The consequential vote will determine whether Vice President Sara Duterte gets to keep her job, and be allowed to run for president in 2028",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/sara-duterte-impeachment-trial-december-4-2026-012-scaled.jpg",
+              "imageAlt": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/sara-duterte-impeachment-trial-december-4-2026-012-scaled.jpg",
+          "imageAlt": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
           "imageCredit": "Rappler"
         }
       ]
@@ -865,16 +865,16 @@
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         },
         {
-          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
           "summary": "Financial-operations company Ramp is raising $3 billion at a $78 billion valuation, nearly doubling its valuation in six months. The company's third fundraising round of the year is intended to expand its platform and growing suite of AI tools.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+              "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
               "source": "TechCrunch",
-              "headline": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-              "excerpt": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-              "imageAlt": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+              "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+              "imageAlt": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -888,21 +888,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-          "imageAlt": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+          "imageAlt": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
           "imageCredit": "TechCrunch"
         },
         {
-          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
           "summary": "Donald Trump said the U.S. approach to AI guardrails would depend on whether China adopts similar safeguards. Speaking before dinner with Chinese leader Xi Jinping at the close of the G20 summit in Miami, he signalled openness to a light-touch framework led by Washington and Beijing.",
           "links": [
             {
-              "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+              "url": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
               "source": "The Guardian Technology",
-              "headline": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-              "excerpt": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do",
-              "imageUrl": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670",
-              "imageAlt": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+              "headline": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
+              "excerpt": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to record summaries of their conversations, and recall the transcript of the last 15 seconds of a discussion, after privacy concerns. Earlier this year, Apple unveiled plans to allow owners of its Watch Series 12 and Watch Ultra 4 pr",
+              "imageUrl": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
+              "imageAlt": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -916,8 +916,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670",
-          "imageAlt": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "imageUrl": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30",
+          "imageAlt": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
           "imageCredit": "The Guardian"
         },
         {
