@@ -2,24 +2,107 @@
   "id": "2026-12-19-expanded",
   "date": "2026-12-19",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-19T03:00:49.477579",
+  "generatedAt": "2026-12-19T12:30:48.814778",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-19T03:00:49",
+  "updatedAt": "2026-12-19T12:30:48",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "Human Traffickers Kill Again: At Least 15 Dead in Mediterranean Migrant Shipwreck",
-          "summary": "A dinghy carrying 49 people from Libya struck rocks and sank off the Italian island of Lampedusa, killing at least 15 migrants. The dead included eight women and seven children, while 32 people were rescued and several remained missing. Al Jazeera, the BBC and Breitbart all reported the disaster, with Breitbart framing it as a consequence of human trafficking.",
+          "title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+          "summary": "A federal jury convicted U.S. Army Special Forces Master Sgt. Gannon Ken Van Dyke of wire fraud over successful Polymarket bets tied to the raid that captured Nicolás Maduro. Reports say he won about $400,000 and was acquitted on four other charges, including one alleging unlawful use of confidential information.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "excerpt": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+              "imageAlt": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+              "source": "Fox News",
+              "headline": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+              "excerpt": "Gannon Ken Van Dyke, the Special Forces soldier who helped capture Nicolás Maduro, was convicted of wire fraud for betting on classified information.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/gannon-ken-van-dyke-federal-courthouse-fox-news.jpg?ve=1&tl=1",
+              "imageAlt": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/",
+              "source": "Washington Examiner",
+              "headline": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+              "excerpt": "A federal jury on Friday convicted U.S. Army Special Forces Master Sgt. Gannon Ken Van Dyke on one charge and acquitted him of several others, in a split verdict related to accusations that he engaged in illegal insider trading on Polymarket. Van Dyke professed innocence throughout the trial, which considered allegations that the soldier used […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/van-dyke-polymarket-maduro-raid.jpg?w=1024",
+              "imageAlt": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/18/special-forces-soldier-convicted-wire-fraud-betting-maduro-raid/",
+              "source": "Washington Times",
+              "headline": "Special forces soldier convicted of wire fraud in betting on Maduro raid, acquitted on other charges",
+              "excerpt": "A federal jury has convicted U.S. special forces soldier Gannon Van Dyke of wire fraud after he used inside knowledge to place successful bets on the military raid that captured Venezuelan leader Nicolas Maduro, using an online prediction market.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/08/Prediction_Markets_Maduro_82351_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Special forces soldier convicted of wire fraud in betting on Maduro raid, acquitted on other charges",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+          "imageAlt": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
+          "summary": "Luigi Mangione was sentenced to 35 years and five months in federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson in New York in 2024. He also received five years of supervised release, while the case continues to fuel debate about public anger toward the U.S. healthcare industry.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-              "excerpt": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-05T084509Z_636054018_RC2DWNAQDIJO_RTRMADP_3_EUROPE-MIGRATION-NGO-1797600232.jpg?resize=1200%2C675",
-              "imageAlt": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+              "headline": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+              "excerpt": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2551952f3da-1797607829.jpg?resize=1920%2C1440",
+              "imageAlt": "Luigi Mangione sentenced to more than 35 years after health exec killing",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -32,12 +115,12 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-              "excerpt": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
-              "imageAlt": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+              "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+              "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
+              "imageAlt": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -51,40 +134,94 @@
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.breitbart.com/europe/2026/12/18/human-traffickers-kill-again-at-least-15-dead-in-mediterranean-migrant-shipwreck/",
+              "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
               "source": "Breitbart",
-              "headline": "Human Traffickers Kill Again: At Least 15 Dead in Mediterranean Migrant Shipwreck",
-              "excerpt": "Dinghy struck rocks off the Italian island of Lampedusa, killing at least 15 migrants, including 7 children, Italian coast guard said. The post Human Traffickers Kill Again: At Least 15 Dead in Mediterranean Migrant Shipwreck appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/ron-dauphin-EwA6TLzck4o-unsplash-e1797609910684-640x335.jpg",
-              "imageAlt": "Human Traffickers Kill Again: At Least 15 Dead in Mediterranean Migrant Shipwreck",
+              "headline": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
+              "excerpt": "Luigi Mangione will serve 35 years and five months in federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson, a Manhattan federal judge ruled Friday. The post Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing appeared first on Breitbart",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/Luigi-Mangioni-Sentenced-Crying-640x335.jpeg",
+              "imageAlt": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
               "outlet": "Breitbart",
               "sourceBias": "Right",
               "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "bias": "Company",
+              "alignment": "Company",
+              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
               "confidence": "low",
               "reliability": "low",
               "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/luigi-mangione-learns-his-fate-after-shocking-killing-of-unitedhealthcare-ceo-brian-thompson",
+              "source": "Daily Wire",
+              "headline": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
+              "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison for stalking and killing UnitedHealthcare CEO Brian Thompson, bringing one chapter of a closely watched criminal case to a close as another is soon to begin. Mangione will serve 425 months in prison and five years of supervised release. U.S. District Judge Margaret M. ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2289521689.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Company",
+              "alignment": "Company",
+              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=medium; article-text lowers reliability: (shocking|bombshell|you won't believe|secret plot|exposed)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/18/luigi-mangione-sentenced-35-years-prison-killing-healthcare-executive/",
+              "source": "Washington Times",
+              "headline": "Luigi Mangione sentenced to more than 35 years in prison in killing of healthcare executive",
+              "excerpt": "Luigi Mangione was sentenced Friday to 35 years and five months in prison, with five years of supervised release, in the killing of United Healthcare CEO Brian Thompson.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/18/AP26344559778486_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Luigi Mangione sentenced to more than 35 years in prison in killing of healthcare executive",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Company",
+              "alignment": "Company",
+              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-05T084509Z_636054018_RC2DWNAQDIJO_RTRMADP_3_EUROPE-MIGRATION-NGO-1797600232.jpg?resize=1200%2C675",
-          "imageAlt": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2551952f3da-1797607829.jpg?resize=1920%2C1440",
+          "imageAlt": "Luigi Mangione sentenced to more than 35 years after health exec killing",
           "imageCredit": "Al Jazeera"
         },
         {
-          "title": "Mom Brings Chinese Prop To Court As Judge Rules On Thug Daughter’s Release In Subway Stomping Case",
-          "summary": "A judge ordered the release of a 15-year-old girl charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train. The BBC says she is one of three teenagers charged, while the Daily Wire identifies her as Yana Jackson and reports that she faces misdemeanor charges.",
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "summary": "The UN Security Council approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon after nearly 50 years. The drawdown is to be phased over the next year, with the mission allowed to continue some activities after its mandate ends.",
           "links": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+              "excerpt": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797629434.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-              "excerpt": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
-              "imageAlt": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+              "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+              "excerpt": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+              "imageAlt": "UN peacekeepers to phase out Lebanon withdrawal over next year",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -96,34 +233,16 @@
               "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder",
-              "source": "Daily Wire",
-              "headline": "Mom Brings Chinese Prop To Court As Judge Rules On Thug Daughter’s Release In Subway Stomping Case",
-              "excerpt": "The 15-year-old girl arrested in connection with the brutal subway attack that killed Chinese immigrant Jacky Liang has been released from custody. Yana Jackson faces misdemeanor charges in connection with the fatal attack on the 42-year-old chef at a Brooklyn subway station last month. Brooklyn Family Court Judge Raymi Ramseur-Ushe ruled Thursday that Jackson may ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/dcpi.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Mom Brings Chinese Prop To Court As Judge Rules On Thug Daughter’s Release In Subway Stomping Case",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
-          "imageAlt": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-          "imageCredit": "BBC"
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797629434.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+          "imageCredit": "Al Jazeera"
         },
         {
           "title": "Justin Timberlake Says He Was Sexually Abused at a Church Daycare",
-          "summary": "Justin Timberlake says he was sexually abused when he was three years old at a church daycare. The BBC reports that a television documentary about the singer and actor places the abuse at a Baptist daycare centre, while Breitbart also reported his disclosure.",
+          "summary": "Justin Timberlake says he was sexually abused at a Baptist church daycare when he was three years old. The pop star and actor disclosed the alleged abuse in a television documentary series about his life.",
           "links": [
             {
               "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
@@ -169,16 +288,16 @@
           "imageCredit": "BBC"
         },
         {
-          "title": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-          "summary": "The head of the World Health Organization travelled to Congo to support the Ebola response and press for a truce in the conflict in the country's east. Reports say attacks on health centres and mass displacement are obstructing containment efforts in an outbreak that has killed more than 6,600 people.",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "summary": "Mourners gathered at a Brooklyn funeral home to remember Liang Jie Cai, a Chinese chef known as “Jacky” who was killed in a subway assault. His cousin told a crowd that included immigrants and strangers that they had come together out of love rather than hatred.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-              "excerpt": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T100055Z_1709023852_RC23HLAQGH63_RTRMADP_3_YEAR-END-2026-PHOTOS-STORIES-1796995688.jpg?resize=1920%2C1440",
-              "imageAlt": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+              "headline": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+              "excerpt": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797634754.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "Mourners honour Brooklyn subway station assault victim “Jacky”",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -191,13 +310,125 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/dec/18/who-chief-congo-push-truce-rebel-conflict-disrupting-ebola-response/",
-              "source": "Washington Times",
-              "headline": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-              "excerpt": "The head of the World Health Organization met with partners in Congo on Friday to bolster the response to the country's raging Ebola outbreak and press for a truce in the conflict in eastern Congo and an end to attacks that have disrupted disease control measures.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/18/Congo_Ebola_4596__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "WHO chief arrives in Congo to push for truce in the rebel conflict disrupting Ebola response",
-              "outlet": "Washington Times",
+              "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+              "excerpt": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+              "imageAlt": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797634754.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "summary": "Seven Chilean firefighters and forestry workers received prison terms ranging from about 20 to 38 years for starting deadly wildfires. The 2024 blazes killed 138 people.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+              "excerpt": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
+              "imageAlt": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+              "excerpt": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+              "imageAlt": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
+          "imageAlt": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
+          "summary": "Minnesota lawmakers removed Easter from the legislature’s official 2027 calendar while retaining breaks associated with Eid al-Fitr and Passover. The change from the 2026 schedule has prompted criticism, including questions from Catholic Bishop Robert Barron.",
+          "links": [
+            {
+              "url": "https://www.dailywire.com/news/minnesota-democrats-remove-easter-break-from-legislative-calendar",
+              "source": "Daily Wire",
+              "headline": "Minnesota Democrats Remove Easter Break From Legislative Calendar",
+              "excerpt": "The war on Easter is here. Minnesota Democrats have unveiled their 2027 legislative calendar, and Easter — the Christian celebration of Jesus Christ’s resurrection — has been wiped off the calendar. Leftist lawmakers have scheduled breaks for Passover, a Jewish holiday, and introduced a holiday designation for Eid al-Fitr, the Muslim holiday marking the end ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1500063639-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Minnesota Democrats Remove Easter Break From Legislative Calendar",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
+              "source": "Fox News",
+              "headline": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+              "excerpt": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Minnesota-Legislature-replaces-Easter_-chooses-Eid.jpg?ve=1&tl=1",
+              "imageAlt": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/",
+              "source": "Washington Examiner",
+              "headline": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
+              "excerpt": "Minnesota lawmakers removed Easter from the state’s legislative calendar despite keeping other religious holidays on the schedule, sparking controversy in the state. After Democrats won control of the state House last month, securing a governing trifecta, lawmakers dropped the Christian holiday from their 2027 legislative calendar, a change from the 2026 schedule. Although it did […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2024/12/minnesota-state-capital.webp?w=1024",
+              "imageAlt": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
+              "outlet": "Washington Examiner",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
               "bias": "Lean Right",
@@ -210,165 +441,9 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T100055Z_1709023852_RC23HLAQGH63_RTRMADP_3_YEAR-END-2026-PHOTOS-STORIES-1796995688.jpg?resize=1920%2C1440",
-          "imageAlt": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Judge Set To Hit Christian Groups With Huge Fines Over ‘Victimless Speech’",
-          "summary": "An Alameda County Superior Court judge ruled against two Christian anti-abortion organisations over their promotion of what they call “abortion pill reversal.” Breitbart, the Daily Wire and Fox News report that Heartbeat International and RealOptions face fines exceeding $1 million and restrictions on using that term in California.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/politics/2026/12/17/california-judge-to-fine-christian-pro-life-charities-1m-bar-them-from-using-term-abortion-pill-reversal/",
-              "source": "Breitbart",
-              "headline": "California Judge to Fine Christian Pro-Life Charities $1M, Bar Them from Using Term ‘Abortion Pill Reversal’",
-              "excerpt": "A California judge on Monday ruled against two Christian pro-life organizations for their promotion of \"abortion pill reversal.\" The post California Judge to Fine Christian Pro-Life Charities $1M, Bar Them from Using Term ‘Abortion Pill Reversal’ appeared first on <a rel=\"nofollow\" href=\"https://www.breitba",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/AP23105689303660-640x335.jpg",
-              "imageAlt": "California Judge to Fine Christian Pro-Life Charities $1M, Bar Them from Using Term ‘Abortion Pill Reversal’",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/judge-set-to-hit-christian-groups-with-huge-fines-over-victimless-speech",
-              "source": "Daily Wire",
-              "headline": "Judge Set To Hit Christian Groups With Huge Fines Over ‘Victimless Speech’",
-              "excerpt": "A pair of Christian nonprofits could be banned from promoting a protocol aimed at saving unborn babies thanks to a tentative decision from a California judge that severely curtails pro-life advocacy. The decision from Alameda County, California, Superior Court Judge Patrick McKinney imposes hefty fines on Heartbeat International and RealOptions for directing women to the ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/Untitled-Design-2026-12-17T063805.808.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Judge Set To Hit Christian Groups With Huge Fines Over ‘Victimless Speech’",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/opinion/first-amendment-chopping-block-californias-war-pro-life-groups",
-              "source": "Fox News",
-              "headline": "First Amendment on the chopping block in California’s war on pro-life groups",
-              "excerpt": "Alameda County Superior Court Judge Patrick R. McKinney fined pro-life groups over $1 million and barred the term \"abortion pill reversal\" in California.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/pro-life-group-fires-back-against-abortion-group.jpg?ve=1&tl=1",
-              "imageAlt": "First Amendment on the chopping block in California’s war on pro-life groups",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department); article-text lowers reliability: (opinion|op-ed|analysis|sponsored|advertorial|promoted)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/AP23105689303660-640x335.jpg",
-          "imageAlt": "California Judge to Fine Christian Pro-Life Charities $1M, Bar Them from Using Term ‘Abortion Pill Reversal’",
-          "imageCredit": "Breitbart"
-        },
-        {
-          "title": "EXCLUSIVE: ICE Nabs Child Rapist After Fairfax County Put Him Back On The Streets — TWICE",
-          "summary": "US Immigration and Customs Enforcement arrested Brayan Fernando Seija-Quevedo, a Guatemalan national accused of raping and impregnating a girl under 13. The Daily Wire and Fox News report that Fairfax County officials had twice released him despite federal immigration detainers.",
-          "links": [
-            {
-              "url": "https://www.dailywire.com/news/exclusive-ice-nabs-child-rapist-after-fairfax-county-put-him-back-on-the-streets-twice",
-              "source": "Daily Wire",
-              "headline": "EXCLUSIVE: ICE Nabs Child Rapist After Fairfax County Put Him Back On The Streets — TWICE",
-              "excerpt": "An illegal alien wanted for raping and allegedly impregnating a 12-year-old girl was arrested by Immigration and Customs Enforcement agents Tuesday, The Daily Wire can first report, after Fairfax County officials twice released the criminal. Brayan Fernando Seija-Quevedo, a Guatemalan national, illegally entered the United States through New Mexico in 2019, according to the Department ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/image003-1.png?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "EXCLUSIVE: ICE Nabs Child Rapist After Fairfax County Put Him Back On The Streets — TWICE",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/us/ice-arrests-illegal-alien-accused-attacking-girl-under-13-sanctuary-politicians-ignored-detainers",
-              "source": "Fox News",
-              "headline": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
-              "excerpt": "ICE arrested Brayan Fernando Seija-Quevedo, accused of raping a girl under 13, after DHS says Fairfax County twice refused to honor detainers.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ice-arrests-twice-released-accused-child-rapist-fairfax-county.jpg?ve=1&tl=1",
-              "imageAlt": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/image003-1.png?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "EXCLUSIVE: ICE Nabs Child Rapist After Fairfax County Put Him Back On The Streets — TWICE",
+          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1500063639-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+          "imageAlt": "Minnesota Democrats Remove Easter Break From Legislative Calendar",
           "imageCredit": "Daily Wire"
-        },
-        {
-          "title": "Feds Bust Scheme Selling Access To The Government For $3000",
-          "summary": "Federal authorities charged five people, including two US Navy employees, over an alleged scheme to sell security-clearance credentials for cash. Breitbart and the Daily Wire report that the credentials gave hundreds of buyers a route to sensitive, well-paid jobs across federal agencies between May 2024 and September 2026.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/national-security/2026/12/18/feds-charge-five-with-selling-national-security-clearances-so-buyers-could-get-sensitive-government-jobs/",
-              "source": "Breitbart",
-              "headline": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
-              "excerpt": "Federal authorities have charged five people, including two U.S. Navy employees, with selling security clearances so buyers could use them to secure sensitive, well-paying government jobs at various agencies. The post Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensiti",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2301785202-640x335.png",
-              "imageAlt": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/feds-bust-scheme-selling-access-to-the-government-for-3000",
-              "source": "Daily Wire",
-              "headline": "Feds Bust Scheme Selling Access To The Government For $3000",
-              "excerpt": "The FBI busted a scheme to trade cash for security clearances, granting access to numerous federal agencies for hundreds of people, the Justice Department announced Thursday. Federal officials charged five people over a scheme to sell security clearance credentials to hundreds of people between May 2024 and September 2026. The credentials, for both Secret and ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/MixCollage-17-Dec-2026-04-06-PM-1368-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Feds Bust Scheme Selling Access To The Government For $3000",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2301785202-640x335.png",
-          "imageAlt": "Feds Charge Five with Selling National Security Clearances so Buyers Could Get Sensitive Government Jobs",
-          "imageCredit": "Breitbart"
         }
       ]
     },
@@ -376,35 +451,16 @@
       "name": "Australia",
       "stories": [
         {
-          "title": "Burnham is right to scrap carbon capture funding",
-          "summary": "This item is titled “Burnham is right to scrap carbon capture funding,” but the linked coverage addresses other elements of Andy Burnham's political agenda rather than carbon capture. ABC News reports on Buckingham Palace concerns about his plan to replace the House of Lords, while Spectator Australia criticises his broader 10-year plan.",
+          "title": "A rebel in defence of tradition",
+          "summary": "A Spectator Australia commentary presents philosopher Roger Scruton as a self-described “rebel for tradition.” It frames his stance as resistance to excessive abstractions that erode established traditions.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446",
-              "source": "ABC Australia",
-              "headline": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
-              "excerpt": "In a rare intervention, Buckingham Palace has raised concerns over Andy Burnham's plan to replace the unelected House of Lords with an elected body before the next election.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/78a8b870cb8845a414315a4d229d8480?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=7&width=862&height=485",
-              "imageAlt": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
-              "outlet": "ABC News",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.spectator.com.au/2026/12/andy-burnhams-ten-year-plan-wont-last-ten-minutes/",
+              "url": "https://www.spectator.com.au/2026/12/a-rebel-in-defence-of-tradition/",
               "source": "Spectator Australia",
-              "headline": "Andy Burnham’s Ten-Year Plan won’t last ten minutes",
-              "excerpt": "‘Ope is the word of the day and, on the Prime Minister’s phonics, it has only three letters. ‘It is… The post Andy Burnham’s Ten-Year Plan won’t last ten minutes appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/the-monumental-hubris-of-burnhams-te",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2309612445.jpg",
-              "imageAlt": "Andy Burnham’s Ten-Year Plan won’t last ten minutes",
+              "headline": "A rebel in defence of tradition",
+              "excerpt": "The great Roger Scruton once referred to himself as a rebel for tradition, revolting against the excessive abstractions that erode… The post A rebel in defence of tradition appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/is-the-albanese-government-waging-war-on-th",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2024/01/GettyImages-1911733948.jpg",
+              "imageAlt": "A rebel in defence of tradition",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -418,21 +474,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/78a8b870cb8845a414315a4d229d8480?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=7&width=862&height=485",
-          "imageAlt": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
-          "imageCredit": "ABC News"
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2024/01/GettyImages-1911733948.jpg",
+          "imageAlt": "A rebel in defence of tradition",
+          "imageCredit": "Spectator Australia"
         },
         {
-          "title": "Albanese defends intelligence funding as Coalition questions Bondi findings",
-          "summary": "Prime Minister Anthony Albanese says an additional $310 million for ASIO does not amount to an admission of intelligence failures. The Coalition is challenging the royal commission's Bondi findings and maintains that more could have been done to prevent the attack.",
+          "title": "Tribunal rules 13-year-old's confinement justified over safety concerns",
+          "summary": "A tribunal upheld Queensland’s child safety department decision to keep a 13-year-old boy in restrictive confinement at his care home. The ruling cited concerns that he could commit sexual assaults, run onto train tracks or be shot by police.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590",
+              "url": "https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976",
               "source": "ABC Australia",
-              "headline": "Albanese defends intelligence funding as Coalition questions Bondi findings",
-              "excerpt": "The prime minister insists an extra $310 million for ASIO is not an admission of intelligence failures, as the Coalition challenges the royal commission's findings and maintains more could have been done to avert the Bondi attack.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/8b64ee2d8de788af8a68a2224ce3cc7b?impolicy=wcms_crop_resize&cropH=3108&cropW=5525&xPos=0&yPos=0&width=862&height=485",
-              "imageAlt": "Albanese defends intelligence funding as Coalition questions Bondi findings",
+              "headline": "Tribunal rules 13-year-old's confinement justified over safety concerns",
+              "excerpt": "A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in \"restrictive\" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e3c575a63b060e29ad2657ec4b8dfdac?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485",
+              "imageAlt": "Tribunal rules 13-year-old's confinement justified over safety concerns",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -441,27 +497,27 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/8b64ee2d8de788af8a68a2224ce3cc7b?impolicy=wcms_crop_resize&cropH=3108&cropW=5525&xPos=0&yPos=0&width=862&height=485",
-          "imageAlt": "Albanese defends intelligence funding as Coalition questions Bondi findings",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e3c575a63b060e29ad2657ec4b8dfdac?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485",
+          "imageAlt": "Tribunal rules 13-year-old's confinement justified over safety concerns",
           "imageCredit": "ABC News"
         },
         {
-          "title": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
-          "summary": "Gabrielle Williams, Victoria's new Labor leader, has outlined her plan to reconnect the party with its base after one of its worst electoral defeats. In an interview with Guardian Australia, she accepts responsibility for last month's loss and discusses rebuilding loyalty among Labor supporters.",
+          "title": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
+          "summary": "Reserve Bank governor Michele Bullock warned that 2027 would be a difficult year as the cash rate remained unchanged at the board’s final meeting of the year. She said there was no painless way to curb high inflation, which had approached 4.9% in the year to October amid surging fuel costs.",
           "links": [
             {
-              "url": "https://www.theguardian.com/global/video/2026/dec/18/labors-new-leader-in-victoria-outlines-vision-to-get-alp-back-in-touch-with-its-base-video",
+              "url": "https://www.theguardian.com/business/video/2026/dec/08/rba-interest-rates-michele-bullock-warns-2027-will-be-difficult-year-as-cash-rate-holds-video",
               "source": "The Guardian Australia",
-              "headline": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
-              "excerpt": "After one of the greatest electoral defeats in Labor's history, the new Victorian party leader Gabrielle Williams talks exclusively to Guardian Australia's state correspondent Benita Kolovos. Williams opens up about her responsibility for the resounding loss at last month's election and outlines her vision to rebuild Labor loyalty among its base <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-depu",
-              "imageUrl": "https://i.guim.co.uk/img/media/a1d55db79f7fc9626792d58ee6f2058b731e7024/311_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=30da62b955880bee07f22f657007dd17",
-              "imageAlt": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+              "headline": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
+              "excerpt": "'We don't underestimate the difficulty of what Australians are going through, but unfortunately there is no painless way to get rid of high inflation,' Reserve Bank of Australia governor Michele Bullock says. Economists had not expected the RBA's rate-setting board to deliver a sixth increase at its final meeting of the year, even after surging fuel costs helped send inflation close to 4.9% in the year to October. 'I know many Australians will be wondering when things are going to get easier,",
+              "imageUrl": "https://i.guim.co.uk/img/media/a2c798ad4ad83fbc95cfdf2c00d1bbc6f6d9275d/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c99f6775784872d006685d31ff60421c",
+              "imageAlt": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -475,27 +531,27 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/a1d55db79f7fc9626792d58ee6f2058b731e7024/311_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=30da62b955880bee07f22f657007dd17",
-          "imageAlt": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+          "imageUrl": "https://i.guim.co.uk/img/media/a2c798ad4ad83fbc95cfdf2c00d1bbc6f6d9275d/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c99f6775784872d006685d31ff60421c",
+          "imageAlt": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
           "imageCredit": "The Guardian"
         },
         {
           "title": "Scotland’s NHS scandal shames the SNP",
-          "summary": "This item is titled “Scotland’s NHS scandal shames the SNP,” but its sole linked report concerns the killing of chef Jacky Liang in New York. Spectator Australia says Liang's death on a Brooklyn subway platform has prompted a law-and-order movement and hundreds of rallies.",
+          "summary": "The story title concerns Scotland’s NHS and the SNP, but the supplied source material instead discusses Andy Burnham’s proposed BBC levy. That excerpt says the levy would cost £150 a year, down from £180, and argues that it would harm the justice system; it provides no details supporting the NHS claim.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/jacky-liangs-murder-has-forced-a-reckoning-over-law-and-order/",
+              "url": "https://www.spectator.com.au/2026/12/burnhams-bbc-poll-tax-will-break-the-justice-system/",
               "source": "Spectator Australia",
-              "headline": "Jacky Liang’s murder has forced a reckoning over law and order",
-              "excerpt": "The horrific killing of Chef Jacky Liang on a Brooklyn subway platform has spawned a movement: hundreds of rallies and… The post Jacky Liang’s murder has forced a reckoning over law and order appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/20",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2310194854.jpg",
-              "imageAlt": "Jacky Liang’s murder has forced a reckoning over law and order",
+              "headline": "Burnham’s BBC poll tax will break the justice system",
+              "excerpt": "Andy Burnham says his new BBC levy is good news: £150 a year, down from £180. But it is a… The post Burnham’s BBC poll tax will break the justice system appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/labour-is-struggling-to-fight-off-the-torie",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_1365171843_1.jpg",
+              "imageAlt": "Burnham’s BBC poll tax will break the justice system",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "article-text: Right cue(s): (border security|illegal immigration|tough on crime|law and order)",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
@@ -503,8 +559,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2310194854.jpg",
-          "imageAlt": "Jacky Liang’s murder has forced a reckoning over law and order",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_1365171843_1.jpg",
+          "imageAlt": "Burnham’s BBC poll tax will break the justice system",
           "imageCredit": "Spectator Australia"
         }
       ]
@@ -513,16 +569,16 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-          "summary": "Pocket says it has sold 600,000 devices and is preparing to launch an agent for workplace automation. TechCrunch reports that the company has reached $200 million in annualised run-rate revenue, double its level earlier in the year, with software contributing 30% to 40%.",
+          "title": "Cybersecurity leaders are not alright",
+          "summary": "Cybersecurity leaders are increasingly alarmed by a surge in AI-driven attacks from criminal and government-backed actors. Some chief information security officers doubt their ability to keep pace and fear the threat will worsen.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+              "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
               "source": "TechCrunch",
-              "headline": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-              "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
-              "imageAlt": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+              "headline": "Cybersecurity leaders are not alright",
+              "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+              "imageAlt": "Cybersecurity leaders are not alright",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -536,13 +592,13 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
-          "imageAlt": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+          "imageAlt": "Cybersecurity leaders are not alright",
           "imageCredit": "TechCrunch"
         },
         {
           "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-          "summary": "IO Interactive is developing a sequel to 007 First Light after the James Bond game sold five million copies. The Guardian and The Verge describe the first game as a major hit, with the Guardian calling it the best Bond game since GoldenEye 007.",
+          "summary": "IO Interactive is developing a sequel to 007 First Light after the James Bond game sold five million copies. The Hitman developer’s first Bond title was widely praised, including comparisons with the 1990s game GoldenEye 007.",
           "links": [
             {
               "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
@@ -588,7 +644,7 @@
         },
         {
           "title": "The Snap Specs are a disaster",
-          "summary": "The Verge's assessment declares the Snap Specs a disaster. Its accompanying material depicts the augmented-reality glasses as bulky and controlled by conspicuous hand gestures, presenting that experience as a poor vision of the AR future.",
+          "summary": "The Verge’s assessment calls Snap’s Specs a disaster and depicts the augmented-reality glasses as bulky and socially conspicuous. The supplied excerpt provides no further performance or sales details.",
           "links": [
             {
               "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
@@ -616,7 +672,7 @@
         },
         {
           "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-          "summary": "Grand Theft Auto VI is drawing many women who are new to the series, according to The Guardian. The report attributes much of that interest to Lucia, the franchise's first female protagonist, who shares the lead with Jason in the game's Bonnie-and-Clyde-style story.",
+          "summary": "Grand Theft Auto VI has drawn many women who were new to the series, with the response attributed largely to Lucia, its first female protagonist. The game follows the Bonnie-and-Clyde-like duo of Lucia and Jason and has become a shared activity across multiple consoles for some families.",
           "links": [
             {
               "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
@@ -644,7 +700,7 @@
         },
         {
           "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-          "summary": "Andy Burnham's 10-year plan includes possible smartphone restrictions for primary pupils and free bus travel for 16- and 17-year-olds as part of an effort to “reclaim childhood.” The Guardian reports that it also proposes mandatory sex education for 16- to 18-year-olds and measures addressing violence against women and girls.",
+          "summary": "Andy Burnham’s 10-year plan to “reclaim childhood” includes possible smartphone restrictions for primary school pupils and free bus travel for 16- and 17-year-olds. It also proposes mandatory sex education for 16- to 18-year-olds, action against violence toward women and girls, and measures intended to improve young people’s life satisfaction.",
           "links": [
             {
               "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
@@ -676,44 +732,16 @@
       "name": "Asia Pacific",
       "stories": [
         {
-          "title": "Rappler Talk: Ambassador Malaya on PH-Dutch ties amid Duterte’s ICC trial",
-          "summary": "Rappler justice reporter Jairo Bolledo interviews Ambassador Ed Malaya about relations between the Philippines and the Netherlands. Their discussion takes place against the backdrop of Rodrigo Duterte's trial at the International Criminal Court.",
+          "title": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
+          "summary": "Laguna-based painter Jowee Aguinaldo left a career in agricultural economics to pursue art and has received renewed recognition from Sining Filipina. Her path also illustrates the uncertainty and persistence involved in sustaining a career as a Filipina artist.",
           "links": [
             {
-              "url": "https://www.rappler.com/philippines/interview-ambassador-ed-malaya-netherlands-ties-rodrigo-duterte-icc-trial/",
+              "url": "https://www.rappler.com/people/artists/jowee-aguinaldo-path-sustaining-filipina-creatives/",
               "source": "Rappler World",
-              "headline": "Rappler Talk: Ambassador Malaya on PH-Dutch ties amid Duterte’s ICC trial",
-              "excerpt": "In this episode, justice reporter Jairo Bolledo speaks with Ambassador Ed Malaya to discuss the two countries’ diplomatic ties and then some",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/TC-EDUARDO-MALAYA-RTALK-DEC-18-2026.jpg",
-              "imageAlt": "Rappler Talk: Ambassador Malaya on PH-Dutch ties amid Duterte’s ICC trial",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/TC-EDUARDO-MALAYA-RTALK-DEC-18-2026.jpg",
-          "imageAlt": "Rappler Talk: Ambassador Malaya on PH-Dutch ties amid Duterte’s ICC trial",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "What happens to Sara Duterte’s other cases?",
-          "summary": "Ousted vice president Sara Duterte remains subject to other criminal complaints beyond her grave-threats case. Rappler examines what may happen to those cases while she is out on bail.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/philippines/things-to-know-sara-duterte-cases/",
-              "source": "Rappler World",
-              "headline": "What happens to Sara Duterte’s other cases?",
-              "excerpt": "Ousted vice president Sara Duterte, who is out on bail in her grave threats case, faces other criminal complaints",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
-              "imageAlt": "What happens to Sara Duterte’s other cases?",
+              "headline": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
+              "excerpt": "After setting aside a career in agricultural economics to pursue art, Laguna-based painter Jowee Aguinaldo earns recognition anew from Sining Filipina — yet her journey reflects the uncertainty and persistence behind building a career as a Filipina artist",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Artist-Jowee-Aguinaldo-artwork.png",
+              "imageAlt": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
               "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -727,21 +755,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
-          "imageAlt": "What happens to Sara Duterte’s other cases?",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Artist-Jowee-Aguinaldo-artwork.png",
+          "imageAlt": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
           "imageCredit": "Rappler"
         },
         {
-          "title": "Five nations first to receive payments from UN loss and damage fund",
-          "summary": "Five countries are set to become the first recipients of payments from the United Nations loss-and-damage fund. Rappler reports that this will be the first distribution from the climate-finance mechanism since it was created in 2022.",
+          "title": "Post-impeachment: No backlash, just a reshaped political landscape",
+          "summary": "A Rappler analysis argues that the aftermath of impeachment is unlikely to produce a public backlash capable of toppling the Marcos administration. It instead forecasts a major reshaping of the political landscape as political actors reposition themselves for 2028.",
           "links": [
             {
-              "url": "https://www.rappler.com/world/global-affairs/nations-first-receive-payments-un-loss-damage-fund/",
+              "url": "https://www.rappler.com/voices/thought-leaders/sara-duterte-impeachment-no-backlash-just-reshaped-political-landscape/",
               "source": "Rappler World",
-              "headline": "Five nations first to receive payments from UN loss and damage fund",
-              "excerpt": "This is the first time the fund for loss and damage will be distributed since the mechanism was created in 2022",
-              "imageUrl": "https://www.rappler.com/tachyon/2025/11/How-should-the-Philippines-access-the-Loss-and-Damage-Fund.jpg",
-              "imageAlt": "Five nations first to receive payments from UN loss and damage fund",
+              "headline": "Post-impeachment: No backlash, just a reshaped political landscape",
+              "excerpt": "(1st UPDATE) What we are likely to witness is not a groundswell of public opposition capable of bringing down the Marcos administration, but a drastic reshaping of the political landscape as political actors reposition themselves for 2028",
+              "imageUrl": "http://www.rappler.com/tachyon/2026/12/POLITICAL-ALIGNMENT.jpg",
+              "imageAlt": "Post-impeachment: No backlash, just a reshaped political landscape",
               "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -755,13 +783,69 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2025/11/How-should-the-Philippines-access-the-Loss-and-Damage-Fund.jpg",
-          "imageAlt": "Five nations first to receive payments from UN loss and damage fund",
+          "imageUrl": "http://www.rappler.com/tachyon/2026/12/POLITICAL-ALIGNMENT.jpg",
+          "imageAlt": "Post-impeachment: No backlash, just a reshaped political landscape",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
+          "summary": "A P564-million Tagaytay overpass has provided motorists relief from peak-season bottlenecks. However, a sudden closure and overdue project records have raised questions about delays, safety and transparency.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/luzon/tagaytay-flyover-motorists-relief-question-closure-delays/",
+              "source": "Rappler World",
+              "headline": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
+              "excerpt": "The P564-million overpass eases peak-season bottlenecks, but a sudden closure and overdue project records have raised safety and transparency concerns",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Tagaytay-Flyover-Picture-from-Aniela-Tolentinos-IG.jpg",
+              "imageAlt": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Tagaytay-Flyover-Picture-from-Aniela-Tolentinos-IG.jpg",
+          "imageAlt": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "[Vantage Point] PAL owes its passengers more than an apology",
+          "summary": "A Rappler opinion piece argues that Philippine Airlines owes passengers more than an apology when service fails. It calls on the airline’s board to respond to disruptions with the same urgency the company applies to collecting fares.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-philippine-airlines-owes-passengers-more-than-apology/",
+              "source": "Rappler World",
+              "headline": "[Vantage Point] PAL owes its passengers more than an apology",
+              "excerpt": "PAL has perfected collecting fares before takeoff. Its board owes passengers the same urgency when service breaks down.",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
+              "imageAlt": "[Vantage Point] PAL owes its passengers more than an apology",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
+          "imageAlt": "[Vantage Point] PAL owes its passengers more than an apology",
           "imageCredit": "Rappler"
         },
         {
           "title": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
-          "summary": "Rappler says a 15-vote conviction in Sara Duterte's impeachment trial would be legal. Its fact-check notes that the impeachment court lowered the conviction threshold on September 23 to at least 14 votes.",
+          "summary": "Rappler’s fact-check says a 15-vote conviction in Sara Duterte’s impeachment trial would be legal. It notes that the impeachment court lowered the conviction threshold on September 23 to at least 14 votes.",
           "links": [
             {
               "url": "https://www.rappler.com/newsbreak/fact-check/conviction-votes-sara-duterte-impeachment-legal/",
@@ -786,34 +870,6 @@
           "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-26-1.jpg",
           "imageAlt": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
           "imageCredit": "Rappler"
-        },
-        {
-          "title": "[Inside the Newsroom] What it cost to bring Rodrigo Duterte to The Hague",
-          "summary": "Rappler's Inside the Newsroom feature examines what it cost to bring Rodrigo Duterte to The Hague. The accompanying excerpt frames the report as part of the outlet's continuing effort to ask difficult questions and pursue accountability.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-rodrigo-duterte-hague-cost/",
-              "source": "Rappler World",
-              "headline": "[Inside the Newsroom] What it cost to bring Rodrigo Duterte to The Hague",
-              "excerpt": "Your support will help us keep asking – asking the hard questions, asking for accountability",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/image2-1.jpg",
-              "imageAlt": "[Inside the Newsroom] What it cost to bring Rodrigo Duterte to The Hague",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/image2-1.jpg",
-          "imageAlt": "[Inside the Newsroom] What it cost to bring Rodrigo Duterte to The Hague",
-          "imageCredit": "Rappler"
         }
       ]
     },
@@ -822,13 +878,13 @@
       "stories": [
         {
           "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "summary": "Howard Lutnick says he will require technology that can remotely disable export-controlled chips and GPUs smuggled into China. TechCrunch reports that chipmakers would have to add software making the hardware unusable if it reached a banned location.",
+          "summary": "Lutnick says chipmakers will be required to add technology that can disable export-controlled chips and GPUs smuggled into China. The proposed software would make the hardware unusable if it reached a banned location.",
           "links": [
             {
               "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
               "source": "TechCrunch",
               "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-              "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+              "excerpt": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
               "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
               "imageAlt": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
               "outlet": "TechCrunch",
@@ -849,16 +905,16 @@
           "imageCredit": "TechCrunch"
         },
         {
-          "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-          "summary": "Four US states have sued leading American and Chinese artificial-intelligence companies, seeking a halt to releases over alleged risks to children and public safety. The Guardian reports that the lawsuit names companies including OpenAI, Anthropic, Meta and Google and compares the technology's potential danger to nuclear weapons.",
+          "title": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+          "summary": "The Guardian reports that prominent Silicon Valley figures are softening previously hardline right-wing positions after a Democratic electoral wave. Elon Musk, who once called himself “dark, gothic Maga,” now says he is not sure what Maga means and feels foolish about some of his political spending.",
           "links": [
             {
-              "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+              "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms",
               "source": "The Guardian Technology",
-              "headline": "Four states sue US and Chinese AI giants in demand for safety oversight",
-              "excerpt": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russ",
-              "imageUrl": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
-              "imageAlt": "Four states sue US and Chinese AI giants in demand for safety oversight",
+              "headline": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+              "excerpt": "From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thousands of people in New York City and proudly told them: “I’m not just Maga. I’m dark, gothic Maga.” On Wednesday, Musk spoke with much less conviction. “I’m not Maga,” he said. “Well, at least I’m not sure what Maga means.” The richest person in the world added he felt “foolish” for spending so",
+              "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
+              "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -867,18 +923,18 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
-          "imageAlt": "Four states sue US and Chinese AI giants in demand for safety oversight",
+          "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
+          "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
           "imageCredit": "The Guardian"
         },
         {
           "title": "Doctors fear AI could hurt patients, but they’re still training it",
-          "summary": "Doctors are spending substantial time training AI systems to provide expert-reviewed answers, interpret medical scans and assist with diagnoses, even as they worry the technology could harm patients. The Guardian profiles radiologist Jeffrey Huang, who devotes about 20 hours a week to improving models that read CT scans and MRIs in hopes of making them safer and improving care.",
+          "summary": "Doctors are helping train AI systems to produce expert-approved answers, interpret medical scans and assist with diagnoses even as they worry the technology could harm patients. Radiologist Jeffrey Huang says he spends about 20 hours a week training models on CT and MRI interpretation in an effort to improve their safety and patient care.",
           "links": [
             {
               "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
@@ -906,7 +962,7 @@
         },
         {
           "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
-          "summary": "A Guardian and SVT investigation says crypto casino Rainbet profits from inflammatory online content while operating with weak safety controls and potential money-laundering risks. The report links the platform to influencer-driven spectacles, including a boxing event in Ireland involving social-media personality Harrison Sullivan, known as HSTikkyTokky.",
+          "summary": "A Guardian and SVT investigation says crypto casino Rainbet is making money from toxic online content while operating with lax safety controls. The report says the platform risks facilitating money laundering and highlights influencer events in which online racial tensions spilled into violence.",
           "links": [
             {
               "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
@@ -934,7 +990,7 @@
         },
         {
           "title": "What needs to be done to keep your data safe? – podcast",
-          "summary": "A Guardian podcast examines responsibility for protecting personal data after a wave of cyberattacks across Australia. The reported consequences include empty supermarket shelves, corporate breach notifications and Australia Post customers learning that hackers obtained parcel-delivery instructions.",
+          "summary": "A Guardian podcast examines responsibility for protecting Australians’ data after a wave of cyberattacks. Reported effects include empty supermarket shelves, corporate breach notices and confirmation from Australia Post that hackers obtained parcel-delivery preference information.",
           "links": [
             {
               "url": "https://www.theguardian.com/australia-news/audio/2026/dec/15/australia-cyber-attacks-keeping-your-data-safe-full-story-podcast",
