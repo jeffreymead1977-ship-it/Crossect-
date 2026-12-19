@@ -1,108 +1,25 @@
 {
-  "id": "2026-12-19-expanded",
-  "date": "2026-12-19",
+  "id": "2026-12-20-expanded",
+  "date": "2026-12-20",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-19T12:30:48.814778",
+  "generatedAt": "2026-12-20T03:00:48.741213",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-19T12:30:48",
+  "updatedAt": "2026-12-20T03:00:48",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
-          "summary": "A federal jury convicted U.S. Army Special Forces Master Sgt. Gannon Ken Van Dyke of wire fraud over successful Polymarket bets tied to the raid that captured Nicolás Maduro. Reports say he won about $400,000 and was acquitted on four other charges, including one alleging unlawful use of confidential information.",
+          "title": "China Cancels 'Dune: Part 3' Preview Screenings After Costume Designer's Comments About Dalai Lama",
+          "summary": "Chinese cinemas cancelled advance screenings of ‘Dune: Part 3’ after controversy over comments by the film’s costume designer concerning the Dalai Lama. The distributor apologised, while Al Jazeera reported that tickets for the nationwide release remained on sale despite the preview cancellations.",
           "links": [
             {
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-              "excerpt": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-              "imageAlt": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
-              "source": "Fox News",
-              "headline": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
-              "excerpt": "Gannon Ken Van Dyke, the Special Forces soldier who helped capture Nicolás Maduro, was convicted of wire fraud for betting on classified information.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/gannon-ken-van-dyke-federal-courthouse-fox-news.jpg?ve=1&tl=1",
-              "imageAlt": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/",
-              "source": "Washington Examiner",
-              "headline": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
-              "excerpt": "A federal jury on Friday convicted U.S. Army Special Forces Master Sgt. Gannon Ken Van Dyke on one charge and acquitted him of several others, in a split verdict related to accusations that he engaged in illegal insider trading on Polymarket. Van Dyke professed innocence throughout the trial, which considered allegations that the soldier used […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/van-dyke-polymarket-maduro-raid.jpg?w=1024",
-              "imageAlt": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/18/special-forces-soldier-convicted-wire-fraud-betting-maduro-raid/",
-              "source": "Washington Times",
-              "headline": "Special forces soldier convicted of wire fraud in betting on Maduro raid, acquitted on other charges",
-              "excerpt": "A federal jury has convicted U.S. special forces soldier Gannon Van Dyke of wire fraud after he used inside knowledge to place successful bets on the military raid that captured Venezuelan leader Nicolas Maduro, using an online prediction market.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/08/Prediction_Markets_Maduro_82351_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Special forces soldier convicted of wire fraud in betting on Maduro raid, acquitted on other charges",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-          "imageAlt": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "imageCredit": "BBC"
-        },
-        {
-          "title": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
-          "summary": "Luigi Mangione was sentenced to 35 years and five months in federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson in New York in 2024. He also received five years of supervised release, while the case continues to fuel debate about public anger toward the U.S. healthcare industry.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+              "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-              "excerpt": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2551952f3da-1797607829.jpg?resize=1920%2C1440",
-              "imageAlt": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+              "headline": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+              "excerpt": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440",
+              "imageAlt": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -115,12 +32,12 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-              "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
-              "imageAlt": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+              "headline": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+              "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+              "imageAlt": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -134,142 +51,12 @@
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
+              "url": "https://www.breitbart.com/entertainment/2026/12/18/china-cancels-dune-part-3-preview-screenings-after-costume-designers-comments-about-dalai-lama/",
               "source": "Breitbart",
-              "headline": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
-              "excerpt": "Luigi Mangione will serve 35 years and five months in federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson, a Manhattan federal judge ruled Friday. The post Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing appeared first on Breitbart",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/Luigi-Mangioni-Sentenced-Crying-640x335.jpeg",
-              "imageAlt": "Luigi Mangione Gets 35 Years, 5 Months for UnitedHealthcare CEO Killing",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Company",
-              "alignment": "Company",
-              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/luigi-mangione-learns-his-fate-after-shocking-killing-of-unitedhealthcare-ceo-brian-thompson",
-              "source": "Daily Wire",
-              "headline": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
-              "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison for stalking and killing UnitedHealthcare CEO Brian Thompson, bringing one chapter of a closely watched criminal case to a close as another is soon to begin. Mangione will serve 425 months in prison and five years of supervised release. U.S. District Judge Margaret M. ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2289521689.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Luigi Mangione Learns His Fate After Shocking Killing Of UnitedHealthcare CEO Brian Thompson",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Company",
-              "alignment": "Company",
-              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=medium; article-text lowers reliability: (shocking|bombshell|you won't believe|secret plot|exposed)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/18/luigi-mangione-sentenced-35-years-prison-killing-healthcare-executive/",
-              "source": "Washington Times",
-              "headline": "Luigi Mangione sentenced to more than 35 years in prison in killing of healthcare executive",
-              "excerpt": "Luigi Mangione was sentenced Friday to 35 years and five months in prison, with five years of supervised release, in the killing of United Healthcare CEO Brian Thompson.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/18/AP26344559778486_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Luigi Mangione sentenced to more than 35 years in prison in killing of healthcare executive",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Company",
-              "alignment": "Company",
-              "alignmentBasis": "article-text: company provenance cue(s): (ceo|founder|investors|funding round|acquisition|merger)",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2551952f3da-1797607829.jpg?resize=1920%2C1440",
-          "imageAlt": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "summary": "The UN Security Council approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon after nearly 50 years. The drawdown is to be phased over the next year, with the mission allowed to continue some activities after its mandate ends.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-              "excerpt": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797629434.jpg?resize=1920%2C1080&quality=80",
-              "imageAlt": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-              "excerpt": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
-              "imageAlt": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797629434.jpg?resize=1920%2C1080&quality=80",
-          "imageAlt": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Justin Timberlake Says He Was Sexually Abused at a Church Daycare",
-          "summary": "Justin Timberlake says he was sexually abused at a Baptist church daycare when he was three years old. The pop star and actor disclosed the alleged abuse in a television documentary series about his life.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Justin Timberlake tells documentary he was abused as a toddler",
-              "excerpt": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-              "imageAlt": "Justin Timberlake tells documentary he was abused as a toddler",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.breitbart.com/entertainment/2026/12/18/justin-timberlake-says-he-was-sexually-abused-at-a-church-daycare/",
-              "source": "Breitbart",
-              "headline": "Justin Timberlake Says He Was Sexually Abused at a Church Daycare",
-              "excerpt": "Pop star Justin Timberlake revealed he experienced sexual abuse when he was just three years old at a church daycare. The post Justin Timberlake Says He Was Sexually Abused at a Church Daycare appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/Justin-Timberlake-reveals-640x335.jpg",
-              "imageAlt": "Justin Timberlake Says He Was Sexually Abused at a Church Daycare",
+              "headline": "China Cancels 'Dune: Part 3' Preview Screenings After Costume Designer's Comments About Dalai Lama",
+              "excerpt": "Chinese authorities have cancelled advanced screenings of 'Dune: Part 3' after the film's costume designer's comments about the Dalai Lama. The post China Cancels ‘Dune: Part 3’ Preview Screenings After Costume Designer’s Comments About Dalai Lama appeared first on <a rel=\"nofollow\" href=\"https://www.breitbart.co",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/dune3canceledchina-640x335.jpg",
+              "imageAlt": "China Cancels 'Dune: Part 3' Preview Screenings After Costume Designer's Comments About Dalai Lama",
               "outlet": "Breitbart",
               "sourceBias": "Right",
               "sourceReliability": "low",
@@ -283,213 +70,22 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-          "imageAlt": "Justin Timberlake tells documentary he was abused as a toddler",
-          "imageCredit": "BBC"
-        },
-        {
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "summary": "Mourners gathered at a Brooklyn funeral home to remember Liang Jie Cai, a Chinese chef known as “Jacky” who was killed in a subway assault. His cousin told a crowd that included immigrants and strangers that they had come together out of love rather than hatred.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-              "excerpt": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797634754.jpg?resize=1920%2C1080&quality=80",
-              "imageAlt": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-              "excerpt": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-              "imageAlt": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797634754.jpg?resize=1920%2C1080&quality=80",
-          "imageAlt": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440",
+          "imageAlt": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
           "imageCredit": "Al Jazeera"
         },
         {
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "summary": "Seven Chilean firefighters and forestry workers received prison terms ranging from about 20 to 38 years for starting deadly wildfires. The 2024 blazes killed 138 people.",
+          "title": "Trump announces major move to deport Somali refugees; cites security, lack of assimilation",
+          "summary": "The US State Department says thousands of Somali refugees who have not become lawful permanent residents could face deportation. Officials cited what they described as a persistent terrorist threat and domestic fraud concerns, according to reports from the BBC and The Washington Times.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-              "excerpt": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
-              "imageAlt": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-              "excerpt": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
-              "imageAlt": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+              "headline": "US says thousands of Somali refugees could be deported",
+              "excerpt": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+              "imageAlt": "US says thousands of Somali refugees could be deported",
               "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
-          "imageAlt": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
-          "summary": "Minnesota lawmakers removed Easter from the legislature’s official 2027 calendar while retaining breaks associated with Eid al-Fitr and Passover. The change from the 2026 schedule has prompted criticism, including questions from Catholic Bishop Robert Barron.",
-          "links": [
-            {
-              "url": "https://www.dailywire.com/news/minnesota-democrats-remove-easter-break-from-legislative-calendar",
-              "source": "Daily Wire",
-              "headline": "Minnesota Democrats Remove Easter Break From Legislative Calendar",
-              "excerpt": "The war on Easter is here. Minnesota Democrats have unveiled their 2027 legislative calendar, and Easter — the Christian celebration of Jesus Christ’s resurrection — has been wiped off the calendar. Leftist lawmakers have scheduled breaks for Passover, a Jewish holiday, and introduced a holiday designation for Eid al-Fitr, the Muslim holiday marking the end ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1500063639-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Minnesota Democrats Remove Easter Break From Legislative Calendar",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
-              "source": "Fox News",
-              "headline": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
-              "excerpt": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Minnesota-Legislature-replaces-Easter_-chooses-Eid.jpg?ve=1&tl=1",
-              "imageAlt": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/",
-              "source": "Washington Examiner",
-              "headline": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
-              "excerpt": "Minnesota lawmakers removed Easter from the state’s legislative calendar despite keeping other religious holidays on the schedule, sparking controversy in the state. After Democrats won control of the state House last month, securing a governing trifecta, lawmakers dropped the Christian holiday from their 2027 legislative calendar, a change from the 2026 schedule. Although it did […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2024/12/minnesota-state-capital.webp?w=1024",
-              "imageAlt": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1500063639-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "Minnesota Democrats Remove Easter Break From Legislative Calendar",
-          "imageCredit": "Daily Wire"
-        }
-      ]
-    },
-    {
-      "name": "Australia",
-      "stories": [
-        {
-          "title": "A rebel in defence of tradition",
-          "summary": "A Spectator Australia commentary presents philosopher Roger Scruton as a self-described “rebel for tradition.” It frames his stance as resistance to excessive abstractions that erode established traditions.",
-          "links": [
-            {
-              "url": "https://www.spectator.com.au/2026/12/a-rebel-in-defence-of-tradition/",
-              "source": "Spectator Australia",
-              "headline": "A rebel in defence of tradition",
-              "excerpt": "The great Roger Scruton once referred to himself as a rebel for tradition, revolting against the excessive abstractions that erode… The post A rebel in defence of tradition appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/is-the-albanese-government-waging-war-on-th",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2024/01/GettyImages-1911733948.jpg",
-              "imageAlt": "A rebel in defence of tradition",
-              "outlet": "Spectator Australia",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2024/01/GettyImages-1911733948.jpg",
-          "imageAlt": "A rebel in defence of tradition",
-          "imageCredit": "Spectator Australia"
-        },
-        {
-          "title": "Tribunal rules 13-year-old's confinement justified over safety concerns",
-          "summary": "A tribunal upheld Queensland’s child safety department decision to keep a 13-year-old boy in restrictive confinement at his care home. The ruling cited concerns that he could commit sexual assaults, run onto train tracks or be shot by police.",
-          "links": [
-            {
-              "url": "https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976",
-              "source": "ABC Australia",
-              "headline": "Tribunal rules 13-year-old's confinement justified over safety concerns",
-              "excerpt": "A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in \"restrictive\" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e3c575a63b060e29ad2657ec4b8dfdac?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485",
-              "imageAlt": "Tribunal rules 13-year-old's confinement justified over safety concerns",
-              "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
               "bias": "Center",
@@ -500,53 +96,15 @@
               "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
               "ratingMethod": "deterministic-local-article-heuristic-v2",
               "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/e3c575a63b060e29ad2657ec4b8dfdac?impolicy=wcms_crop_resize&cropH=788&cropW=1400&xPos=0&yPos=26&width=862&height=485",
-          "imageAlt": "Tribunal rules 13-year-old's confinement justified over safety concerns",
-          "imageCredit": "ABC News"
-        },
-        {
-          "title": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
-          "summary": "Reserve Bank governor Michele Bullock warned that 2027 would be a difficult year as the cash rate remained unchanged at the board’s final meeting of the year. She said there was no painless way to curb high inflation, which had approached 4.9% in the year to October amid surging fuel costs.",
-          "links": [
+            },
             {
-              "url": "https://www.theguardian.com/business/video/2026/dec/08/rba-interest-rates-michele-bullock-warns-2027-will-be-difficult-year-as-cash-rate-holds-video",
-              "source": "The Guardian Australia",
-              "headline": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
-              "excerpt": "'We don't underestimate the difficulty of what Australians are going through, but unfortunately there is no painless way to get rid of high inflation,' Reserve Bank of Australia governor Michele Bullock says. Economists had not expected the RBA's rate-setting board to deliver a sixth increase at its final meeting of the year, even after surging fuel costs helped send inflation close to 4.9% in the year to October. 'I know many Australians will be wondering when things are going to get easier,",
-              "imageUrl": "https://i.guim.co.uk/img/media/a2c798ad4ad83fbc95cfdf2c00d1bbc6f6d9275d/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c99f6775784872d006685d31ff60421c",
-              "imageAlt": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/a2c798ad4ad83fbc95cfdf2c00d1bbc6f6d9275d/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c99f6775784872d006685d31ff60421c",
-          "imageAlt": "RBA interest rates: Michele Bullock warns 2027 will be 'difficult year' as cash rate holds – video",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Scotland’s NHS scandal shames the SNP",
-          "summary": "The story title concerns Scotland’s NHS and the SNP, but the supplied source material instead discusses Andy Burnham’s proposed BBC levy. That excerpt says the levy would cost £150 a year, down from £180, and argues that it would harm the justice system; it provides no details supporting the NHS claim.",
-          "links": [
-            {
-              "url": "https://www.spectator.com.au/2026/12/burnhams-bbc-poll-tax-will-break-the-justice-system/",
-              "source": "Spectator Australia",
-              "headline": "Burnham’s BBC poll tax will break the justice system",
-              "excerpt": "Andy Burnham says his new BBC levy is good news: £150 a year, down from £180. But it is a… The post Burnham’s BBC poll tax will break the justice system appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/labour-is-struggling-to-fight-off-the-torie",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_1365171843_1.jpg",
-              "imageAlt": "Burnham’s BBC poll tax will break the justice system",
-              "outlet": "Spectator Australia",
+              "url": "https://www.washingtontimes.com/news/2026/dec/19/trump-announces-major-move-deport-somali-refugees-cites-security-lack/",
+              "source": "Washington Times",
+              "headline": "Trump announces major move to deport Somali refugees; cites security, lack of assimilation",
+              "excerpt": "Citing a persistent terrorist threat in Somalia and ongoing fraud concerns here at home, Secretary of State Marco has determined that Somalian refugees who haven't taken steps to become full legal permanent residents can be deported.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/AP78753180785_s1440x806.jpg?dbaf3674222c1973c4237479f03c9a9cd2109044",
+              "imageAlt": "Trump announces major move to deport Somali refugees; cites security, lack of assimilation",
+              "outlet": "Washington Times",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
               "bias": "Lean Right",
@@ -559,78 +117,46 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_1365171843_1.jpg",
-          "imageAlt": "Burnham’s BBC poll tax will break the justice system",
-          "imageCredit": "Spectator Australia"
-        }
-      ]
-    },
-    {
-      "name": "Technology",
-      "stories": [
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+          "imageAlt": "US says thousands of Somali refugees could be deported",
+          "imageCredit": "BBC"
+        },
         {
-          "title": "Cybersecurity leaders are not alright",
-          "summary": "Cybersecurity leaders are increasingly alarmed by a surge in AI-driven attacks from criminal and government-backed actors. Some chief information security officers doubt their ability to keep pace and fear the threat will worsen.",
+          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+          "summary": "Ukraine’s security service says it has identified and charged a man over a central Kyiv car bombing that killed a decorated senior military commander and three other people. Ukrainian officials have not named the suspect and are seeking to prosecute him in absentia on terrorism charges.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-              "source": "TechCrunch",
-              "headline": "Cybersecurity leaders are not alright",
-              "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
-              "imageAlt": "Cybersecurity leaders are not alright",
-              "outlet": "TechCrunch",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "excerpt": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+              "imageAlt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "outlet": "BBC",
               "sourceBias": "Center",
-              "sourceReliability": "medium",
+              "sourceReliability": "high",
               "bias": "Center",
               "alignment": "Center",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
-          "imageAlt": "Cybersecurity leaders are not alright",
-          "imageCredit": "TechCrunch"
-        },
-        {
-          "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-          "summary": "IO Interactive is developing a sequel to 007 First Light after the James Bond game sold five million copies. The Hitman developer’s first Bond title was widely praised, including comparisons with the 1990s game GoldenEye 007.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-              "source": "The Guardian Technology",
-              "headline": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-              "excerpt": "After creating the best Bond game since GoldenEye and selling five million copies, IO Interactive is forging ahead with a followup Hakan Abrak looks delighted, and he has every reason to: his game studio, IO Interactive, released a huge hit game this year in the form of 007 First Light . Lauded as the best Bond game since GoldenEye 007 in the 1990s, First Light has sol",
-              "imageUrl": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=6df29c25abea7df1864234725fcf3bb4",
-              "imageAlt": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
               "confidence": "high",
               "reliability": "high",
               "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-              "source": "The Verge",
-              "headline": "007 First Light is getting a sequel",
-              "excerpt": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is gettin",
-              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-              "imageAlt": "007 First Light is getting a sequel",
-              "outlet": "The Verge",
-              "sourceBias": "Lean Left",
+              "url": "https://www.washingtontimes.com/news/2026/dec/19/suspect-kyiv-car-bomb-killed-military-commander-charged-ukraines/",
+              "source": "Washington Times",
+              "headline": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+              "excerpt": "Ukraine's security service has charged a man with organizing a bombing in central Kyiv that killed a decorated Ukrainian commander and three other people.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Russia_Ukraine_War_2991__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
               "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
@@ -638,22 +164,22 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=6df29c25abea7df1864234725fcf3bb4",
-          "imageAlt": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-          "imageCredit": "The Guardian"
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+          "imageAlt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "imageCredit": "BBC"
         },
         {
-          "title": "The Snap Specs are a disaster",
-          "summary": "The Verge’s assessment calls Snap’s Specs a disaster and depicts the augmented-reality glasses as bulky and socially conspicuous. The supplied excerpt provides no further performance or sales details.",
+          "title": "Why isn't the House Judiciary Committee looking into Thomas?",
+          "summary": "A CNN opinion piece questions why the Republican-controlled House Judiciary Committee was focusing on crime in Manhattan rather than examining Justice Clarence Thomas. The committee, chaired by Jim Jordan, scheduled a New York field hearing on what it described as the effects of District Attorney Alvin Bragg’s policies on violent crime.",
           "links": [
             {
-              "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-              "source": "The Verge",
-              "headline": "The Snap Specs are a disaster",
-              "excerpt": "<img alt=\"A man, outside, wearing a bulky pair of smart glasses and making a pinching gesture with his upheld right hand. He’s looking slightly upward, and the camera is about chest level pointing slightly upwards at him as well.\" data-caption=\"This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge\" data-portal-copyright=\"Photo: Jared Soares / The Verge\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/si",
-              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0%2C4.3150736704869%2C100%2C78.504944735311&w=1200",
-              "imageAlt": "The Snap Specs are a disaster",
-              "outlet": "The Verge",
+              "url": "https://www.cnn.com/2023/04/17/opinions/jim-jordan-clarence-thomas-judiciary-committee-obeidallah/index.html",
+              "source": "CNN Top Stories",
+              "headline": "Why isn't the House Judiciary Committee looking into Thomas?",
+              "excerpt": "On Monday, the GOP-controlled House Judiciary Committee — chaired by Donald Trump ally Rep. Jim Jordan — is set to hold a field hearing in New York City called \"Victims of Violent Crime in Manhattan.\" A statement bills the hearing as an examination of how, the Judiciary Committee says, Manhattan District Attorney Alvin Bragg's policies have \"led to an increase in violent crime and a dangerous community for New York City residents.\"",
+              "imageUrl": "https://cdn.cnn.com/cnnnext/dam/assets/230406092847-justice-clarence-thomas-221007-super-169.jpg",
+              "imageAlt": "Why isn't the House Judiciary Committee looking into Thomas?",
+              "outlet": "CNN",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
               "bias": "Lean Left",
@@ -666,88 +192,45 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0%2C4.3150736704869%2C100%2C78.504944735311&w=1200",
-          "imageAlt": "The Snap Specs are a disaster",
-          "imageCredit": "The Verge"
+          "imageUrl": "https://cdn.cnn.com/cnnnext/dam/assets/230406092847-justice-clarence-thomas-221007-super-169.jpg",
+          "imageAlt": "Why isn't the House Judiciary Committee looking into Thomas?",
+          "imageCredit": "CNN"
         },
         {
-          "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-          "summary": "Grand Theft Auto VI has drawn many women who were new to the series, with the response attributed largely to Lucia, its first female protagonist. The game follows the Bonnie-and-Clyde-like duo of Lucia and Jason and has become a shared activity across multiple consoles for some families.",
+          "title": "MLB Bans Pride Uniforms After Threatening Christian Players Over Bible Verses",
+          "summary": "Major League Baseball Commissioner Rob Manfred told all 30 clubs that teams may no longer wear special uniforms or hats for Pride Night celebrations. The Washington Times says the change ends a practice used by the Los Angeles Dodgers and San Francisco Giants since 2023, while the Daily Wire frames the decision in the context of culture-war disputes involving Christian players.",
           "links": [
             {
-              "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
-              "source": "The Guardian Technology",
-              "headline": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-              "excerpt": "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are women Jenny Stone’s home is a Grand Theft Auto VI household. Since the critically acclaimed game’s launch in November, Stone, her husband, son, and two daughters have spent hours playing as the title’s Bonnie and Clyde-esque duo, Jason and Lucia, across multiple consoles. “Our daughters have seen more of the game than we have be",
-              "imageUrl": "https://i.guim.co.uk/img/media/1053f6360dabcacdca096ffd5b58208f62a9358b/386_0_2536_2031/master/2536.jpg?width=140&quality=85&auto=format&fit=max&s=8856559c4dc6f2b2f9edc6417d6f59e5",
-              "imageAlt": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/1053f6360dabcacdca096ffd5b58208f62a9358b/386_0_2536_2031/master/2536.jpg?width=140&quality=85&auto=format&fit=max&s=8856559c4dc6f2b2f9edc6417d6f59e5",
-          "imageAlt": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-          "summary": "Andy Burnham’s 10-year plan to “reclaim childhood” includes possible smartphone restrictions for primary school pupils and free bus travel for 16- and 17-year-olds. It also proposes mandatory sex education for 16- to 18-year-olds, action against violence toward women and girls, and measures intended to improve young people’s life satisfaction.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
-              "source": "The Guardian Technology",
-              "headline": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-              "excerpt": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year plan. The prime minister told children and young adults “we are backing you as a country” as he announced his blueprint for government. He also vowed to improve the life satisfaction of youn",
-              "imageUrl": "https://i.guim.co.uk/img/media/c47fd6af8731a98e9de089934dfa3eeae680ff7c/712_134_6659_5330/master/6659.jpg?width=140&quality=85&auto=format&fit=max&s=a69ddcbdead38dc56b5267fe11fc66e6",
-              "imageAlt": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/c47fd6af8731a98e9de089934dfa3eeae680ff7c/712_134_6659_5330/master/6659.jpg?width=140&quality=85&auto=format&fit=max&s=a69ddcbdead38dc56b5267fe11fc66e6",
-          "imageAlt": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-          "imageCredit": "The Guardian"
-        }
-      ]
-    },
-    {
-      "name": "Asia Pacific",
-      "stories": [
-        {
-          "title": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
-          "summary": "Laguna-based painter Jowee Aguinaldo left a career in agricultural economics to pursue art and has received renewed recognition from Sining Filipina. Her path also illustrates the uncertainty and persistence involved in sustaining a career as a Filipina artist.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/people/artists/jowee-aguinaldo-path-sustaining-filipina-creatives/",
-              "source": "Rappler World",
-              "headline": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
-              "excerpt": "After setting aside a career in agricultural economics to pursue art, Laguna-based painter Jowee Aguinaldo earns recognition anew from Sining Filipina — yet her journey reflects the uncertainty and persistence behind building a career as a Filipina artist",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Artist-Jowee-Aguinaldo-artwork.png",
-              "imageAlt": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
+              "url": "https://www.dailywire.com/news/mlb-bans-pride-uniforms-after-threatening-christian-players-over-bible-verses",
+              "source": "Daily Wire",
+              "headline": "MLB Bans Pride Uniforms After Threatening Christian Players Over Bible Verses",
+              "excerpt": "Major League Baseball is banning gay pride-themed uniforms following a wave of culture-war scandals, including threats to Christian players that drew untenable outrage from fans and elected officials. In a Friday memo to all 30 team owners and executives, MLB Commissioner Rob Manfred announced that teams can no longer play with pride-themed uniforms, rainbow-colored caps, ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1556767188-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "MLB Bans Pride Uniforms After Threatening Christian Players Over Bible Verses",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
               "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/19/mlb-pride-night-uniforms-no-longer-allowed-commissioner-rob-manfred/",
+              "source": "Washington Times",
+              "headline": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+              "excerpt": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/BBO_Lockout_874_4_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
@@ -755,111 +238,45 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Artist-Jowee-Aguinaldo-artwork.png",
-          "imageAlt": "Betting on art: Jowee Aguinaldo’s path to sustaining Filipina creatives",
-          "imageCredit": "Rappler"
+          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1556767188-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+          "imageAlt": "MLB Bans Pride Uniforms After Threatening Christian Players Over Bible Verses",
+          "imageCredit": "Daily Wire"
         },
         {
-          "title": "Post-impeachment: No backlash, just a reshaped political landscape",
-          "summary": "A Rappler analysis argues that the aftermath of impeachment is unlikely to produce a public backlash capable of toppling the Marcos administration. It instead forecasts a major reshaping of the political landscape as political actors reposition themselves for 2028.",
+          "title": "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards",
+          "summary": "Secretary of State Marco Rubio invoked a federal immigration policy that could expose roughly 4,400 Somali refugees without green cards to removal from the United States. Breitbart and the Daily Wire report that the determination cites national-security and adverse foreign-policy concerns.",
           "links": [
             {
-              "url": "https://www.rappler.com/voices/thought-leaders/sara-duterte-impeachment-no-backlash-just-reshaped-political-landscape/",
-              "source": "Rappler World",
-              "headline": "Post-impeachment: No backlash, just a reshaped political landscape",
-              "excerpt": "(1st UPDATE) What we are likely to witness is not a groundswell of public opposition capable of bringing down the Marcos administration, but a drastic reshaping of the political landscape as political actors reposition themselves for 2028",
-              "imageUrl": "http://www.rappler.com/tachyon/2026/12/POLITICAL-ALIGNMENT.jpg",
-              "imageAlt": "Post-impeachment: No backlash, just a reshaped political landscape",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "url": "https://www.breitbart.com/immigration/2026/12/18/rubio-somali-refugees-deportation-green-cards/",
+              "source": "Breitbart",
+              "headline": "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards",
+              "excerpt": "Roughly 4,400 Somali nationals admitted to the United States as refugees face potential removal under a determination by Secretary of State Marco Rubio that their presence carries serious adverse foreign policy consequences, officials announced Friday night. The post Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards appeared first on <a rel=\"no",
+              "imageUrl": "https://media.breitbart.com/media/2026/11/may52026-Secretary-State-Marco-Rubio-wh-flickr-640x335.jpg",
+              "imageAlt": "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "http://www.rappler.com/tachyon/2026/12/POLITICAL-ALIGNMENT.jpg",
-          "imageAlt": "Post-impeachment: No backlash, just a reshaped political landscape",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
-          "summary": "A P564-million Tagaytay overpass has provided motorists relief from peak-season bottlenecks. However, a sudden closure and overdue project records have raised questions about delays, safety and transparency.",
-          "links": [
+            },
             {
-              "url": "https://www.rappler.com/philippines/luzon/tagaytay-flyover-motorists-relief-question-closure-delays/",
-              "source": "Rappler World",
-              "headline": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
-              "excerpt": "The P564-million overpass eases peak-season bottlenecks, but a sudden closure and overdue project records have raised safety and transparency concerns",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Tagaytay-Flyover-Picture-from-Aniela-Tolentinos-IG.jpg",
-              "imageAlt": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
+              "url": "https://www.dailywire.com/news/rubio-triggers-deportation-push-against-thousands-of-somali-refugees",
+              "source": "Daily Wire",
+              "headline": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
+              "excerpt": "The State Department invoked a federal immigration policy Friday that could lead to the deportation of thousands of Somali nationals living in the United States. Secretary of State Marco Rubio determined that scores of Somali nationals who entered the country as refugees pose national security concerns to the United States. “Tonight, @SecRubio, using authorities granted ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1450722377-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
               "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Tagaytay-Flyover-Picture-from-Aniela-Tolentinos-IG.jpg",
-          "imageAlt": "Motorists welcome relief, but question Tagaytay flyover’s closure, delays",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "[Vantage Point] PAL owes its passengers more than an apology",
-          "summary": "A Rappler opinion piece argues that Philippine Airlines owes passengers more than an apology when service fails. It calls on the airline’s board to respond to disruptions with the same urgency the company applies to collecting fares.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-philippine-airlines-owes-passengers-more-than-apology/",
-              "source": "Rappler World",
-              "headline": "[Vantage Point] PAL owes its passengers more than an apology",
-              "excerpt": "PAL has perfected collecting fares before takeoff. Its board owes passengers the same urgency when service breaks down.",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
-              "imageAlt": "[Vantage Point] PAL owes its passengers more than an apology",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/naia-philippine-airlines-plane-runway-closed-1.jpg",
-          "imageAlt": "[Vantage Point] PAL owes its passengers more than an apology",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
-          "summary": "Rappler’s fact-check says a 15-vote conviction in Sara Duterte’s impeachment trial would be legal. It notes that the impeachment court lowered the conviction threshold on September 23 to at least 14 votes.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/newsbreak/fact-check/conviction-votes-sara-duterte-impeachment-legal/",
-              "source": "Rappler World",
-              "headline": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
-              "excerpt": "On September 23, the impeachment court lowered the conviction voting threshold to at least 14 votes",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-26-1.jpg",
-              "imageAlt": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
               "confidence": "high",
               "reliability": "high",
               "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
@@ -867,26 +284,190 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/fact-check-full-post-26-1.jpg",
-          "imageAlt": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
-          "imageCredit": "Rappler"
+          "imageUrl": "https://media.breitbart.com/media/2026/11/may52026-Secretary-State-Marco-Rubio-wh-flickr-640x335.jpg",
+          "imageAlt": "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards",
+          "imageCredit": "Breitbart"
+        },
+        {
+          "title": "Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter",
+          "summary": "Minnesota’s 2027 legislative calendar names breaks for Eid and Passover but does not use the word “Easter,” according to Breitbart and Fox News. The omission has prompted criticism from politicians and others who argue that the Christian holiday should also be explicitly named.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/18/minnesota-legislature-names-eid-and-passover-breaks-for-2027-but-not-easter/",
+              "source": "Breitbart",
+              "headline": "Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter",
+              "excerpt": "The Minnesota Legislature's 2027 session calendar names a break for Eid and a break for Passover but makes no mention of Easter, according to the schedule legislative leaders set Tuesday. The post Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter appeared first on <a rel=\"nofollow\" href=\"https://www.breitbart.",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/Pope-Leo-Easter-Celebration-640x335.jpeg",
+              "imageAlt": "Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.foxnews.com/politics/politicians-raise-alarm-minnesota-omits-word-easter-keeps-eid-session-break-list-wake-up",
+              "source": "Fox News",
+              "headline": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
+              "excerpt": "People sound the alarm about the Minnesota state legislature not including the word \"Easter\" in its list of legislative breaks for the 2027 session.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pete-hegseth-2-1.png?ve=1&tl=1",
+              "imageAlt": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/Pope-Leo-Easter-Celebration-640x335.jpeg",
+          "imageAlt": "Minnesota Legislature Names Eid and Passover Breaks for 2027, But Not Easter",
+          "imageCredit": "Breitbart"
         }
       ]
     },
     {
-      "name": "Business / Finance",
+      "name": "Australia",
       "stories": [
         {
-          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "summary": "Lutnick says chipmakers will be required to add technology that can disable export-controlled chips and GPUs smuggled into China. The proposed software would make the hardware unusable if it reached a banned location.",
+          "title": "Scotland’s NHS scandal shames the SNP",
+          "summary": "The story title characterises a Scottish NHS controversy as a scandal for the SNP. However, its only attached Spectator Australia link concerns the final season of ‘Line of Duty’ and says the programme stopped reflecting modern Britain, so the supplied source material does not provide further details about the NHS claim.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+              "url": "https://www.spectator.com.au/2026/12/line-of-duty-stopped-reflecting-modern-britain-years-ago/",
+              "source": "Spectator Australia",
+              "headline": "Line of Duty stopped reflecting modern Britain years ago",
+              "excerpt": "The news that the forthcoming seventh season of Line of Duty is to be its last will be a disappointment… The post Line of Duty stopped reflecting modern Britain years ago appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/is-this-the-end-of-b",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/581781.jpg",
+              "imageAlt": "Line of Duty stopped reflecting modern Britain years ago",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/581781.jpg",
+          "imageAlt": "Line of Duty stopped reflecting modern Britain years ago",
+          "imageCredit": "Spectator Australia"
+        },
+        {
+          "title": "Onshore fuel requirements to be lifted from next year",
+          "summary": "Australia’s onshore fuel-stock requirements for importers and refiners will return to normal in February, then be reduced by two to three days in July. The energy minister announced the change while expressing confidence that fuel supplies would remain secure through Christmas.",
+          "links": [
+            {
+              "url": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866",
+              "source": "ABC Australia",
+              "headline": "Onshore fuel requirements to be lifted from next year",
+              "excerpt": "Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/45b417ce8fcf0b52e8be4bf16ce6bf26?impolicy=wcms_crop_resize&cropH=2880&cropW=5120&xPos=0&yPos=1&width=862&height=485",
+              "imageAlt": "Onshore fuel requirements to be lifted from next year",
+              "outlet": "ABC News",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/45b417ce8fcf0b52e8be4bf16ce6bf26?impolicy=wcms_crop_resize&cropH=2880&cropW=5120&xPos=0&yPos=1&width=862&height=485",
+          "imageAlt": "Onshore fuel requirements to be lifted from next year",
+          "imageCredit": "ABC News"
+        },
+        {
+          "title": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+          "summary": "New Victorian Labor leader Gabrielle Williams has outlined a plan to rebuild the party’s relationship with its base after a major election defeat. In an interview with Guardian Australia, Williams also discussed her responsibility for the loss at last month’s election.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/global/video/2026/dec/18/labors-new-leader-in-victoria-outlines-vision-to-get-alp-back-in-touch-with-its-base-video",
+              "source": "The Guardian Australia",
+              "headline": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+              "excerpt": "After one of the greatest electoral defeats in Labor's history, the new Victorian party leader Gabrielle Williams talks exclusively to Guardian Australia's state correspondent Benita Kolovos. Williams opens up about her responsibility for the resounding loss at last month's election and outlines her vision to rebuild Labor loyalty among its base <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-depu",
+              "imageUrl": "https://i.guim.co.uk/img/media/a1d55db79f7fc9626792d58ee6f2058b731e7024/311_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=30da62b955880bee07f22f657007dd17",
+              "imageAlt": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/a1d55db79f7fc9626792d58ee6f2058b731e7024/311_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=30da62b955880bee07f22f657007dd17",
+          "imageAlt": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Louise Haigh’s failed pantomime dame act",
+          "summary": "The story title criticises Louise Haigh’s political performance. Its only attached Spectator Australia link instead discusses Australia’s economic malaise and a proposed return to a past formula for prosperity, leaving no supplied detail that substantiates the title’s specific claim.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/australias-forgotten-formula-for-prosperity/",
+              "source": "Spectator Australia",
+              "headline": "Australia’s forgotten formula for prosperity",
+              "excerpt": "Since the turn of the decade, Australia has endured a sense of economic malaise against which it long thought itself… The post Australia’s forgotten formula for prosperity appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/albanese-and-chalmers-are-turnin",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2022/12/john-howard2.jpg",
+              "imageAlt": "Australia’s forgotten formula for prosperity",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2022/12/john-howard2.jpg",
+          "imageAlt": "Australia’s forgotten formula for prosperity",
+          "imageCredit": "Spectator Australia"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "title": "The best gadgets to make traveling easier this holiday season",
+          "summary": "TechCrunch has compiled a holiday-season guide to gadgets and accessories intended to make travel easier. The recommendations focus on improving comfort and convenience during stressful long-haul flights and road trips.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
               "source": "TechCrunch",
-              "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-              "excerpt": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-              "imageAlt": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+              "headline": "The best gadgets to make traveling easier this holiday season",
+              "excerpt": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
+              "imageAlt": "The best gadgets to make traveling easier this holiday season",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -900,21 +481,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-          "imageAlt": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
+          "imageAlt": "The best gadgets to make traveling easier this holiday season",
           "imageCredit": "TechCrunch"
         },
         {
-          "title": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-          "summary": "The Guardian reports that prominent Silicon Valley figures are softening previously hardline right-wing positions after a Democratic electoral wave. Elon Musk, who once called himself “dark, gothic Maga,” now says he is not sure what Maga means and feels foolish about some of his political spending.",
+          "title": "‘It’s me but not me’: can AI give good beauty advice?",
+          "summary": "The Guardian tests whether Claude, ChatGPT and Gemini can provide useful beauty and makeover advice. The experiment begins with a selfie and a request for non-surgical ways to look younger and healthier, examining the appeal and trustworthiness of readily available, low-judgment chatbot guidance.",
           "links": [
             {
-              "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms",
+              "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
               "source": "The Guardian Technology",
-              "headline": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-              "excerpt": "From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thousands of people in New York City and proudly told them: “I’m not just Maga. I’m dark, gothic Maga.” On Wednesday, Musk spoke with much less conviction. “I’m not Maga,” he said. “Well, at least I’m not sure what Maga means.” The richest person in the world added he felt “foolish” for spending so",
-              "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
-              "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+              "headline": "‘It’s me but not me’: can AI give good beauty advice?",
+              "excerpt": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the un",
+              "imageUrl": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
+              "imageAlt": "‘It’s me but not me’: can AI give good beauty advice?",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -928,21 +509,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/5f6eeefbb8b785df9624aa30929b8131436bb7a8/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8948f6b51100618a30a755c73745db1f",
-          "imageAlt": "Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+          "imageUrl": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
+          "imageAlt": "‘It’s me but not me’: can AI give good beauty advice?",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "Doctors fear AI could hurt patients, but they’re still training it",
-          "summary": "Doctors are helping train AI systems to produce expert-approved answers, interpret medical scans and assist with diagnoses even as they worry the technology could harm patients. Radiologist Jeffrey Huang says he spends about 20 hours a week training models on CT and MRI interpretation in an effort to improve their safety and patient care.",
+          "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+          "summary": "Elliot Callender, 22, ended a nearly four-week hunger strike outside Anthropic’s San Francisco headquarters over AI safety standards. He said an OpenAI and Hugging Face hack inspired him to devote his time to activism, and a sign at the protest marked its 25th day.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+              "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
               "source": "The Guardian Technology",
-              "headline": "Doctors fear AI could hurt patients, but they’re still training it",
-              "excerpt": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. <a h",
-              "imageUrl": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
-              "imageAlt": "Doctors fear AI could hurt patients, but they’re still training it",
+              "headline": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+              "excerpt": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery sk",
+              "imageUrl": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
+              "imageAlt": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -956,21 +537,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
-          "imageAlt": "Doctors fear AI could hurt patients, but they’re still training it",
+          "imageUrl": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
+          "imageAlt": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
-          "summary": "A Guardian and SVT investigation says crypto casino Rainbet is making money from toxic online content while operating with lax safety controls. The report says the platform risks facilitating money laundering and highlights influencer events in which online racial tensions spilled into violence.",
+          "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+          "summary": "Leading modelling agencies say fashion brands are replacing some human bookings with AI-generated images as they seek to reduce costs. They are calling for mandatory disclosure when advertised models do not exist, after a Guardian investigation found that Asos had used some AI-generated models without telling shoppers.",
           "links": [
             {
-              "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+              "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
               "source": "The Guardian Technology",
-              "headline": "Betting on rage: the rogue gambling website making millions off toxic online content",
-              "excerpt": "Crypto casino Rainbet operates with lax safety controls and risks money laundering, Guardian and SVT investigation suggests It was around midnight when the fists began to fly, as simmering racial tension boiled over into outright violence. HSTikkyTokky, a divisive social media star with more than half a million followers, whose real name is Harrison Sullivan, had invited fellow influencers to face off in a boxing ring in Kilkenny, Ireland. <a href=\"https://www.theguardian.com/",
-              "imageUrl": "https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=5ccc6cba9285272dbebd712421738b20",
-              "imageAlt": "Betting on rage: the rogue gambling website making millions off toxic online content",
+              "headline": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+              "excerpt": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they a",
+              "imageUrl": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
+              "imageAlt": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -984,21 +565,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/24eea1b769f61223bde450462027a785135f5eb8/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=5ccc6cba9285272dbebd712421738b20",
-          "imageAlt": "Betting on rage: the rogue gambling website making millions off toxic online content",
+          "imageUrl": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
+          "imageAlt": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "What needs to be done to keep your data safe? – podcast",
-          "summary": "A Guardian podcast examines responsibility for protecting Australians’ data after a wave of cyberattacks. Reported effects include empty supermarket shelves, corporate breach notices and confirmation from Australia Post that hackers obtained parcel-delivery preference information.",
+          "title": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
+          "summary": "Powerhouse Parramatta in Sydney has buried a time capsule containing 100 objects to mark the museum’s opening, with plans to reopen it in 2126. Contributions from scientists, students, entrepreneurs and the public include native seeds, a 3D-printed Minecraft sword and the first publicly released SARS-CoV-2 genome sequence.",
           "links": [
             {
-              "url": "https://www.theguardian.com/australia-news/audio/2026/dec/15/australia-cyber-attacks-keeping-your-data-safe-full-story-podcast",
+              "url": "https://www.theguardian.com/culture/gallery/2026/dec/19/sydney-powerhouse-time-capsule-100-objects-to-be-opened-in-2126",
               "source": "The Guardian Technology",
-              "headline": "What needs to be done to keep your data safe? – podcast",
-              "excerpt": "Over the past two weeks, we’ve witnessed a relentless wave of cyber-attacks ripping through Australia and through your data. For millions of Australians, the fallout isn’t just abstract lines of code. It has resulted in empty supermarket shelves, apology emails from companies confirming data was breached, and even Australia Post confirming that yes, hackers now know just where you’d like your parcels left. So who is responsible when our data is sold online to scammers? Mat",
-              "imageUrl": "https://i.guim.co.uk/img/media/6f62d8c4a92f672bbc14d19206f4f683f8456b77/313_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=39698f637310485bef0ffe3e45eeec19",
-              "imageAlt": "What needs to be done to keep your data safe? – podcast",
+              "headline": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
+              "excerpt": "Sydney’s Powerhouse Parramatta has sealed and buried a time capsule of 100 objects, which will be reopened in 100 years. Items were donated by scientists, researchers, students, entrepreneurs and members of the public to mark the opening of the museum. Here’s a peek at what’s inside – from a packet of native seeds and a 3D printed Minecraft sword to the first publicly released genome sequence of SARS-CoV-2 Check out Powerhouse Parramatta’s <a href=\"https://powerhouse.com.au/stor",
+              "imageUrl": "https://i.guim.co.uk/img/media/65b482edbdbc2b7e2eb8b16c91e3f9d3f7376053/0_2286_5854_4683/master/5854.jpg?width=140&quality=85&auto=format&fit=max&s=90ffd75144ef058f2e33f9e0eb945f4b",
+              "imageAlt": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -1007,13 +588,303 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/6f62d8c4a92f672bbc14d19206f4f683f8456b77/313_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=39698f637310485bef0ffe3e45eeec19",
-          "imageAlt": "What needs to be done to keep your data safe? – podcast",
+          "imageUrl": "https://i.guim.co.uk/img/media/65b482edbdbc2b7e2eb8b16c91e3f9d3f7376053/0_2286_5854_4683/master/5854.jpg?width=140&quality=85&auto=format&fit=max&s=90ffd75144ef058f2e33f9e0eb945f4b",
+          "imageAlt": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "Filipino engineer swaps labor camps for Dubai radio",
+          "summary": "Bataan mechanical-engineering graduate Loyd Arago left a job involving 12-hour shifts and isolated labour camps in the United Arab Emirates to work in Dubai radio. As “Papsi Loyd,” he has become a voice of comfort for homesick overseas Filipino workers.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/profiles/filipino-engineer-loyd-arago-radio-jock-dubai/",
+              "source": "Rappler World",
+              "headline": "Filipino engineer swaps labor camps for Dubai radio",
+              "excerpt": "After enduring 12-hour shifts and isolated labor camps in the United Arab Emirates, Bataan mechanical engineering graduate Loyd Arago walks away from his job to become ‘Papsi Loyd,’ a voice of comfort for homesick OFWs",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Loyd-Arago-Dubai.jpg",
+              "imageAlt": "Filipino engineer swaps labor camps for Dubai radio",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Loyd-Arago-Dubai.jpg",
+          "imageAlt": "Filipino engineer swaps labor camps for Dubai radio",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "The Philippines’ journey to the Oscars, then and now",
+          "summary": "The Philippines has reached the Oscars shortlist for the first time in 70 years with ‘Filipiñana’ and ‘Agapito.’ Rappler traces the difficult path that led to the country’s milestone.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/human-interest/philippines-oscars-journey-fiipinana-agapito-2027/",
+              "source": "Rappler World",
+              "headline": "The Philippines’ journey to the Oscars, then and now",
+              "excerpt": "The Philippines advances to the Oscars shortlist for the very first time in 70 years with 'Filipiñana' and 'Agapito.' But the path it took to get there hadn't been easy.",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/03/Screenshot-2026-03-05-at-7.18.47-PM.jpg",
+              "imageAlt": "The Philippines’ journey to the Oscars, then and now",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/03/Screenshot-2026-03-05-at-7.18.47-PM.jpg",
+          "imageAlt": "The Philippines’ journey to the Oscars, then and now",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "National Artist for Music Fides Cuyugan-Asensio dies at 97",
+          "summary": "Philippine National Artist for Music Fides Cuyugan-Asensio has died at 97. Known as the “grand dame of the Philippine stage,” the coloratura soprano was the first Filipino accepted into the Curtis Institute of Music.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/obituary/national-artist-fides-cuyugan-asensio-dies/",
+              "source": "Rappler World",
+              "headline": "National Artist for Music Fides Cuyugan-Asensio dies at 97",
+              "excerpt": "Known as the 'grand dame of the Philippine stage,' Asensio was the first Filipino to have been accepted into the Curtis Institute of Music as a coloratura soprano",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/fides-asensio.jpg",
+              "imageAlt": "National Artist for Music Fides Cuyugan-Asensio dies at 97",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/fides-asensio.jpg",
+          "imageAlt": "National Artist for Music Fides Cuyugan-Asensio dies at 97",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "UP’s Tanghal Tertulia recognized in 39th Aliw Awards",
+          "summary": "The University of the Philippines’ annual Tanghal Tertulia cultural showcase has received recognition at the 39th Aliw Awards. Rappler says the distinction highlights the value of free, university-led live performances.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/bulletin-board/contests-awards/university-philippines-tanghal-tertulia-recognized-aliw-2026/",
+              "source": "Rappler World",
+              "headline": "UP’s Tanghal Tertulia recognized in 39th Aliw Awards",
+              "excerpt": "The University of the Philippines' annual cultural showcase earns another distinction, affirming the value of free, university-led live performances",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-19-at-1.30.17-PM.png",
+              "imageAlt": "UP’s Tanghal Tertulia recognized in 39th Aliw Awards",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-19-at-1.30.17-PM.png",
+          "imageAlt": "UP’s Tanghal Tertulia recognized in 39th Aliw Awards",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "The week in photos: December 12-18, 2026",
+          "summary": "Rappler’s weekly photo collection recaps events from December 12 to 18, 2026. The selection spans news, sports, lifestyle, entertainment and human-interest images from the Philippines and around the world.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/the-week-in-photos-december-12-18-2026/",
+              "source": "Rappler World",
+              "headline": "The week in photos: December 12-18, 2026",
+              "excerpt": "A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/migz-zubiri-sara-duterte-impeachment-december-17-2026-004-scaled.jpg",
+              "imageAlt": "The week in photos: December 12-18, 2026",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/migz-zubiri-sara-duterte-impeachment-december-17-2026-004-scaled.jpg",
+          "imageAlt": "The week in photos: December 12-18, 2026",
+          "imageCredit": "Rappler"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "summary": "AdvancedMD took healthcare software used by 65,000 providers offline because of what it called a security concern. By the second day of the outage, users faced disrupted access to patient records, electronic prescribing, telehealth, scheduling and billing.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+              "source": "TechCrunch",
+              "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+              "excerpt": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+              "imageAlt": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+          "imageAlt": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+          "summary": "In a Senate-floor argument, Bernie Sanders described the rapid growth of artificial intelligence as a national emergency and urged lawmakers to act on warnings from scientists and experts. He said AI threatens millions of jobs, privacy rights and emotional wellbeing, and could pose broader risks to humanity.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
+              "source": "The Guardian Technology",
+              "headline": "Let me be clear: AI is a national emergency",
+              "excerpt": "On the Senate floor, Sanders urged lawmakers to take the warnings of scientists and experts seriously, and to act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many millions of jobs. It poses a threat to privacy rights in America. It poses a threat to the emotional well",
+              "imageUrl": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
+              "imageAlt": "Let me be clear: AI is a national emergency | Bernie Sanders",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
+          "imageAlt": "Let me be clear: AI is a national emergency | Bernie Sanders",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+          "summary": "In a Guardian commentary, Julia Carrie Wong argues that probabilistic thinking has become uncomfortably pervasive across prediction markets, large language models, Spotify and debates about AI doom. She points to the Golden Globes’ incorporation of Polymarket odds as one example of probability moving into everyday culture.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
+              "source": "The Guardian Technology",
+              "headline": "Probability has become a menace - but I refuse to be predicted",
+              "excerpt": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds directly into",
+              "imageUrl": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=ea1fca63509c0bfc8ace8216e47fac80",
+              "imageAlt": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=ea1fca63509c0bfc8ace8216e47fac80",
+          "imageAlt": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Anthropic paid UK staff £1.2m on average last year",
+          "summary": "Anthropic spent £120.8 million on 103 UK employees in 2025, an average package of about £1.2 million each. The Guardian reports that this was almost double the previous year’s average of £560,000, reflecting intense salary growth in artificial intelligence.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+              "source": "The Guardian Technology",
+              "headline": "Anthropic paid UK staff £1.2m on average last year",
+              "excerpt": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue rea",
+              "imageUrl": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+              "imageAlt": "Anthropic paid UK staff £1.2m on average last year",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+          "imageAlt": "Anthropic paid UK staff £1.2m on average last year",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+          "summary": "The Guardian’s fitness expert tested 13 indoor exercise bikes, ranging from basic studio models to gym-quality machines. The guide identifies which options are worth the floor space for home workouts and spin sessions.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
+              "source": "The Guardian Technology",
+              "headline": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+              "excerpt": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in myriad ways, whether it’s the <a href=\"https://www.theguardian.com/environment/2026/may/31/why-being-outdoors-in-nature-means-so-much-to",
+              "imageUrl": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1",
+              "imageAlt": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1",
+          "imageAlt": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
           "imageCredit": "The Guardian"
         }
       ]
