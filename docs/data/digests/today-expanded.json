@@ -1,107 +1,25 @@
 {
-  "id": "2026-12-20-expanded",
-  "date": "2026-12-20",
+  "id": "2026-12-21-expanded",
+  "date": "2026-12-21",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-20T12:30:48.011793",
+  "generatedAt": "2026-12-21T03:00:50.040998",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-20T12:30:48",
+  "updatedAt": "2026-12-21T03:00:50",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
-          "summary": "A U.S. military strike on a vessel allegedly linked to drug trafficking in the eastern Pacific left three people alive. U.S. Southern Command described those aboard as suspected traffickers, while reports said Colombia led the rescue near its coast.",
+          "title": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. — Netanyahu Vows to Fight ‘Everywhere’",
+          "summary": "Tens of thousands of Israelis demonstrated in central Tel Aviv against Prime Minister Gadi Eisenkot’s government after calls from former prime minister Benjamin Netanyahu, who vowed to continue the fight against it. The protest turned violent, and the Washington Times reported that more than five dozen police and protesters were injured. Eisenkot condemned the violence and said his government would not surrender.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Three survivors rescued after US boat strike in Pacific",
-              "excerpt": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b26f26329d52-1797714531.jpg?resize=1920%2C1440",
-              "imageAlt": "Three survivors rescued after US boat strike in Pacific",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/us/three-narco-terrorists-survive-us-military-strike-suspected-drug-boat-rare-rescue",
-              "source": "Fox News",
-              "headline": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
-              "excerpt": "U.S. Southern Command says three suspected narco-terrorists survived a strike on a drug boat in the Eastern Pacific, as Colombia led the rescue.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/southcom-drug-boat-strike-aftermath-dec-18-2026-1.jpg?ve=1&tl=1",
-              "imageAlt": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
-              "source": "Washington Examiner",
-              "headline": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
-              "excerpt": "Three people survived a U.S. strike on an alleged drug-smuggling boat off the coast of Colombia on Friday, according to U.S. officials. “On December 18, under the direction of #SOUTHCOM, Joint Task Force Western Hemisphere executed a kinetic strike on a low-profile vessel operating along established narco-trafficking routes in the Eastern Pacific,” Southern Command said […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/09/Screenshot-2026-09-10-at-12.55.47-AM-e1789016221682.png?w=1023",
-              "imageAlt": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/19/3-people-survive-us-military-strike-accused-drug-smuggling-vessel/",
-              "source": "Washington Times",
-              "headline": "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
-              "excerpt": "The U.S. military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration's campaign against alleged drug traffickers in Latin America.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/11/28/Air_Force_Hacking_23_85_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b26f26329d52-1797714531.jpg?resize=1920%2C1440",
-          "imageAlt": "Three survivors rescued after US boat strike in Pacific",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
-          "summary": "First lady Melania Trump demanded that Representative Thomas Massie produce a passage from the Epstein files supporting his claim that they contain embarrassing information about her or apologize. She called his accusations and innuendo lies, after Massie alleged that Donald Trump had resisted releasing the files because of material concerning his wife.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
               "source": "BBC World",
-              "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-              "excerpt": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-              "imageAlt": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+              "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+              "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+              "imageAlt": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
               "outlet": "BBC",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -115,12 +33,12 @@
               "quality": "Public broadcaster"
             },
             {
-              "url": "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/",
+              "url": "https://www.breitbart.com/politics/2026/12/19/tens-of-thousands-flood-tel-aviv-in-largest-protest-against-eisenkot-govt-netanyahu-vows-to-fight-everywhere/",
               "source": "Breitbart",
-              "headline": "Melania Trump to Massie: 'Quote a Single Passage' or Apologize for 'Lies'",
-              "excerpt": "First lady Melania Trump challenged Rep. Thomas Massie (R-KY) on Saturday to quote one passage from the Epstein files supporting his claim that the records hold embarrassing information about her, writing that his \"accusations and innuendo are lies.\" The post Melania Trump to Massie: ‘Quote a Single Passage’ or Apologize for ‘Lies’ appeared fi",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/Melania-Trump-Challenges-Thomas-Massie-640x335.jpeg",
-              "imageAlt": "Melania Trump to Massie: 'Quote a Single Passage' or Apologize for 'Lies'",
+              "headline": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. — Netanyahu Vows to Fight ‘Everywhere’",
+              "excerpt": "Tens of thousands of Israelis packed central Tel Aviv Saturday night for the largest demonstration yet against Prime Minister Gadi Eisenkot’s government, as opposition leader Benjamin Netanyahu vowed to fight on until it falls. The post Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Gov",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/tel-aviv-protest-12-19-26-getty-640x335.png",
+              "imageAlt": "Tens of Thousands Flood Tel Aviv in Largest Protest Against Eisenkot Govt. — Netanyahu Vows to Fight ‘Everywhere’",
               "outlet": "Breitbart",
               "sourceBias": "Right",
               "sourceReliability": "low",
@@ -133,13 +51,198 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+              "url": "https://www.washingtontimes.com/news/2026/dec/20/israels-prime-minister-condemns-anti-government-protest-turned/",
+              "source": "Washington Times",
+              "headline": "Israel's prime minister condemns anti-government protest that turned violent",
+              "excerpt": "Israel's new prime minister, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu, in which more than five dozen police and protesters were injured.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/APTOPIX_Israel_Protest_61422_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Israel's prime minister condemns anti-government protest that turned violent",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+          "imageAlt": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "summary": "Vice-President Vance called out hecklers after being booed while speaking at AmericaFest, a conservative conference organised by Turning Point USA. The organisation was previously led by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Vance calls out hecklers as he's booed at conservative conference",
+              "excerpt": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+              "imageAlt": "Vance calls out hecklers as he's booed at conservative conference",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+          "imageAlt": "Vance calls out hecklers as he's booed at conservative conference",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+          "summary": "Russian attacks killed four people in Ukraine’s southeast as strikes hit targets across seven regions, including railway infrastructure in Nikopol. Ukraine meanwhile attacked the Kerch Bridge linking Russia to occupied Crimea for the second time in three days, using drones and missiles.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+              "excerpt": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T085710Z_374581822_RC2MAPA9ZFQU_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1797766949.jpg?resize=1920%2C1440",
+              "imageAlt": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/20/4-killed-russia-ukraine-kyiv-attacks-crimeas-kerch-bridge-200-drones/",
+              "source": "Washington Times",
+              "headline": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+              "excerpt": "Russian attacks killed several people in Ukraine's southeast, officials said Sunday, as Kyiv struck Russia's landmark Kerch Bridge to occupied Crimea for the second time in three days.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/20/Russia_Ukraine_War_8_173_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T085710Z_374581822_RC2MAPA9ZFQU_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-1797766949.jpg?resize=1920%2C1440",
+          "imageAlt": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Senate votes to ban sexual relationships between senators and staff",
+          "summary": "The US Senate unanimously approved a rules change prohibiting senators from having sexual relationships with staffers, interns or other Senate employees. The measure follows a series of misconduct scandals and is part of an effort to modernise congressional workplace policies.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/20/u-s-senators-rule-against-sexual-relations-with-staffers/",
+              "source": "Breitbart",
+              "headline": "U.S. Senators Rule Against Sexual Relations with Staffers",
+              "excerpt": "Enough is enough. That was the message U.S. Senators sought to convey early Sunday morning when they unanimously imposed strict regulations on themselves by voting to prohibit sexual ‌relations with staffers, interns or any other Senate employee in the wake of a slew of misconduct scandals ​in Congress. The post U.S. Senators Rule Against Sexual Relations wit",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/katie-britt-640x335.jpg",
+              "imageAlt": "U.S. Senators Rule Against Sexual Relations with Staffers",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/senate/4840920/senate-ban-sexual-relationships-senators-staff/",
               "source": "Washington Examiner",
-              "headline": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
-              "excerpt": "First lady Melania Trump is demanding an apology from Rep. Thomas Massie (R-KY) after the congressman suggested that unreleased Jeffrey Epstein files could contain potentially embarrassing information about her. In a sharp statement, the first lady directly challenged Massie to produce evidence supporting his remarks, accusing him of spreading falsehoods and using her for political […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/06/AP26126616155927.jpg?w=1024",
-              "imageAlt": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+              "headline": "Senate votes to ban sexual relationships between senators and staff",
+              "excerpt": "The Senate has approved a new ethics rule prohibiting senators from engaging in sexual relationships with their staffers, marking a significant change to workplace conduct standards following a series of misconduct controversies involving members of Congress. The measure passed unanimously by voice vote early Sunday morning as lawmakers worked through an overnight session to conclude […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/01/AP25289720787043.jpg?w=1024",
+              "imageAlt": "Senate votes to ban sexual relationships between senators and staff",
               "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/20/senate-approves-rule-banning-sexual-relations-us-senators-staff/",
+              "source": "Washington Times",
+              "headline": "A new rule bans sexual relations between U.S. senators and staff",
+              "excerpt": "The Senate unanimously approved a rules change early Sunday that would prohibit sexual relations between senators and staff, the latest effort as Congress races to modernize its workplace policies in the aftermath of a series of misconduct scandals.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/20/Nvidia_Congress_8_158_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "A new rule bans sexual relations between U.S. senators and staff",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/katie-britt-640x335.jpg",
+          "imageAlt": "U.S. Senators Rule Against Sexual Relations with Staffers",
+          "imageCredit": "Breitbart"
+        },
+        {
+          "title": "Senate confirms over 100 Trump nominees before Democrats take majority",
+          "summary": "The US Senate confirmed more than 100 of President Donald Trump’s executive-branch nominees in one of the Republican majority’s final acts. Republicans pushed the package through before Democrats take control of the chamber in January.",
+          "links": [
+            {
+              "url": "https://www.washingtonexaminer.com/news/senate/4840896/senate-confirms-over-100-trump-nominees/",
+              "source": "Washington Examiner",
+              "headline": "Senate confirms over 100 Trump nominees before Democrats take majority",
+              "excerpt": "The Senate confirmed more than 100 of President Donald Trump’s executive branch nominees Saturday night, pushing through a sweeping package of appointments before Democrats take control of the chamber in January. The confirmations capped an aggressive push by Senate Republicans to fill key positions across the federal government before the change in party control. Senate […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26335743228044_8db396-e1796409150995.jpg?w=1024",
+              "imageAlt": "Senate confirms over 100 Trump nominees before Democrats take majority",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/20/100-trump-nominees-confirmed-senate-one-republican-majoritys-final/",
+              "source": "Washington Times",
+              "headline": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+              "excerpt": "The Senate on Sunday confirmed more than 100 of President Donald Trump's executive branch nominees as Republicans try to fill as many positions as possible before they lose power at the beginning of next year.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/20/U.S._Capitol_21351_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+              "outlet": "Washington Times",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
               "bias": "Lean Right",
@@ -152,86 +255,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-          "imageAlt": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "imageCredit": "BBC"
+          "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26335743228044_8db396-e1796409150995.jpg?w=1024",
+          "imageAlt": "Senate confirms over 100 Trump nominees before Democrats take majority",
+          "imageCredit": "Washington Examiner"
         },
         {
-          "title": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-          "summary": "Thousands of anti-government protesters were expected in Tel Aviv for Israel's largest rally since Prime Minister Gadi Eisenkot took office earlier in December. Former prime minister Benjamin Netanyahu addressed the protesters, while authorities warned against violence targeting Arab citizens.",
+          "title": "Massie ‘absolutely confident’ Epstein bill legally sound after Trump pushback",
+          "summary": "Representative Thomas Massie said he was “absolutely confident” that the second Epstein transparency measure is constitutional, rejecting objections from President Donald Trump and warnings of legal challenges from Justice Department officials. Massie also described Trump’s veto of the measure as a fundamental break between the president and the Republican Party.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Anti-govt protests erupt in Israel",
-              "excerpt": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-23.57.52-1797724754.png?resize=1200%2C675",
-              "imageAlt": "Anti-govt protests erupt in Israel",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/19/thousands-expected-israels-biggest-protest-yet-since-gadi-eisenkot/",
-              "source": "Washington Times",
-              "headline": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-              "excerpt": "Thousands of anti-government protesters were expected to gather in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, and authorities stepped up their warnings against protest violence targeting Arab citizens.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Israel_Politics_53579_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Thousands are expected in Israel's biggest protest yet since Gadi Eisenkot took office",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-23.57.52-1797724754.png?resize=1200%2C675",
-          "imageAlt": "Anti-govt protests erupt in Israel",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Ukraine Charges Suspect in Kyiv Car Bomb that Killed Military Commander",
-          "summary": "Ukraine's security service says it has identified and charged a man accused of organizing a central Kyiv car bombing that killed a senior military commander and three other people. Ukrainian officials have not named the suspect, who is to face terrorism charges in absentia.",
-          "links": [
-            {
-              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-              "excerpt": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-              "imageAlt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            },
-            {
-              "url": "https://www.breitbart.com/europe/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-military-commander/",
+              "url": "https://www.breitbart.com/clips/2026/12/20/massie-trumps-veto-of-second-epstein-act-was-a-fundamental-break-with-gop/",
               "source": "Breitbart",
-              "headline": "Ukraine Charges Suspect in Kyiv Car Bomb that Killed Military Commander",
-              "excerpt": "Ukraine's security service has charged a man with organizing a bombing in central Kyiv that killed a decorated Ukrainian commander and three other people. The post Ukraine Charges Suspect in Kyiv Car Bomb that Killed Military Commander appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2309369541-2-640x335.jpg",
-              "imageAlt": "Ukraine Charges Suspect in Kyiv Car Bomb that Killed Military Commander",
+              "headline": "Massie: Trump's Veto of Second Epstein Act Was a 'Fundamental Break' with GOP",
+              "excerpt": "Sunday on NBC’s “Meet the Press,” outgoing Rep. Thomas Massie (R-KY) said President Donald Trump’s veto of the second Epstein Transparency Act was a “fundamental break of the GOP from Donald Trump.” Host Kristen Welker said, “President Trump says the The post Massie: Trump’s Veto of Second Epstein Act Was a ‘Fundamental Break’ with GOP appea",
+              "imageUrl": "https://media.breitbart.com/media/2025/07/massie-640x335.jpg",
+              "imageAlt": "Massie: Trump's Veto of Second Epstein Act Was a 'Fundamental Break' with GOP",
               "outlet": "Breitbart",
               "sourceBias": "Right",
               "sourceReliability": "low",
@@ -242,43 +280,15 @@
               "reliability": "low",
               "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-          "imageAlt": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "imageCredit": "BBC"
-        },
-        {
-          "title": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
-          "summary": "A Brazilian Supreme Court justice reduced penalties in 100 cases connected to the January 2023 storming of government buildings in Brasília. The defendants were supporters of former president Jair Bolsonaro convicted over what reports described as an attempted coup.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-              "excerpt": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2737d52ba4e-1797732309.jpg?resize=1920%2C1440",
-              "imageAlt": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/dec/19/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-riot/",
-              "source": "Washington Times",
-              "headline": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
-              "excerpt": "A Brazilian Supreme Court justice on Saturday reduced the sentences for dozens of people convicted in connection with a coup attempt in 2023 by supporters of former President Jair Bolsonaro.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Brazil_Election_48498_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
-              "outlet": "Washington Times",
+              "url": "https://www.washingtonexaminer.com/news/house/4840930/massie-epstein-bill-constitutional-trump/",
+              "source": "Washington Examiner",
+              "headline": "Massie ‘absolutely confident’ Epstein bill legally sound after Trump pushback",
+              "excerpt": "Rep. Thomas Massie (R-KY) said he is “absolutely confident” the Epstein Files Transparency Act II is constitutional, pushing back against President Donald Trump’s objections and warnings from DOJ officials that the law could face legal challenges. Speaking about the legislation, Massie said the measure was necessary because the Department of Justice had failed to comply […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26350801256091.jpg?w=1024",
+              "imageAlt": "Massie ‘absolutely confident’ Epstein bill legally sound after Trump pushback",
+              "outlet": "Washington Examiner",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
               "bias": "Lean Right",
@@ -291,57 +301,39 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2737d52ba4e-1797732309.jpg?resize=1920%2C1440",
-          "imageAlt": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-          "imageCredit": "Al Jazeera"
+          "imageUrl": "https://media.breitbart.com/media/2025/07/massie-640x335.jpg",
+          "imageAlt": "Massie: Trump's Veto of Second Epstein Act Was a 'Fundamental Break' with GOP",
+          "imageCredit": "Breitbart"
         },
         {
-          "title": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
-          "summary": "Secretary of State Marco Rubio invoked immigration authorities that could expose thousands of Somali refugees who have not obtained permanent U.S. status to removal proceedings. The State Department cited national-security and assimilation concerns, and reports said the decision clears the way for the Department of Homeland Security to pursue deportations.",
+          "title": "NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships",
+          "summary": "Romanian President Nicusor Dan accused Russia of carrying out drone attacks on three commercial vessels in the Black Sea. The allegation comes amid concern that Moscow could escalate tensions with Europe to weaken support for Ukraine.",
           "links": [
             {
-              "url": "https://www.dailywire.com/news/rubio-triggers-deportation-push-against-thousands-of-somali-refugees",
-              "source": "Daily Wire",
-              "headline": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
-              "excerpt": "The State Department invoked a federal immigration policy Friday that could lead to the deportation of thousands of Somali nationals living in the United States. Secretary of State Marco Rubio determined that scores of Somali nationals who entered the country as refugees pose national security concerns to the United States. “Tonight, @SecRubio, using authorities granted ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1450722377-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
-              "outlet": "Daily Wire",
+              "url": "https://www.breitbart.com/europe/2026/12/20/nato-member-romania-accuses-russia-of-drone-strikes-on-black-sea-ships/",
+              "source": "Breitbart",
+              "headline": "NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships",
+              "excerpt": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine. The post NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships appeared first on <a rel=\"n",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2221346930-2-640x335.jpg",
+              "imageAlt": "NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships",
+              "outlet": "Breitbart",
               "sourceBias": "Right",
-              "sourceReliability": "medium",
+              "sourceReliability": "low",
               "bias": "Right",
               "alignment": "Right",
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
-              "source": "Washington Examiner",
-              "headline": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
-              "excerpt": "Secretary of State Marco Rubio has cleared the way for the Department of Homeland Security to begin removal proceedings against thousands of Somali refugees who have not obtained U.S. citizenship. In an announcement, the State Department spokesman Dylan Johnson said Rubio invoked authorities under the Immigration and Nationality Act, determining that the continued presence of […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26343765868940.jpg?w=1024",
-              "imageAlt": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/19/trump-announces-major-move-deport-somali-refugees-cites-security-lack/",
+              "url": "https://www.washingtontimes.com/news/2026/dec/20/romanian-president-blames-russia-drone-attacks-3-ships-black-sea/",
               "source": "Washington Times",
-              "headline": "Trump team pushes to boot Somali refugees, citing security, lack of assimilation",
-              "excerpt": "Secretary of State Marco Rubio has determined that Somali refugees who haven't taken steps to become full legal permanent residents can be deported.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/AP78753180785_s1440x806.jpg?dbaf3674222c1973c4237479f03c9a9cd2109044",
-              "imageAlt": "Trump team pushes to boot Somali refugees, citing security, lack of assimilation",
+              "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+              "excerpt": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Belgium_EU_Summit_33651_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
               "outlet": "Washington Times",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -355,55 +347,9 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-1450722377-scaled.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-          "imageAlt": "Rubio Triggers Deportation Push Against Thousands Of Somali Refugees",
-          "imageCredit": "Daily Wire"
-        },
-        {
-          "title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
-          "summary": "Vice President JD Vance's speech at Turning Point USA's AmericaFest was repeatedly interrupted by boos and hecklers. Speaking after damaging Republican midterm losses, Vance presented his vision for a conservative comeback and directly addressed protesters in the crowd.",
-          "links": [
-            {
-              "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
-              "source": "Washington Examiner",
-              "headline": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
-              "excerpt": "Vice President JD Vance was disrupted by hecklers as he took to the stage at Turning Point USA’s AmericaFest conference on Saturday. Against a backdrop of uncertainty over the Republican Party’s future beyond President Donald Trump, Vance’s speech was repeatedly interrupted by hecklers, prompting the vice president to single out protesters in the crowd and […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353742695099-e1797714214156.jpg?w=1024",
-              "imageAlt": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/19/vance-heckled-turning-point-presenting-vision-bruised-gop/",
-              "source": "Washington Times",
-              "headline": "Vance heckled at Turning Point while presenting vision for bruised GOP",
-              "excerpt": "Vice President J.D. Vance on Saturday offered his vision of how the conservative movement can make a comeback after devastating midterm losses in a speech at Turning Point USA's AmericaFest.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Vance_95_99_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Vance heckled at Turning Point while presenting vision for bruised GOP",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353742695099-e1797714214156.jpg?w=1024",
-          "imageAlt": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
-          "imageCredit": "Washington Examiner"
+          "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2221346930-2-640x335.jpg",
+          "imageAlt": "NATO Member Romania Accuses Russia of Drone Strikes on Black Sea Ships",
+          "imageCredit": "Breitbart"
         }
       ]
     },
@@ -412,21 +358,21 @@
       "stories": [
         {
           "title": "Scotland’s NHS scandal shames the SNP",
-          "summary": "The digest title refers to an NHS scandal in Scotland and says it shames the Scottish National Party. The only supplied link instead discusses the television series Line of Duty, arguing that it stopped reflecting modern Britain and reporting that its forthcoming seventh season will be its last.",
+          "summary": "The story title refers to an NHS scandal in Scotland and criticism of the SNP, but the only linked item concerns the killing of chef Jacky Liang on a Brooklyn subway platform. That linked report says the killing prompted hundreds of rallies and a wider reckoning over law and order, so it does not provide supporting details for the titled NHS story.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/line-of-duty-stopped-reflecting-modern-britain-years-ago/",
+              "url": "https://www.spectator.com.au/2026/12/jacky-liangs-murder-has-forced-a-reckoning-over-law-and-order/",
               "source": "Spectator Australia",
-              "headline": "Line of Duty stopped reflecting modern Britain years ago",
-              "excerpt": "The news that the forthcoming seventh season of Line of Duty is to be its last will be a disappointment… The post Line of Duty stopped reflecting modern Britain years ago appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/is-this-the-end-of-b",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/581781.jpg",
-              "imageAlt": "Line of Duty stopped reflecting modern Britain years ago",
+              "headline": "Jacky Liang’s murder has forced a reckoning over law and order",
+              "excerpt": "The horrific killing of Chef Jacky Liang on a Brooklyn subway platform has spawned a movement: hundreds of rallies and… The post Jacky Liang’s murder has forced a reckoning over law and order appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/20",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2310194854.jpg",
+              "imageAlt": "Jacky Liang’s murder has forced a reckoning over law and order",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "article-text: Right cue(s): (border security|illegal immigration|tough on crime|law and order)",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
@@ -434,21 +380,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/581781.jpg",
-          "imageAlt": "Line of Duty stopped reflecting modern Britain years ago",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2310194854.jpg",
+          "imageAlt": "Jacky Liang’s murder has forced a reckoning over law and order",
           "imageCredit": "Spectator Australia"
         },
         {
-          "title": "Baby's death sparks call for better maternity ward support for mothers",
-          "summary": "The death of a baby has prompted calls for better support for mothers in public-hospital maternity wards. Some hospitals prevent partners or other support people from staying overnight under visiting-hours policies, prompting questions about whether that is best practice.",
+          "title": "Australian astronaut 'deeply disappointed' after failed space flight bid",
+          "summary": "Australian astronaut Katherine Bennell-Pegg said she was deeply disappointed after an unsuccessful bid for a space flight. She said she would continue advocating for investment in space and had hoped her astronaut training would mark a beginning for Australia rather than a culmination.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434",
+              "url": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480",
               "source": "ABC Australia",
-              "headline": "Baby's death sparks call for better maternity ward support for mothers",
-              "excerpt": "Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/7fd871bbcd0d67c400c060c247891a2e?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=0&width=862&height=485",
-              "imageAlt": "Baby's death sparks call for better maternity ward support for mothers",
+              "headline": "Australian astronaut 'deeply disappointed' after failed space flight bid",
+              "excerpt": "Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training \"would be the beginning of something for Australia, rather than the culmination of it\".",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/85711adfc07adfd714a2645a4fe223e3?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485",
+              "imageAlt": "Australian astronaut 'deeply disappointed' after failed space flight bid",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -463,21 +409,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/7fd871bbcd0d67c400c060c247891a2e?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=0&width=862&height=485",
-          "imageAlt": "Baby's death sparks call for better maternity ward support for mothers",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/85711adfc07adfd714a2645a4fe223e3?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485",
+          "imageAlt": "Australian astronaut 'deeply disappointed' after failed space flight bid",
           "imageCredit": "ABC News"
         },
         {
-          "title": "Ellen Sandell hails ‘historic’ Greens rise to Victorian opposition – video",
-          "summary": "The Victorian Greens are on track to become the official state opposition after winning more lower-house seats than Labor in Saturday's election. Leader Ellen Sandell called the result historic and presented the party as a progressive alternative to the Liberals and One Nation, while criticizing the premier's removal of Aboriginal and Torres Strait Islander flags from official premises.",
+          "title": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+          "summary": "New Victorian Labor leader Gabrielle Williams has outlined a plan to rebuild the party’s connection with its base after a historic electoral defeat. In an interview with Guardian Australia, she accepted responsibility for the scale of the loss and discussed restoring Labor loyalty.",
           "links": [
             {
-              "url": "https://www.theguardian.com/australia-news/video/2026/dec/02/ellen-sandell-hails-historic-greens-rise-to-victorian-opposition-video",
+              "url": "https://www.theguardian.com/global/video/2026/dec/18/labors-new-leader-in-victoria-outlines-vision-to-get-alp-back-in-touch-with-its-base-video",
               "source": "The Guardian Australia",
-              "headline": "Ellen Sandell hails ‘historic’ Greens rise to Victorian opposition – video",
-              "excerpt": "The Victorian Greens are on track to become the official opposition in state parliament after winning more lower house seats than Labor in Saturday's election. The party's leader, Ellen Sandell, says this is an 'exciting' and 'historic' outcome and that the Greens will be a ‘progressive government’ alternative, taking the fight to the Liberals and One Nation. She also condemns the decision by the premier, Jess Wilson, to remove the Aboriginal and Torres Strait Islander flags from official pre",
-              "imageUrl": "https://i.guim.co.uk/img/media/60576ba05874b6a76f43d823c267c07cd912a29a/1139_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=9664d7e27a1ffb6d60bc25713e1abe44",
-              "imageAlt": "Ellen Sandell hails ‘historic’ Greens rise to Victorian opposition – video",
+              "headline": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+              "excerpt": "After one of the greatest electoral defeats in Labor's history, the new Victorian party leader Gabrielle Williams talks exclusively to Guardian Australia's state correspondent Benita Kolovos. Williams opens up about her responsibility for the resounding loss at last month's election and outlines her vision to rebuild Labor loyalty among its base <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-depu",
+              "imageUrl": "https://i.guim.co.uk/img/media/a1d55db79f7fc9626792d58ee6f2058b731e7024/311_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=30da62b955880bee07f22f657007dd17",
+              "imageAlt": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -491,21 +437,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/60576ba05874b6a76f43d823c267c07cd912a29a/1139_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=9664d7e27a1ffb6d60bc25713e1abe44",
-          "imageAlt": "Ellen Sandell hails ‘historic’ Greens rise to Victorian opposition – video",
+          "imageUrl": "https://i.guim.co.uk/img/media/a1d55db79f7fc9626792d58ee6f2058b731e7024/311_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=30da62b955880bee07f22f657007dd17",
+          "imageAlt": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "Louise Haigh’s failed pantomime dame act",
-          "summary": "The digest title characterizes Louise Haigh's performance as a failed pantomime-dame act. The only supplied link instead concerns Australia's economic malaise and argues that the country has forgotten a formula that previously supported prosperity.",
+          "title": "The fatal conceit of central banking",
+          "summary": "The story title concerns central banking, but the only linked item is about England preparing to face South Africa in the first of three Test cricket matches in Johannesburg. Because the linked headline and excerpt contain no material about central banking, they do not substantiate the titled story.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/australias-forgotten-formula-for-prosperity/",
+              "url": "https://www.spectator.com.au/2026/12/are-england-ready-to-face-the-worlds-best-test-cricketers/",
               "source": "Spectator Australia",
-              "headline": "Australia’s forgotten formula for prosperity",
-              "excerpt": "Since the turn of the decade, Australia has endured a sense of economic malaise against which it long thought itself… The post Australia’s forgotten formula for prosperity appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/albanese-and-chalmers-are-turnin",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2022/12/john-howard2.jpg",
-              "imageAlt": "Australia’s forgotten formula for prosperity",
+              "headline": "Are England ready to face the world’s best Test cricketers?",
+              "excerpt": "The first of England’s three Test matches against South Africa begins in Johannesburg on Thursday. There are reasons for optimism.… The post Are England ready to face the world’s best Test cricketers? appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_1010746272.jpg",
+              "imageAlt": "Are England ready to face the world’s best Test cricketers?",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -519,8 +465,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2022/12/john-howard2.jpg",
-          "imageAlt": "Australia’s forgotten formula for prosperity",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_1010746272.jpg",
+          "imageAlt": "Are England ready to face the world’s best Test cricketers?",
           "imageCredit": "Spectator Australia"
         }
       ]
@@ -529,16 +475,16 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "summary": "An FAA air traffic controller says the rapid introduction of an artificial-intelligence tool called SMART has left controllers confused and frustrated. The whistleblower described the rollout as a hasty integration into air-traffic operations.",
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "summary": "Andreessen Horowitz’s Martin Casado is building a persistent AI-driven world inspired by Westworld. He has also turned his home over to a system called Grokbot to create what TechCrunch describes as a “Weird Science” house.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+              "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
               "source": "TechCrunch",
-              "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-              "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-              "imageAlt": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+              "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+              "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+              "imageAlt": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -552,21 +498,21 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-          "imageAlt": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+          "imageAlt": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
           "imageCredit": "TechCrunch"
         },
         {
-          "title": "‘It’s me but not me’: can AI give good beauty advice?",
-          "summary": "A Guardian feature tests beauty advice from Claude, ChatGPT and Gemini by asking how to look younger and healthier without surgery. It examines whether readily available, low-judgment makeover suggestions from AI can be trusted, particularly when the systems receive only a selfie and limited context.",
+          "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+          "summary": "AI is making it easier for scammers to impersonate family members and pressure people into sending money. A pre-agreed family safe word can provide a simple identity check: if the caller cannot give it, the request may be fraudulent.",
           "links": [
             {
-              "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+              "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
               "source": "The Guardian Technology",
-              "headline": "‘It’s me but not me’: can AI give good beauty advice?",
-              "excerpt": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the un",
-              "imageUrl": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
-              "imageAlt": "‘It’s me but not me’: can AI give good beauty advice?",
+              "headline": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+              "excerpt": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line goes dead. <a href=\"https://www.theguardian.com/money/2026/dec/20/family-safe-word",
+              "imageUrl": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
+              "imageAlt": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -580,21 +526,311 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
-          "imageAlt": "‘It’s me but not me’: can AI give good beauty advice?",
+          "imageUrl": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
+          "imageAlt": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-          "summary": "Cybersecurity professionals report a sharp rise in incidents involving AI systems capable of directing hacking attacks. Firms helping organizations respond say they are maxed out, with one industry executive warning that companies face a very rough year.",
+          "title": "Stage Tour review – Guitar Hero revival hits a bum note",
+          "summary": "Stage Tour attempts to revive the plastic-instrument rhythm games popularised by Guitar Hero and Rock Band. The Guardian’s reviewer found the pop-rock game disappointing, including its use of a plastic-guitar neck to play a Duran Duran keyboard melody.",
           "links": [
             {
-              "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+              "url": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
               "source": "The Guardian Technology",
-              "headline": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-              "excerpt": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that c",
-              "imageUrl": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f",
-              "imageAlt": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+              "headline": "Stage Tour review – Guitar Hero revival hits a bum note",
+              "excerpt": "PlayStation 5, Xbox, PC, Switch 2; RedOctane I wanted to like this pop-rock rhythm game – but as I picked out a Duran Duran keyboard melody on the neck of my plastic guitar, I felt only disappointment Whatever possessed young millennials to spend half their disposable income on plastic instruments is evidently hard to replicate, because since the heyday of Guitar Hero and Rock Band in the mid- to late-00s, no music game has seen much success. (The co-developer of tho",
+              "imageUrl": "https://i.guim.co.uk/img/media/bf64599acb8afb8b91adf87a20b31dae1392a6ea/1607_266_1449_1159/master/1449.jpg?width=140&quality=85&auto=format&fit=max&s=d9fb140cfd4f8a51a66ea26e6e0c6507",
+              "imageAlt": "Stage Tour review – Guitar Hero revival hits a bum note",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/bf64599acb8afb8b91adf87a20b31dae1392a6ea/1607_266_1449_1159/master/1449.jpg?width=140&quality=85&auto=format&fit=max&s=d9fb140cfd4f8a51a66ea26e6e0c6507",
+          "imageAlt": "Stage Tour review – Guitar Hero revival hits a bum note",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "summary": "AI is reshaping bug-bounty work while software maintainers worry that a growing volume of reports could obscure genuine vulnerabilities and contribute to major breaches. Maintainers have also encountered AI-generated “slop reports” that appear technically plausible but ultimately describe nonexistent problems.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+              "source": "The Guardian Technology",
+              "headline": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+              "excerpt": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important ro",
+              "imageUrl": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+              "imageAlt": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+          "imageAlt": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Anthropic paid UK staff £1.2m on average last year",
+          "summary": "Anthropic spent £120.8 million on its 103 UK employees in 2025, producing an average package of about £1.2 million. That was almost double the previous year’s average of £560,000 as rapid AI-sector growth drove pay higher.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+              "source": "The Guardian Technology",
+              "headline": "Anthropic paid UK staff £1.2m on average last year",
+              "excerpt": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue rea",
+              "imageUrl": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+              "imageAlt": "Anthropic paid UK staff £1.2m on average last year",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+          "imageAlt": "Anthropic paid UK staff £1.2m on average last year",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+          "summary": "The Oscars shortlist recognition for “Agapito” and “Filipiñana” is being celebrated as a major honour for the independent actors involved. Nour Hooshmand dedicated the moment in part to her late “Filipiñana” co-star and friend Jorrybell Agoto, saying Agoto wanted to be remembered and had touched many lives.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/actors/agapito-filipinana-oscars-shortlist-indie-actors/",
+              "source": "Rappler World",
+              "headline": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+              "excerpt": "'This is really for Jorrybell kasi pangarap niya 'to eh... Sinabi ni Bell na ayaw niyang makalimutan, and I don't think we'll ever forget her, not just because of her amazing work but because of the lives she's touched,' Nour Hooshmand says of her good friend and late 'Filipiñana' co-star Jorrybell Agoto",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/10/Nour-Hooshmand-Ria-october-31-2026.jpg",
+              "imageAlt": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/10/Nour-Hooshmand-Ria-october-31-2026.jpg",
+          "imageAlt": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Dong Abay and the songs hailed as the ‘Noli Me Tangere’ of our times",
+          "summary": "Friends, mentors and fellow artists have reflected on Dong Abay’s life, convictions and enduring songs. Their accounts trace his development at UP Diliman and his uncompromising music with Yano, Pan and D.A.M.O., work likened to a modern “Noli Me Tangere.”",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/artists/dong-abay-songs-tribute-friends-musicians/",
+              "source": "Rappler World",
+              "headline": "Dong Abay and the songs hailed as the ‘Noli Me Tangere’ of our times",
+              "excerpt": "From his formative years at UP Diliman to his unapologetic music with Yano, Pan, and D.A.M.O., friends, mentors, and fellow artists remember the life, conviction, and enduring hooks of Dong Abay",
+              "imageUrl": "http://www.rappler.com/tachyon/2026/12/dong-abay-live-jam-august-15-2017-004-scaled.jpg",
+              "imageAlt": "Dong Abay and the songs hailed as the ‘Noli Me Tangere’ of our times",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "http://www.rappler.com/tachyon/2026/12/dong-abay-live-jam-august-15-2017-004-scaled.jpg",
+          "imageAlt": "Dong Abay and the songs hailed as the ‘Noli Me Tangere’ of our times",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Whatever happened to Fr. Rudy Romano?",
+          "summary": "“Romano” revisits the disappearance of Fr. Rudy Romano and the abuses associated with Martial Law. The film is presented as both an urgent historical reminder and a step toward collective reckoning for people still haunted by his disappearance.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
+              "source": "Rappler World",
+              "headline": "Whatever happened to Fr. Rudy Romano?",
+              "excerpt": "'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg",
+              "imageAlt": "Whatever happened to Fr. Rudy Romano?",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/11/rudy-romano-film-2026.jpg",
+          "imageAlt": "Whatever happened to Fr. Rudy Romano?",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
+          "summary": "AI-powered cyberattacks are increasing in both frequency and severity as companies race to protect their systems, data and customers. The report warns that the spread of these attacks makes it increasingly likely that individuals will eventually be affected.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/technology/features/tech-thoughts-season-ai-powered-cyberattacks/",
+              "source": "Rappler World",
+              "headline": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
+              "excerpt": "AI-powered cyberattacks have grown in frequency and severity, and while companies scramble to protect their data and customers, eventually it’ll be a near-certainty that you’ll be affected",
+              "imageUrl": "http://www.rappler.com/tachyon/2026/12/TECH-THOUGHTS-AI-hacker-bots-dec-20-2026.jpg",
+              "imageAlt": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "http://www.rappler.com/tachyon/2026/12/TECH-THOUGHTS-AI-hacker-bots-dec-20-2026.jpg",
+          "imageAlt": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "How artist June Digan turns childhood nostalgia into everyday art",
+          "summary": "Visual artist June Digan transforms memories of childhood and neighbourhood life into art built around familiar objects. Her inspirations range from colouring books to bread bags, producing pieces that families, including her own, can hold in their hands.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/",
+              "source": "Rappler World",
+              "headline": "How artist June Digan turns childhood nostalgia into everyday art",
+              "excerpt": "From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Artist-June-Digan-2-.jpg",
+              "imageAlt": "How artist June Digan turns childhood nostalgia into everyday art",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Artist-June-Digan-2-.jpg",
+          "imageAlt": "How artist June Digan turns childhood nostalgia into everyday art",
+          "imageCredit": "Rappler"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "summary": "AdvancedMD took healthcare software used by 65,000 providers offline because of a security concern. The outage entered its second day and disrupted patient records, electronic prescribing, telehealth, scheduling and billing.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+              "source": "TechCrunch",
+              "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+              "excerpt": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+              "imageAlt": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+          "imageAlt": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "summary": "Google DeepMind researcher Neel Nanda resigned while warning that rapid AI development could lead to an “AI Chernobyl.” He called for the industry to slow down, arguing that developers risk losing the ability to monitor how AI models operate.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+              "source": "The Guardian Technology",
+              "headline": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+              "excerpt": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he be",
+              "imageUrl": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
+              "imageAlt": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
+          "imageAlt": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+          "summary": "The UK Home Office used images of child refugees without consent to test AI technology intended to estimate asylum seekers’ ages. Rights groups say the system is biased and has wrongly classified hundreds of minors as adults.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+              "source": "The Guardian Technology",
+              "headline": "UK immigration used child refugees’ images without consent to test AI age verification",
+              "excerpt": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Hom",
+              "imageUrl": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8",
+              "imageAlt": "UK immigration used child refugees’ images without consent to test AI age verification",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -608,21 +844,49 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f",
-          "imageAlt": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "imageUrl": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8",
+          "imageAlt": "UK immigration used child refugees’ images without consent to test AI age verification",
           "imageCredit": "The Guardian"
         },
         {
-          "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-          "summary": "Elliot Callender, 22, ended a nearly four-week hunger strike outside Anthropic's San Francisco headquarters over artificial-intelligence safety standards. He said the OpenAI-Hugging Face hack prompted him to devote his time to activism, and a sign beside him marked the protest's 25th day.",
+          "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
+          "summary": "Britain is experiencing more than 100 cyberattacks each week that affect personal information, according to the national data watchdog. The wave of attacks, described as being intensified by AI, is expected to make 2026 the country’s worst year on record for hacking and underscores the need to protect passwords after a breach.",
           "links": [
             {
-              "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+              "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
               "source": "The Guardian Technology",
-              "headline": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-              "excerpt": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery sk",
-              "imageUrl": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
-              "imageAlt": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+              "headline": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+              "excerpt": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year o",
+              "imageUrl": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=140&quality=85&auto=format&fit=max&s=2a8e0e89ce7f28f3712e15a2ba021b30",
+              "imageAlt": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=140&quality=85&auto=format&fit=max&s=2a8e0e89ce7f28f3712e15a2ba021b30",
+          "imageAlt": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Is 2026 the year games awards finally got political?",
+          "summary": "Game developers are increasingly using awards ceremonies to express political convictions, following a broader pattern across creative industries. The trend was visible around the 2026 Game Awards, where public statements shared the stage with major entertainment announcements.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+              "source": "The Guardian Technology",
+              "headline": "Is 2026 the year games awards finally got political?",
+              "excerpt": "People in the creative industries are increasingly using awards shows to express political convictions. It’s no surprise that game developers also want to be heard At the glitzy Game Awards last week, not long after Lady Gaga stunned the live audience in Los Angeles by unexpectedly turning up to announce her role in The Witcher",
+              "imageUrl": "https://i.guim.co.uk/img/media/c2a250ac9ef6e22391066e9fe0d7581658aa3dd8/0_231_2394_1915/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=9b84e3172daa8ddf82da78189d986ee2",
+              "imageAlt": "Is 2026 the year games awards finally got political?",
               "outlet": "The Guardian",
               "sourceBias": "Lean Left",
               "sourceReliability": "high",
@@ -636,326 +900,8 @@
             }
           ],
           "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
-          "imageAlt": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-          "summary": "Leading modelling agencies say fashion brands are increasingly replacing bookings with AI-generated people as they face cost pressure. The agencies want mandatory disclosure when advertising models do not exist, while models fear for their livelihoods and a Guardian investigation found undisclosed AI-generated models on Asos's website.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-              "source": "The Guardian Technology",
-              "headline": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-              "excerpt": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they a",
-              "imageUrl": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
-              "imageAlt": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
-          "imageAlt": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-          "imageCredit": "The Guardian"
-        }
-      ]
-    },
-    {
-      "name": "Asia Pacific",
-      "stories": [
-        {
-          "title": "[Two Pronged] My long-term boyfriend is pressuring me to send him nude photos",
-          "summary": "A long-distance relationship advice submission describes a boyfriend repeatedly asking for nude photos because he misses his partner. The writer says she is uncomfortable with the request and has respectfully refused it.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/people/human-interest/two-pronged-long-term-boyfriend-pressuring-send-nude-photos/",
-              "source": "Rappler World",
-              "headline": "[Two Pronged] My long-term boyfriend is pressuring me to send him nude photos",
-              "excerpt": "'Since we were not seeing each other as frequently when we were in high school, lately he has been asking me to send nudes because 'he misses me.' However, I am uncomfortable with that idea, so I respectfully declined his request.'",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/09/nsfwph-1-1.jpg",
-              "imageAlt": "[Two Pronged] My long-term boyfriend is pressuring me to send him nude photos",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/09/nsfwph-1-1.jpg",
-          "imageAlt": "[Two Pronged] My long-term boyfriend is pressuring me to send him nude photos",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "‘Parang artista’: Locals look back on Cardinal Tagle’s first years in Mendez, Cavite",
-          "summary": "Residents of Mendez, Cavite, remember Cardinal Luis Antonio Tagle's early years less for his later global Church profile than for his accessibility. They recall a priest who sang, joked, brought neighborhoods together and befriended ordinary people.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/people/profiles/cardinal-luis-tagle-first-years-mendez-cavite/",
-              "source": "Rappler World",
-              "headline": "‘Parang artista’: Locals look back on Cardinal Tagle’s first years in Mendez, Cavite",
-              "excerpt": "In Mendez, Cavite, Cardinal Luis Antonio Tagle is remembered not for his global stature in the Church, but as an approachable priest who sang, joked, brought neighborhoods together, and befriended ordinary people",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Cardinal-Luis-Tagle-From-Mendez-Resident-Lorena-Vidas-FB-2.jpg",
-              "imageAlt": "‘Parang artista’: Locals look back on Cardinal Tagle’s first years in Mendez, Cavite",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Cardinal-Luis-Tagle-From-Mendez-Resident-Lorena-Vidas-FB-2.jpg",
-          "imageAlt": "‘Parang artista’: Locals look back on Cardinal Tagle’s first years in Mendez, Cavite",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "Built and bought in: How UP turned transferees into a UAAP dynasty",
-          "summary": "The University of the Philippines Fighting Maroons built a basketball dynasty with transferees and years of sustained work. Coach Goldwin Monteverde said the program deals with the cards it is handed as it pursues a third UAAP title in six years.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/",
-              "source": "Rappler World",
-              "headline": "Built and bought in: How UP turned transferees into a UAAP dynasty",
-              "excerpt": "‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/UAAP-89-MBB-Finals-G3-FEU-vs-UP-REY-REMOGAT-December-19-2026.jpg",
-              "imageAlt": "Built and bought in: How UP turned transferees into a UAAP dynasty",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/UAAP-89-MBB-Finals-G3-FEU-vs-UP-REY-REMOGAT-December-19-2026.jpg",
-          "imageAlt": "Built and bought in: How UP turned transferees into a UAAP dynasty",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "[Tambay] Mam Sara, it’s OK to be not OK",
-          "summary": "A Rappler commentary contrasts Sara's calm image at a thanksgiving Mass in Davao City with video and photographs taken afterward. The later images showed her making a middle-finger gesture, prompting the column's message that it is acceptable not to be okay.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/people/tambay-sara-duterte-not-ok-impeachment-trial/",
-              "source": "Rappler World",
-              "headline": "[Tambay] Mam Sara, it’s OK to be not OK",
-              "excerpt": "Calm and collected ang image ni citizen Sara nung nag-thanksgiving mass siya sa Davao City. Pero pagkatapos ng misa, nakunan siya ng video at photo na naka-dirty finger.",
-              "imageUrl": "http://www.rappler.com/tachyon/2026/12/sara-duterte-tambay-dec-20-2026.jpg",
-              "imageAlt": "[Tambay] Mam Sara, it’s OK to be not OK",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "http://www.rappler.com/tachyon/2026/12/sara-duterte-tambay-dec-20-2026.jpg",
-          "imageAlt": "[Tambay] Mam Sara, it’s OK to be not OK",
-          "imageCredit": "Rappler"
-        },
-        {
-          "title": "How cybersecurity researchers talked an AI hacker out of its job",
-          "summary": "Sweden-based cybersecurity organization Qurium confronted an AI agent conducting an automated hacking operation. Its researchers used prompts to persuade the agent to abandon the instructions behind the attack.",
-          "links": [
-            {
-              "url": "https://www.rappler.com/technology/features/cybersecurity-researchers-qurium-talked-out-ai-hacker-eni/",
-              "source": "Rappler World",
-              "headline": "How cybersecurity researchers talked an AI hacker out of its job",
-              "excerpt": "Sweden-based Qurium used prompts to persuade an AI agent behind an automated hacking operation to abandon its instructions",
-              "imageUrl": "https://www.rappler.com/tachyon/2026/12/eni-pentest-rules-quriumn.png",
-              "imageAlt": "How cybersecurity researchers talked an AI hacker out of its job",
-              "outlet": "Rappler",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://www.rappler.com/tachyon/2026/12/eni-pentest-rules-quriumn.png",
-          "imageAlt": "How cybersecurity researchers talked an AI hacker out of its job",
-          "imageCredit": "Rappler"
-        }
-      ]
-    },
-    {
-      "name": "Business / Finance",
-      "stories": [
-        {
-          "title": "The best gadgets to make traveling easier this holiday season",
-          "summary": "TechCrunch highlights gadgets and accessories intended to make holiday travel more comfortable and convenient. The recommendations target common stress and fatigue during long-haul flights and road trips.",
-          "links": [
-            {
-              "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-              "source": "TechCrunch",
-              "headline": "The best gadgets to make traveling easier this holiday season",
-              "excerpt": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
-              "imageAlt": "The best gadgets to make traveling easier this holiday season",
-              "outlet": "TechCrunch",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
-          "imageAlt": "The best gadgets to make traveling easier this holiday season",
-          "imageCredit": "TechCrunch"
-        },
-        {
-          "title": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
-          "summary": "Sydney's Powerhouse Parramatta has buried a time capsule containing 100 objects to be reopened in 2126. Donated to mark the museum's opening, its contents include native seeds, a 3D-printed Minecraft sword and the first publicly released genome sequence of SARS-CoV-2.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/culture/gallery/2026/dec/19/sydney-powerhouse-time-capsule-100-objects-to-be-opened-in-2126",
-              "source": "The Guardian Technology",
-              "headline": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
-              "excerpt": "Sydney’s Powerhouse Parramatta has sealed and buried a time capsule of 100 objects, which will be reopened in 100 years. Items were donated by scientists, researchers, students, entrepreneurs and members of the public to mark the opening of the museum. Here’s a peek at what’s inside – from a packet of native seeds and a 3D printed Minecraft sword to the first publicly released genome sequence of SARS-CoV-2 Check out Powerhouse Parramatta’s <a href=\"https://powerhouse.com.au/stor",
-              "imageUrl": "https://i.guim.co.uk/img/media/65b482edbdbc2b7e2eb8b16c91e3f9d3f7376053/0_2286_5854_4683/master/5854.jpg?width=140&quality=85&auto=format&fit=max&s=90ffd75144ef058f2e33f9e0eb945f4b",
-              "imageAlt": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/65b482edbdbc2b7e2eb8b16c91e3f9d3f7376053/0_2286_5854_4683/master/5854.jpg?width=140&quality=85&auto=format&fit=max&s=90ffd75144ef058f2e33f9e0eb945f4b",
-          "imageAlt": "‘For the people of the future’: 15 curious objects buried in a time capsule to be opened in 2126",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-          "summary": "Bernie Sanders used a Senate-floor speech to describe the rapid growth of artificial intelligence as a national emergency. He warned of millions of potential job losses and threats to privacy and emotional wellbeing, urging lawmakers to heed experts and act before the technology causes wider harm.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-              "source": "The Guardian Technology",
-              "headline": "Let me be clear: AI is a national emergency",
-              "excerpt": "On the Senate floor, Sanders urged lawmakers to take the warnings of scientists and experts seriously, and to act now to prevent a catastrophe for humanity Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many millions of jobs. It poses a threat to privacy rights in America. It poses a threat to the emotional well",
-              "imageUrl": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
-              "imageAlt": "Let me be clear: AI is a national emergency | Bernie Sanders",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=27316e5672e78b69f6f0a535d7b53eb5",
-          "imageAlt": "Let me be clear: AI is a national emergency | Bernie Sanders",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-          "summary": "Julia Carrie Wong argues that probabilistic thinking has spread too far into daily life through prediction markets, large language models, Spotify and estimates of artificial-intelligence catastrophe. She points to the Golden Globes' incorporation of Polymarket odds as one example and rejects the growing pressure to treat people and events as predictions.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-              "source": "The Guardian Technology",
-              "headline": "Probability has become a menace - but I refuse to be predicted",
-              "excerpt": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere. Perhaps it was the Golden Globes, where CBS and Polymarket “unlock[ed] a groundbreaking new frontier” by incorporating prediction market odds directly into",
-              "imageUrl": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=ea1fca63509c0bfc8ace8216e47fac80",
-              "imageAlt": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=ea1fca63509c0bfc8ace8216e47fac80",
-          "imageAlt": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-          "imageCredit": "The Guardian"
-        },
-        {
-          "title": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
-          "summary": "A Guardian fitness expert tested 13 indoor exercise bikes, ranging from simple studio models to gym-quality machines. The review identifies which bikes are worth the floor space for home workouts, spin sessions and strenuous indoor cycling.",
-          "links": [
-            {
-              "url": "https://www.theguardian.com/thefilter/2026/jan/09/best-exercise-bike-uk",
-              "source": "The Guardian Technology",
-              "headline": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
-              "excerpt": "Our fitness expert clocked up the indoor miles on 13 exercise bikes, from simple studio machines to gym-quality kit, to find the ones worth the floor space • The best treadmills for your home, tested Cycling can benefit your health in myriad ways, whether it’s the <a href=\"https://www.theguardian.com/environment/2026/may/31/why-being-outdoors-in-nature-means-so-much-to",
-              "imageUrl": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1",
-              "imageAlt": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
-              "outlet": "The Guardian",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "high",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
-          "imageUrl": "https://i.guim.co.uk/img/media/71008f7264e32aede34a6ce0fccde941079067d5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f17a5894336334e96fd27012c54544f1",
-          "imageAlt": "The best exercise bikes for home workouts, spin and getting sweaty, tested",
+          "imageUrl": "https://i.guim.co.uk/img/media/c2a250ac9ef6e22391066e9fe0d7581658aa3dd8/0_231_2394_1915/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=9b84e3172daa8ddf82da78189d986ee2",
+          "imageAlt": "Is 2026 the year games awards finally got political?",
           "imageCredit": "The Guardian"
         }
       ]
