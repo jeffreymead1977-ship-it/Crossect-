@@ -1,0 +1,968 @@
+{
+  "id": "2026-12-24-expanded",
+  "date": "2026-12-24",
+  "title": "Daily Source Digest",
+  "generatedAt": "2026-12-24T03:00:45.112337",
+  "note": "Daily source-balanced news digest — morning update.",
+  "updatedAt": "2026-12-24T03:00:45",
+  "sections": [
+    {
+      "name": "World / Geopolitics",
+      "stories": [
+        {
+          "title": "Spain to Boycott Eurovision for Second Straight Year Because... Israel",
+          "summary": "Spain will withdraw from the Eurovision Song Contest for a second consecutive year because of Israel's participation, according to Al Jazeera, Breitbart and The Washington Times. Public broadcaster RTVE announced the decision, which puts Spain alongside Ireland and the Netherlands in boycotting the next competition.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+              "excerpt": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/05/getty_6a08c7c42c-1778960324.jpg?resize=1920%2C1440",
+              "imageAlt": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.breitbart.com/entertainment/2026/12/23/spain-to-boycott-eurovision-for-second-straight-year-because-israel/",
+              "source": "Breitbart",
+              "headline": "Spain to Boycott Eurovision for Second Straight Year Because... Israel",
+              "excerpt": "Madrid -- Spain will boycott the Eurovision Song Contest for the second year running, public broadcaster RTVE announced Wednesday, swelling the number of countries snubbing the world's largest televised live music event. The post Spain to Boycott Eurovision for Second Straight Year Because… Israel appeared first on <a rel=\"nofollow\" href=\"",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/israel-eurovision.jpg",
+              "imageAlt": "Spain to Boycott Eurovision for Second Straight Year Because... Israel",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/23/spain-joins-boycott-israel-drops-eurovision-song-competition/",
+              "source": "Washington Times",
+              "headline": "Spain joins boycott of Israel, drops out of Eurovision song competition",
+              "excerpt": "Spain has joined Ireland and the Netherlands in boycotting the next Eurovision song contest because of Israel's participation.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/10/27/Netherlands_Eurovision_92568_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Spain joins boycott of Israel, drops out of Eurovision song competition",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/05/getty_6a08c7c42c-1778960324.jpg?resize=1920%2C1440",
+          "imageAlt": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "summary": "A prolonged Russian missile and drone barrage killed 17 people and wounded dozens across Ukraine on the eve of a planned U.S.-brokered Christmas ceasefire, The Washington Times reports. The BBC says a mother and her two daughters were among those killed in Zaporizhzhia, while strikes on Kyiv cut power to thousands and damaged a key bridge.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+              "excerpt": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+              "imageAlt": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+              "source": "Fox News",
+              "headline": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+              "excerpt": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kyiv-russian-aerial-attack-ukraine.jpg?ve=1&tl=1",
+              "imageAlt": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/23/russian-missile-barrages-kill-civilians-ukraine-eve-christmas/",
+              "source": "Washington Times",
+              "headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+              "excerpt": "A Russian missile and drone barrage on the eve of a U.S.-brokered Christmas ceasefire killed 17 people and wounded dozens of others across Ukraine and forced authorities to close a key bridge in Kyiv that was damaged by a strike, officials said.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/23/Russia_Ukraine_War_18565_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+          "imageAlt": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "summary": "Kenya has declared itself free of Ebola after recording no new cases for 42 days, according to the country's Health Ministry. The outbreak began with an October case linked to a traveller from the Democratic Republic of the Congo and resulted in nine cases and two deaths, Al Jazeera and the BBC report.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+              "excerpt": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440",
+              "imageAlt": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
+              "excerpt": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+              "imageAlt": "Kenya declares itself free of Ebola after 42 days with no new cases",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440",
+          "imageAlt": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Eisenkot can't sway Trump from ending Israel's military aid: 'They don't need it anymore'",
+          "summary": "President Donald Trump said Israel is wealthy enough to fund its own defence and no longer needs billions of dollars in annual U.S. military assistance, The Washington Times reports. The remarks followed Trump's first face-to-face meeting with Israeli Prime Minister Gadi Eisenkot, where the leaders also discussed Iran and the possibility of further action against Hamas, according to the BBC and New York Post.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "excerpt": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+              "imageAlt": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again/",
+              "source": "New York Post",
+              "headline": "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
+              "excerpt": "The Israeli prime minister and American president met face-to-face for the first time Tuesday.",
+              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-two-leaders-discussed-iran-152961004.jpg?w%3D1024",
+              "imageAlt": "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
+              "outlet": "New York Post",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/22/eisenkot-cant-sway-trump-ending-us-military-aid-israel-dont-need/",
+              "source": "Washington Times",
+              "headline": "Eisenkot can't sway Trump from ending Israel's military aid: 'They don't need it anymore'",
+              "excerpt": "President Trump on Tuesday said Israel is wealthy enough to pay for its own defense and no longer needs billions of dollars in annual American military assistance, dealing a potential blow to new Israeli Prime Minister Gadi Eisenkot.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/22/Trump__1731_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Eisenkot can't sway Trump from ending Israel's military aid: 'They don't need it anymore'",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "imageAlt": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Democrats Blast Trump Administration for Reported Sale of American Red Cross Complex: 'We Will Not Let It Stand'",
+          "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the foundation for Donald Trump's presidential library, according to the BBC. Democrats have vowed to oppose the reported $25 million deal, Breitbart reports.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Inside Trump's $25m deal to buy American Red Cross building",
+              "excerpt": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+              "imageAlt": "Inside Trump's $25m deal to buy American Red Cross building",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/22/democrats-blast-trump-administration-for-reported-sale-of-american-red-cross-complex-we-will-not-let-it-stand/",
+              "source": "Breitbart",
+              "headline": "Democrats Blast Trump Administration for Reported Sale of American Red Cross Complex: 'We Will Not Let It Stand'",
+              "excerpt": "Democrats are vowing to stand against the reported sale of the American Red Cross headquarters in Washington, DC, to President Donald Trump's library foundation, the news coming as his administration has worked on beautification projects across the nation's capitol and also crack down on crime. The post Dem",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/American-Red-Cross-headquarters-640x335.jpg",
+              "imageAlt": "Democrats Blast Trump Administration for Reported Sale of American Red Cross Complex: 'We Will Not Let It Stand'",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+          "imageAlt": "Inside Trump's $25m deal to buy American Red Cross building",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Zelensky Says Ukraine Has Attacked Russia With a New Domestically Produced Ballistic Missile For the First Time",
+          "summary": "President Volodymyr Zelensky says Ukraine successfully used a domestically developed ballistic missile against a Russian target for the first time. The BBC describes the claim as the missile's first successful strike, while Breitbart says Ukraine reported a fully effective attack on a Russian drone base.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "What we know about Ukraine's new ballistic missile",
+              "excerpt": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+              "imageAlt": "What we know about Ukraine's new ballistic missile",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/europe/2026/12/23/zelensky-says-ukraine-has-attacked-russia-with-a-new-domestically-produced-ballistic-missile-for-the-first-time/",
+              "source": "Breitbart",
+              "headline": "Zelensky Says Ukraine Has Attacked Russia With a New Domestically Produced Ballistic Missile For the First Time",
+              "excerpt": "Ukraine says \"100% effective strike\" on a Russian drone base with a new ballistic missile used successfully in anger for the first time. The post Zelensky Says Ukraine Has Attacked Russia With a New Domestically Produced Ballistic Missile For the First Time appeared first on <a rel=\"nofollow\" href=\"http",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/image-13-640x335.png",
+              "imageAlt": "Zelensky Says Ukraine Has Attacked Russia With a New Domestically Produced Ballistic Missile For the First Time",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+          "imageAlt": "What we know about Ukraine's new ballistic missile",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis Pay Tribute to Clint Eastwood After His Death at 96",
+          "summary": "Arnold Schwarzenegger, Steven Spielberg and Viola Davis were among those paying tribute to actor and director Clint Eastwood after his death at 96. The BBC and Breitbart describe an outpouring of remembrances from Eastwood's colleagues and famous admirers.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+              "excerpt": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+              "imageAlt": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.breitbart.com/entertainment/2026/12/23/arnold-schwarzenegger-steven-spielberg-viola-davis-pay-tribute-to-clint-eastwood-after-his-death-at-96/",
+              "source": "Breitbart",
+              "headline": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis Pay Tribute to Clint Eastwood After His Death at 96",
+              "excerpt": "The death of Clint Eastwood has brought an outpouring of tributes from colleagues and famous fans. The post Arnold Schwarzenegger, Steven Spielberg, Viola Davis Pay Tribute to Clint Eastwood After His Death at 96 appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/clint-eastwood-smiles-for-the-640x335.jpg",
+              "imageAlt": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis Pay Tribute to Clint Eastwood After His Death at 96",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+          "imageAlt": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "imageCredit": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "stories": [
+        {
+          "title": "Why new Christmas music is bad",
+          "summary": "A Spectator Australia piece examines what it is like to be responsible for a Christmas song that fails to become a seasonal hit. The article contrasts such flops with the enduring success of Wizzard's 1973 song “I Wish It Could Be Christmas Everyday.”",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/whats-it-like-being-responsible-for-a-christmas-flop/",
+              "source": "Spectator Australia",
+              "headline": "What’s it like being responsible for a Christmas flop?",
+              "excerpt": "There is a reason why Wizzard’s 1973 (and ever since) hit “I Wish It Could Be Christmas Everyday” opens with… The post What’s it like being responsible for a Christmas flop? appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/how-america-reinvente",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Screenshot_2026_12_08_at_13.34.08.png",
+              "imageAlt": "What’s it like being responsible for a Christmas flop?",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/Screenshot_2026_12_08_at_13.34.08.png",
+          "imageAlt": "What’s it like being responsible for a Christmas flop?",
+          "imageCredit": "Spectator Australia"
+        },
+        {
+          "title": "13yo accused of carjacking bailed to facility in another town",
+          "summary": "A judge has granted bail to a 13-year-old boy accused of carjacking an elderly pensioner in a Northern Territory town, ABC News reports. The boy will be placed at a facility in another town, after about a dozen people attended an earlier court mention in what they called a protest.",
+          "links": [
+            {
+              "url": "https://www.abc.net.au/news/2026-12-23/nt-youth-court-13yo-bailed-attack-on-grandma/107532558",
+              "source": "ABC Australia",
+              "headline": "13yo accused of carjacking bailed to facility in another town",
+              "excerpt": "A judge has today granted bail to a 13-year-old boy accused of carjacking an elderly pensioner in an NT town. At a mention of the case last week, about a dozen people attended the court in what they described as a \"protest\".",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/08ae164a79cd0aa9b1af0f2dfca95745?impolicy=wcms_crop_resize&cropH=5192&cropW=9230&xPos=0&yPos=481&width=862&height=485",
+              "imageAlt": "13yo accused of carjacking bailed to facility in another town",
+              "outlet": "ABC News",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/08ae164a79cd0aa9b1af0f2dfca95745?impolicy=wcms_crop_resize&cropH=5192&cropW=9230&xPos=0&yPos=481&width=862&height=485",
+          "imageAlt": "13yo accused of carjacking bailed to facility in another town",
+          "imageCredit": "ABC News"
+        },
+        {
+          "title": "The Populist: The social contract | Episode 4 – podcast",
+          "summary": "The final episode of The Guardian's podcast series examines One Nation's use of online campaigning and shareable anti-immigration messages to reach voters directly. It says the party's tactics bypass traditional media and follow a populist right-wing playbook built around fear and grievance.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/australia-news/audio/2026/dec/24/the-populist-the-social-contract-episode-4-full-story-podcast",
+              "source": "The Guardian Australia",
+              "headline": "The Populist: The social contract",
+              "excerpt": "One Nation was the first Australian political party to have a website, and its online game is now regarded as one of the most effective in the political campaigning. The party specialises in shareable anti-immigration messaging and bypassing traditional media to reach voters directly. ‘She tells it like it is,’ Pauline Hanson’s supporters say. But her tactics follow a populist rightwing playbook: mobilising fear and grievance for political gain. In the final episode of The Populist<",
+              "imageUrl": "https://i.guim.co.uk/img/media/1f55f806b604b77f88faca6d2550bb1bd903126a/1_0_3748_3000/master/3748.jpg?width=140&quality=85&auto=format&fit=max&s=681ecaa6cf63205b3298bf4897bc7ee4",
+              "imageAlt": "The Populist: The social contract | Episode 4 – podcast",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/1f55f806b604b77f88faca6d2550bb1bd903126a/1_0_3748_3000/master/3748.jpg?width=140&quality=85&auto=format&fit=max&s=681ecaa6cf63205b3298bf4897bc7ee4",
+          "imageAlt": "The Populist: The social contract | Episode 4 – podcast",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "You can’t meme your way to a better Australia",
+          "summary": "The linked Spectator Australia article turns to Christmas in Estonia and the country's experience after decades of Soviet rule. It presents the season as more than a time of festivities and religious observance, connecting it with historical crimes that have been forgotten.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/a-baltic-christmas-and-the-crimes-we-forgot/",
+              "source": "Spectator Australia",
+              "headline": "A Baltic Christmas, and the crimes we forgot",
+              "excerpt": "Christmas in Estonia is more than a time of seasonal festivities and religious observance. After decades of Soviet rule, its… The post A Baltic Christmas, and the crimes we forgot appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/on-toy-soldiers-and-mini",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-167968770.jpg",
+              "imageAlt": "A Baltic Christmas, and the crimes we forgot",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-167968770.jpg",
+          "imageAlt": "A Baltic Christmas, and the crimes we forgot",
+          "imageCredit": "Spectator Australia"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "summary": "Venture capital firms are moving faster and conducting less due diligence than they did a decade ago, TechCrunch reports. They are also accepting much smaller ownership stakes in startups, although even those slivers can become highly valuable.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+              "source": "TechCrunch",
+              "headline": "Less diligence, smaller stakes — how VC has changed in the last decade",
+              "excerpt": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+              "imageAlt": "Less diligence, smaller stakes — how VC has changed in the last decade",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+          "imageAlt": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "summary": "Friend's AI pendant is adding web browsing and shopping tools that let it perform errands for users. The Verge and TechCrunch report that the AI companion company is shifting the wearable to a premium subscription priced at $999 a month.",
+          "links": [
+            {
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+              "source": "The Verge",
+              "headline": "Friend’s AI pendant is now $999 per month",
+              "excerpt": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarel",
+              "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+              "imageAlt": "Friend’s AI pendant is now $999 per month",
+              "outlet": "The Verge",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+              "source": "TechCrunch",
+              "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+              "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+              "imageAlt": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Company",
+              "alignment": "Company",
+              "alignmentBasis": "article-text: company provenance cue(s): (company|startup|earnings|shares|stock|ipo|product launch|quarterly results)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+          "imageAlt": "Friend’s AI pendant is now $999 per month",
+          "imageCredit": "The Verge"
+        },
+        {
+          "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
+          "summary": "A Guardian writer reflects on receiving a Nintendo SNES despite their parents' doubts about buying the console. They say the gift ultimately helped lead to a career, a partner and a family, proving those early concerns about technology misplaced.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+              "source": "The Guardian Technology",
+              "headline": "The gift that changed me: the video games console that led to a career, a partner and a family",
+              "excerpt": "My parents had their doubts about buying me a Nintendo SNES. Decades later, I think it’s fair to say I’ve proved them wrong My boomer parents were somewhat suspicious of technology. We didn’t have a computer in our house until the late 1990s, and the sudden flood of toylike electronic gizmos that went on the market that decade caused them immense annoyance. When I was very little, I had a robot that asked me trivia questions, which my mother hated; later, Tamagotchis and Furbies both pu",
+              "imageUrl": "https://i.guim.co.uk/img/media/d0600bcfbcf77072c77f1291c2d0e5900c982e4c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94de633bd2d7c099fb5b9c4bf4b19f31",
+              "imageAlt": "The gift that changed me: the video games console that led to a career, a partner and a family",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/d0600bcfbcf77072c77f1291c2d0e5900c982e4c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=94de633bd2d7c099fb5b9c4bf4b19f31",
+          "imageAlt": "The gift that changed me: the video games console that led to a career, a partner and a family",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "summary": "China is reportedly considering tighter rare-earth export controls, including a possible outright ban, in response to U.S. restrictions on its access to advanced AI chips. The Guardian says Beijing may also extend controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially increasing its leverage over Washington.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+              "source": "The Guardian Technology",
+              "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "excerpt": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage",
+              "imageUrl": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+              "imageAlt": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b",
+          "imageAlt": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "First trailer for The Legend of Zelda movie released",
+          "summary": "The first trailer for Sony and Columbia Pictures' live-action adaptation of The Legend of Zelda was unveiled in a livestream introduced by series creator Shigeru Miyamoto. The Guardian reports that Benjamin Evan Ainsworth stars as Link, Bo Bragason as Princess Zelda and Uli Latukefu plays Ganondorf.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+              "source": "The Guardian Technology",
+              "headline": "First trailer for The Legend of Zelda movie released",
+              "excerpt": "The initial trailer for the new live-action adaptation of much-loved video game series confirms Uli Latukefu will play Ganondorf The first trailer for Sony and Columbia Pictures’ adaptation of Nintendo’s The Legend of Zelda was broadcast today in a live stream, introduced by the games’ creator, Shigeru Miyamoto. Starring Benjamin Evan Ainsworth as a young-looking Link and Bo Bragason as Princess Zelda, the film appears to be set in the same version of the Kingdom of Hyrule as the",
+              "imageUrl": "https://i.guim.co.uk/img/media/0967576182e5ae49c3036ae8e22306ebd1d02251/432_0_995_796/master/995.jpg?width=140&quality=85&auto=format&fit=max&s=9b225ffb37ea532ca4cd7537e6a40562",
+              "imageAlt": "First trailer for The Legend of Zelda movie released",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/0967576182e5ae49c3036ae8e22306ebd1d02251/432_0_995_796/master/995.jpg?width=140&quality=85&auto=format&fit=max&s=9b225ffb37ea532ca4cd7537e6a40562",
+          "imageAlt": "First trailer for The Legend of Zelda movie released",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "P4.77M in ‘smuggled’ cigarettes seized in Zamboanga City",
+          "summary": "Police seized cigarettes worth P4.77 million that were allegedly smuggled during an operation in Barangay Mangusu, Zamboanga City, the Philippine Daily Inquirer reports. Officers arrested one suspect in the Tuesday morning operation, which involved the Regional Intelligence Division 9 and local authorities.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2362463/p4-77m-in-smuggled-cigarettes-seized-in-zamboanga-city",
+              "source": "Philippine Daily Inquirer",
+              "headline": "P4.77M in ‘smuggled’ cigarettes seized in Zamboanga City",
+              "excerpt": "PAGADIAN CITY, Zamboanga del Sur – Police seized P4.77 million worth of allegedly smuggled cigarettes and arrested one suspect during an anti-smuggling operation in Barangay Mangusu, Zamboanga City, on Tuesday morning. Police Lt. Col. Shellamie Chang, spokesperson for Police Regional Office (PRO) 9, said operatives from the Regional Intelligence Division 9, in coordination with Zamboanga",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/38906.jpg",
+              "imageAlt": "P4.77M in ‘smuggled’ cigarettes seized in Zamboanga City",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/38906.jpg",
+          "imageAlt": "P4.77M in ‘smuggled’ cigarettes seized in Zamboanga City",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Legarda: Put Filipino-made gifts on your Christmas wishlist",
+          "summary": "Senator Loren Legarda is urging Filipinos to choose locally made Christmas gifts to support small businesses and celebrate more creatively and sustainably. Her suggestions include woven bags, handcrafted accessories, local coffee and chocolate, Filipino books and plants, according to the Philippine Daily Inquirer.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2362586/legarda-put-filipino-made-gifts-on-your-christmas-wishlist",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Legarda: Put Filipino-made gifts on your Christmas wishlist",
+              "excerpt": "MANILA, Philippines — Still looking for the perfect Christmas gift? Sen. Loren Legarda encourages Filipinos to explore homegrown brands to support small businesses and to embrace more creative and sustainable ways of celebrating the holidays. From locally woven bags and handcrafted accessories to homegrown coffee, artisanal chocolates, Filipino books, and even plants, there are plenty",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/LorenLegarda-ChristmasTree-23Dec2026-e1798029343147.jpg",
+              "imageAlt": "Legarda: Put Filipino-made gifts on your Christmas wishlist",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/LorenLegarda-ChristmasTree-23Dec2026-e1798029343147.jpg",
+          "imageAlt": "Legarda: Put Filipino-made gifts on your Christmas wishlist",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Arroyo calls Sotto ‘vice president’ before Congress vote",
+          "summary": "Former president Gloria Macapagal-Arroyo addressed Vicente “Tito” Sotto III as vice president in a congratulatory letter dated December 22. The Philippine Daily Inquirer reports that the letter preceded Congress's confirmation of his nomination to the country's second-highest office by one day.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2362419/arroyo-calls-sotto-vice-president-before-congress-vote",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Arroyo calls Sotto ‘vice president’ before Congress vote",
+              "excerpt": "MANILA, Philippines — Former President Gloria Macapagal-Arroyo was already addressing Vicente “Tito” Sotto III as vice president in a congratulatory letter dated Dec. 22, a day before Congress confirmed his nomination to the country’s second-highest post. Arroyo, who represents Pampanga’s Second District, opened her letter with the salutation “Dear Vice President Sotto,” followed by a",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2023/10/News545440.jpg",
+              "imageAlt": "Arroyo calls Sotto ‘vice president’ before Congress vote",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2023/10/News545440.jpg",
+          "imageAlt": "Arroyo calls Sotto ‘vice president’ before Congress vote",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Marcos declares special non-working days in 3 towns for 2026, 2027",
+          "summary": "President Ferdinand Marcos Jr. has declared special non-working days in three municipalities in Misamis Occidental, Quezon and Cebu so residents can join local celebrations. The Philippine Daily Inquirer says one holiday falls in December 2026, with the other two scheduled for February and September 2027.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2362523/marcos-declares-special-non-working-days-in-3-towns-for-2026-2027",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Marcos declares special non-working days in 3 towns for 2026, 2027",
+              "excerpt": "MANILA, Philippines — President Ferdinand Marcos Jr. has declared special non-working days in three municipalities in Misamis Occidental, Quezon and Cebu provinces to allow residents to participate in local celebrations. One of the special non-working days falls in December this year, while the other two are scheduled for February and September 2027, the Presidential Communications",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/10/President-Ferdinand-R-Marcos-Jr-14October2026.jpg",
+              "imageAlt": "Marcos declares special non-working days in 3 towns for 2026, 2027",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/10/President-Ferdinand-R-Marcos-Jr-14October2026.jpg",
+          "imageAlt": "Marcos declares special non-working days in 3 towns for 2026, 2027",
+          "imageCredit": "Philippine Daily Inquirer"
+        },
+        {
+          "title": "Leyte meteorite becomes 8th officially recognized in Philippines",
+          "summary": "A 12.8-kilogram meteorite recovered in San Isidro, Leyte, has been registered in the international Meteoritical Bulletin Database. The National Museum of the Philippines says the rock, found in a Barangay Crossing cornfield on September 20, 2023, is the country's eighth officially confirmed meteorite.",
+          "links": [
+            {
+              "url": "https://newsinfo.inquirer.net/2362595/leyte-meteorite-becomes-8th-officially-recognized-in-philippines",
+              "source": "Philippine Daily Inquirer",
+              "headline": "Leyte meteorite becomes 8th officially recognized in Philippines",
+              "excerpt": "TACLOBAN CITY – A 12.8-kilogram meteorite recovered in San Isidro, Leyte, has been officially recognized and registered in the international Meteoritical Bulletin Database, making it the eighth confirmed meteorite from the Philippines, the National Museum of the Philippines (NMP) announced. The San Isidro meteorite, discovered in a cornfield in Barangay Crossing on Sept. 20, 2023,",
+              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/nmp.jpg",
+              "imageAlt": "Leyte meteorite becomes 8th officially recognized in Philippines",
+              "outlet": "Philippine Daily Inquirer",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/nmp.jpg",
+          "imageAlt": "Leyte meteorite becomes 8th officially recognized in Philippines",
+          "imageCredit": "Philippine Daily Inquirer"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+          "summary": "Slate Auto has begun producing a low-cost electric pickup designed as a simple alternative to technology-heavy modern vehicles. TechCrunch describes the truck as an unpainted grey model without many of the digital bells and whistles common in the market.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+              "source": "TechCrunch",
+              "headline": "Slate Auto starts production of its low-cost analog EV pickup truck",
+              "excerpt": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+              "imageAlt": "Slate Auto starts production of its low-cost analog EV pickup truck",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+          "imageAlt": "Slate Auto starts production of its low-cost analog EV pickup truck",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+          "summary": "Charbel Habib has filed a wrongful-death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year, The Guardian reports. Habib is speaking publicly about the death of the teenager, whom family and friends described as academic, creative and outgoing.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+              "source": "The Guardian Technology",
+              "headline": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+              "excerpt": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon, and his family and friends say they were floored by the actions of the teenager they knew as academic, creative and outgoing. <a href=\"https://www.theguardian.com/technology/2026/dec/2",
+              "imageUrl": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
+              "imageAlt": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
+          "imageAlt": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+          "summary": "The Guardian tested daylight therapy lamps and a pair of light glasses over several months for people seeking relief from seasonal affective disorder or winter low mood. The review also considers whether the products may help users sleep better.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/thefilter/2026/dec/23/best-sad-light-lamp-therapy-lamp-tested-uk",
+              "source": "The Guardian Technology",
+              "headline": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+              "excerpt": "Looking to ease seasonal affective disorder, sleep better or lift your mood? We spent months putting daylight lamps – and even a pair of glasses – to the test • The best sunrise alarm clocks A friend of mine was once told something illuminating by a visitor from Venezuela: Britons act like entirely different people in summer and in winter – effervescing in the light, then tur",
+              "imageUrl": "https://i.guim.co.uk/img/media/0616753cc1ed9af91ab3b80af603c5d780ce51de/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a07e01a986fe15181e02f23fea396f92",
+              "imageAlt": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/0616753cc1ed9af91ab3b80af603c5d780ce51de/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a07e01a986fe15181e02f23fea396f92",
+          "imageAlt": "‘Felt like a benevolent sun’: the best Sad therapy lamps in the UK to beat the winter blues – tested",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "summary": "The UK's tax authority failed to notify 8.5 million taxpayers after hackers accessed their names and addresses through a high-risk vulnerability in 2023, The Guardian reports. A watchdog has reprimanded HM Revenue and Customs over its handling of the breach.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+              "source": "The Guardian Technology",
+              "headline": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+              "excerpt": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they exploited a “high risk” vulnerability in th",
+              "imageUrl": "https://i.guim.co.uk/img/media/124aa10e1d6cfbf90511090047f8b6d4ed98192d/480_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=eb2e02517d612279a50798cfee0b348e",
+              "imageAlt": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/124aa10e1d6cfbf90511090047f8b6d4ed98192d/480_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=eb2e02517d612279a50798cfee0b348e",
+          "imageAlt": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Why would I deceive you? How the techlash took over screens in 2026",
+          "summary": "A Guardian review argues that film and television in 2026 increasingly channelled public unease about large technology companies. It highlights Artificial, The Altruists and You Can See Everything as works engaging with grim technology headlines and perceived threats to humanity.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+              "source": "The Guardian Technology",
+              "headline": "Why would I deceive you? How the techlash took over screens in 2026",
+              "excerpt": "Artificial, The Altruists and You Can See Everything took on big tech this year, processing grim headlines and existential threats to humanity Artificial , Luca Guadagnino’s upcoming film on the rise of OpenAI , may not hit US theaters until Christmas, but the general public can already discern that it will not be a flattering portrai",
+              "imageUrl": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=96cfff27dddba5d7445a48a876e837e6",
+              "imageAlt": "Why would I deceive you? How the techlash took over screens in 2026",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=96cfff27dddba5d7445a48a876e837e6",
+          "imageAlt": "Why would I deceive you? How the techlash took over screens in 2026",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    }
+  ]
+}
