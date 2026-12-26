@@ -2,24 +2,24 @@
   "id": "2026-12-26-expanded",
   "date": "2026-12-26",
   "title": "Daily Source Digest",
-  "generatedAt": "2026-12-26T03:00:44.598521",
+  "generatedAt": "2026-12-26T12:30:44.185322",
   "note": "Daily source-balanced news digest — morning update.",
-  "updatedAt": "2026-12-26T03:00:44",
+  "updatedAt": "2026-12-26T12:30:44",
   "sections": [
     {
       "name": "World / Geopolitics",
       "stories": [
         {
-          "title": "Finland Claims Russian Cruise Missile Shot Down over Its Territory",
-          "summary": "Finland Claims Russian Cruise Missile Shot Down over Its Territory. Finnish President Alexander Stubb said Friday that the object shot down in his country's airspace was \"highly likely\" a Russian cruise missile carrying explosives.\n\nThe post Finland Claims Russian Cruise Missile Shot Down over Its Territory appeared first on Breitbart .\n\nAl Jazeera: Finland says it likely shot down an armed Russian cruise missile. Al Jazeera reports that finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+          "title": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+          "summary": "King Charles III used his Christmas message to urge compassion, selflessness and forgiveness as technology advances. Al Jazeera highlighted his warning about technology's potential harm, while Fox News focused on his appeal for forgiveness amid a divided royal family.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
               "source": "Al Jazeera",
-              "headline": "Finland says it likely shot down an armed Russian cruise missile",
-              "excerpt": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
-              "imageAlt": "Finland says it likely shot down an armed Russian cruise missile",
+              "headline": "King Charles warns of technology’s potential for harm in Christmas message",
+              "excerpt": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "King Charles warns of technology’s potential for harm in Christmas message",
               "outlet": "Al Jazeera",
               "sourceBias": "Lean Left",
               "sourceReliability": "medium",
@@ -31,6 +31,238 @@
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
+            {
+              "url": "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays",
+              "source": "Fox News",
+              "headline": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+              "excerpt": "King Charles III called for forgiveness in his Christmas message as Prince Harry and Meghan Markle spent the holiday in California, apart from the royals.",
+              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/King-Charles-Christmas-Speech-2026.jpg?ve=1&tl=1",
+              "imageAlt": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+              "outlet": "Fox News",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/",
+              "source": "Washington Times",
+              "headline": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+              "excerpt": "King Charles III used his annual Christmas Day speech broadcast on Friday to remind people that in a world of rapidly advancing technology, compassion and selflessness are what set humans apart from machines.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/25/Britain_Royals_Christmas_75998_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "King Charles III's Christmas speech calls for compassion in an age of rapid tech advances",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798244334.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "King Charles warns of technology’s potential for harm in Christmas message",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "China has warned that a US chip law could trigger global economic chaos. The linked BBC report says President Trump acknowledged the legislation would likely cause a large-scale trade war and potentially worse consequences.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+              "excerpt": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440",
+              "imageAlt": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "China warns of global economic chaos over US chip law",
+              "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+              "imageAlt": "China warns of global economic chaos over US chip law",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440",
+          "imageAlt": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Trump Issues Christmas Message Focused on Crime",
+          "summary": "President Donald Trump's Christmas message focused on crime, immigration and deportations. Breitbart highlighted his claims about tackling crime in Washington, DC, and New Orleans, while Al Jazeera noted that he also downplayed Republican midterm losses.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+              "excerpt": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ebaf0-1798224624.jpg?resize=1920%2C1440",
+              "imageAlt": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/",
+              "source": "Breitbart",
+              "headline": "Trump Issues Christmas Message Focused on Crime",
+              "excerpt": "President Donald Trump issued a Christmas message that was focused on crime, highlighting how his administration has tackled crime in cities such as Washington, DC, and New Orleans, Louisiana. The post Trump Issues Christmas Message Focused on Crime appeared first on Breitbart .",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2311579066-640x335.png",
+              "imageAlt": "Trump Issues Christmas Message Focused on Crime",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2ebaf0-1798224624.jpg?resize=1920%2C1440",
+          "imageAlt": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "summary": "The US Navy warship Hershel “Woody” Williams was reportedly spotted 12 kilometres off Cuba over Christmas. The sighting came amid mounting Washington-Havana tensions and concern about a possible US strike, which President Trump has not ruled out.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "US warship spotted off Cuban coast as fears of strike grow",
+              "excerpt": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+              "imageAlt": "US warship spotted off Cuban coast as fears of strike grow",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+              "source": "New York Post",
+              "headline": "US warship spotted off Cuba over Christmas amid potential military strike",
+              "excerpt": "The US Navy warship Hershel \"Woody\" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike.",
+              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F6009737-coordinates-video-filmed-located-153076312.jpg?w%3D1024",
+              "imageAlt": "US warship spotted off Cuba over Christmas amid potential military strike",
+              "outlet": "New York Post",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+          "imageAlt": "US warship spotted off Cuban coast as fears of strike grow",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "summary": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine expired. Mayor Vitaly Klitschko reported explosions in the city and urged residents to take shelter.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Kyiv attacked by missiles as Christmas ceasefire ends",
+              "excerpt": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798255583.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "Kyiv attacked by missiles as Christmas ceasefire ends",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+              "excerpt": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+              "imageAlt": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798255583.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+          "summary": "Finland says an object shot down in its airspace was highly likely to be a Russian cruise missile carrying explosives. The EU and NATO condemned the suspected incursion, described it as spillover from Russia's war in Ukraine and expressed solidarity with Finland.",
+          "links": [
             {
               "url": "https://www.breitbart.com/europe/2026/12/25/finland-claims-russian-cruise-missile-shot-down-over-its-territory/",
               "source": "Breitbart",
@@ -50,12 +282,30 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-downed-object-likely-russian-cruise/",
+              "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
+              "source": "Washington Examiner",
+              "headline": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+              "excerpt": "The European Union and North Atlantic Treaty Organization on Friday condemned what is suspected to be a Russian missile shot down in Finnish airspace this week, standing in solidarity with NATO member Finland and calling it a spillover event from Russia’s war in Ukraine. Finnish President Alexander Stubb announced Friday during a press conference that […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26357548312890.jpg?w=1024",
+              "imageAlt": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
               "source": "Washington Times",
-              "headline": "Finnish president says downed object was likely a Russian cruise missile",
-              "excerpt": "Finnish President Alexander Stubb said Friday that the object shot down in his country's airspace was \"highly likely\" a Russian cruise missile carrying explosives.",
+              "headline": "Finnish president blames Russia for possible cruise missile incursion",
+              "excerpt": "Finnish President Alexander Stubb said a Russian cruise missile was likely the object shot down inside his country this week.",
               "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/23/Finland_Drone_Shot_Down__6738_s1440x962.jpg?3508889e403e1da44972d8b607e807d3c73ebd80",
-              "imageAlt": "Finnish president says downed object was likely a Russian cruise missile",
+              "imageAlt": "Finnish president blames Russia for possible cruise missile incursion",
               "outlet": "Washington Times",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
@@ -68,77 +318,46 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[0]",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
-          "imageAlt": "Finland says it likely shot down an armed Russian cruise missile",
-          "imageCredit": "Al Jazeera"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2310730850-2-640x335.jpg",
+          "imageAlt": "Finland Claims Russian Cruise Missile Shot Down over Its Territory",
+          "imageCredit": "Breitbart"
         },
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "summary": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it. Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.\n\nAl Jazeera: Russia says ceasefire holding as both sides report thousands of violations.\n\nAl Jazeera reports that ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+          "title": "VIDEO — Christmas Day: Pope Calls for 'Renewed Awakening of Conscience' During Tech Advances",
+          "summary": "Pope Leo XIV used his Christmas address to call for an awakening of conscience in response to rapid technological advances. Reports said he warned about the dangers of artificial intelligence and war, presenting the birth of Jesus as a wake-up call for humanity.",
           "links": [
             {
-              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-              "excerpt": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
-              "imageAlt": "Russia says ceasefire holding as both sides report thousands of violations",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "url": "https://www.breitbart.com/faith/2026/12/25/video-christmas-day-pope-calls-for-renewed-awakening-of-conscience-during-tech-advances/",
+              "source": "Breitbart",
+              "headline": "VIDEO — Christmas Day: Pope Calls for 'Renewed Awakening of Conscience' During Tech Advances",
+              "excerpt": "Pope Leo XIV delivered his Christmas message Friday in which he addressed the challenges that technological advances have brought to humankind and how people should react. The post VIDEO — Christmas Day: Pope Calls for ‘Renewed Awakening of Conscience’ During Tech Advances appeared first on <a rel=\"nofollow\" href=\"https://www.b",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/AP26359344669304-640x335.png",
+              "imageAlt": "VIDEO — Christmas Day: Pope Calls for 'Renewed Awakening of Conscience' During Tech Advances",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             },
             {
-              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-              "excerpt": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-              "imageAlt": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[1]",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
-          "imageAlt": "Russia says ceasefire holding as both sides report thousands of violations",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Trump praises 'one nation under God' in Christmas message",
-          "summary": "Trump praises 'one nation under God' in Christmas message. President Trump got religious in his annual Christmas message, invoking the 250th anniversary of \"one nation under God\" as he hailed the birth of Jesus Christ.\n\nAl Jazeera: Pope Leo XIV calls for peace around the world at Christmas mass.\n\nAl Jazeera reports that pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Pope Leo XIV calls for peace around the world at Christmas mass",
-              "excerpt": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798188553.jpg?resize=1920%2C1080&quality=80",
-              "imageAlt": "Pope Leo XIV calls for peace around the world at Christmas mass",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+              "source": "Washington Examiner",
+              "headline": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+              "excerpt": "Pope Leo XIV called on the world to “wake up” to the risks of artificial intelligence during his annual Christmas address on Friday. Leo said that the holiday celebrating the birth of Jesus Christ “demands an awakening of our conscience” in the face of “extraordinary technological advances.” “The message of Christ’s birth comes to meet […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26359412670323.jpg?w=1024",
+              "imageAlt": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
               "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
@@ -163,236 +382,9 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[2]",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798188553.jpg?resize=1920%2C1080&quality=80",
-          "imageAlt": "Pope Leo XIV calls for peace around the world at Christmas mass",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "summary": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing. The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.\n\nBBC: Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing.\n\nBBC reports that the pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-              "excerpt": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e696cc64c-1798203756.jpg?resize=1920%2C1440",
-              "imageAlt": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-              "excerpt": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-              "imageAlt": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[3]",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e696cc64c-1798203756.jpg?resize=1920%2C1440",
-          "imageAlt": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-          "summary": "US storms leave over 200,000 without power and travel disrupted on Christmas Day. The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.\n\nAl Jazeera: Christmas travel disrupted as storms, floods hit US: What’s the latest?\n\nAl Jazeera reports that winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-          "links": [
-            {
-              "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-              "source": "Al Jazeera",
-              "headline": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-              "excerpt": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
-              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440",
-              "imageAlt": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-              "outlet": "Al Jazeera",
-              "sourceBias": "Lean Left",
-              "sourceReliability": "medium",
-              "bias": "Lean Left",
-              "alignment": "Lean Left",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-              "excerpt": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-              "imageAlt": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-              "outlet": "BBC",
-              "sourceBias": "Center",
-              "sourceReliability": "high",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2",
-              "quality": "Public broadcaster"
-            }
-          ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[4]",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440",
-          "imageAlt": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-          "imageCredit": "Al Jazeera"
-        },
-        {
-          "title": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
-          "summary": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message. President Donald Trump issued a call to deport “sickos” and “barbarians” in an unorthodox Christmas message posted on Truth Social.\n\nThe president’s yuletide missive started out straightforwardly, as he expressed his wishes for all to have a merry Christmas.\n\nBut then it quickly took on a darker tone as Trump withheld the season’s greetings from […]. Breitbart: Trump Issues Christmas Message Focused on Crime.\n\nBreitbart reports that president Donald Trump issued a Christmas message that was focused on crime, highlighting how his administration has tackled crime in cities such as Washington, DC, and New Orleans, Louisiana. The post Trump Issues Christmas Message Focused on Crime appeared first on Breitbart .",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/",
-              "source": "Breitbart",
-              "headline": "Trump Issues Christmas Message Focused on Crime",
-              "excerpt": "President Donald Trump issued a Christmas message that was focused on crime, highlighting how his administration has tackled crime in cities such as Washington, DC, and New Orleans, Louisiana. The post Trump Issues Christmas Message Focused on Crime appeared first on Breitbart .",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2311579066-640x335.png",
-              "imageAlt": "Trump Issues Christmas Message Focused on Crime",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
-              "source": "Fox News",
-              "headline": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
-              "excerpt": "Donald Trump excluded violent criminals from his Christmas greeting on Truth Social, saying crime is down 90% in Washington, D.C. and bashing blue states.",
-              "imageUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-norad-call.jpg?ve=1&tl=1",
-              "imageAlt": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
-              "outlet": "Fox News",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
-              "source": "Washington Examiner",
-              "headline": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
-              "excerpt": "President Donald Trump issued a call to deport “sickos” and “barbarians” in an unorthodox Christmas message posted on Truth Social. The president’s yuletide missive started out straightforwardly, as he expressed his wishes for all to have a merry Christmas. But then it quickly took on a darker tone as Trump withheld the season’s greetings from […]",
-              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26358833874787.jpg?w=1024",
-              "imageAlt": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
-              "outlet": "Washington Examiner",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[5]",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2311579066-640x335.png",
-          "imageAlt": "Trump Issues Christmas Message Focused on Crime",
-          "imageCredit": "Breitbart"
-        },
-        {
-          "title": "Delta Jet Packed With Passengers Skids Off Icy Taxiway On Christmas Eve",
-          "summary": "Delta Jet Packed With Passengers Skids Off Icy Taxiway On Christmas Eve. A Delta jet carrying nearly 200 passengers slid off an icy taxiway prior to departure at Minneapolis International Airport early on Christmas Eve.\n\n“We’re off the taxiway due to some icing, and we’re slightly on the runway,” Air Traffic Control said in audio obtained by multiple outlets.\n\nFlight 868, a Seattle-bound Airbus jet, slid off ... Breitbart: VIDEO — Minnesota: Delta Airlines Jet Carrying 196 People Slides Off Runway in Winter Storm.\n\nBreitbart reports that a Delta Airlines jet slid off the runway at Minneapolis-Saint Paul International Airport amid winter weather that has caused some travel troubles over the Christmas holiday.\n\nThe post VIDEO — Minnesota: Delta Airlines Jet Carrying 196 People Slides Off Runway in Winter Storm appeared first on <a rel=\"nofollow\" href=\"https://w.",
-          "links": [
-            {
-              "url": "https://www.breitbart.com/weather/2026/12/25/video-minnesota-delta-airlines-jet-carrying-196-people-slides-off-runway-in-winter-storm/",
-              "source": "Breitbart",
-              "headline": "VIDEO — Minnesota: Delta Airlines Jet Carrying 196 People Slides Off Runway in Winter Storm",
-              "excerpt": "A Delta Airlines jet slid off the runway at Minneapolis-Saint Paul International Airport amid winter weather that has caused some travel troubles over the Christmas holiday. The post VIDEO — Minnesota: Delta Airlines Jet Carrying 196 People Slides Off Runway in Winter Storm appeared first on <a rel=\"nofollow\" href=\"https://w",
-              "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2310605017-640x335.png",
-              "imageAlt": "VIDEO — Minnesota: Delta Airlines Jet Carrying 196 People Slides Off Runway in Winter Storm",
-              "outlet": "Breitbart",
-              "sourceBias": "Right",
-              "sourceReliability": "low",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "low",
-              "reliability": "low",
-              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.dailywire.com/news/delta-jet-packed-with-passengers-skids-off-icy-taxiway-on-christmas-eve",
-              "source": "Daily Wire",
-              "headline": "Delta Jet Packed With Passengers Skids Off Icy Taxiway On Christmas Eve",
-              "excerpt": "A Delta jet carrying nearly 200 passengers slid off an icy taxiway prior to departure at Minneapolis International Airport early on Christmas Eve. “We’re off the taxiway due to some icing, and we’re slightly on the runway,” Air Traffic Control said in audio obtained by multiple outlets. Flight 868, a Seattle-bound Airbus jet, slid off ...",
-              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310650249.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
-              "imageAlt": "Delta Jet Packed With Passengers Skids Off Icy Taxiway On Christmas Eve",
-              "outlet": "Daily Wire",
-              "sourceBias": "Right",
-              "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            },
-            {
-              "url": "https://www.washingtontimes.com/news/2026/dec/24/delta-plane-slides-runway-twin-cities-190-passengers-board/",
-              "source": "Washington Times",
-              "headline": "Delta plane slides off runway in Twin Cities with 190 passengers on board",
-              "excerpt": "Nobody was injured when a Delta Air Lines plane carrying 190 passengers and six crew members slid off a runway at the Minneapolis-Saint Paul International Airport.",
-              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/11/22/Delta_Flight_Delays_21497_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-              "imageAlt": "Delta plane slides off runway in Twin Cities with 190 passengers on board",
-              "outlet": "Washington Times",
-              "sourceBias": "Lean Right",
-              "sourceReliability": "medium",
-              "bias": "Lean Right",
-              "alignment": "Lean Right",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
-              "confidence": "medium",
-              "reliability": "medium",
-              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[6]",
-          "imageUrl": "https://media.breitbart.com/media/2026/12/GettyImages-2310605017-640x335.png",
-          "imageAlt": "VIDEO — Minnesota: Delta Airlines Jet Carrying 196 People Slides Off Runway in Winter Storm",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/AP26359344669304-640x335.png",
+          "imageAlt": "VIDEO — Christmas Day: Pope Calls for 'Renewed Awakening of Conscience' During Tech Advances",
           "imageCredit": "Breitbart"
         }
       ]
@@ -402,44 +394,43 @@
       "stories": [
         {
           "title": "Why new Christmas music is bad",
-          "summary": "Why new Christmas music is bad. There’s a very good chance you haven’t actually heard any of this year’s new Christmas songs, unless you’ve actively sought… The post Why new Christmas music is bad appeared first on The Spectator Australia .\n\nWhat to read next: <a href=\"https://www.spectator.com.au/2026/12/whats-it-like-being-responsible-for-a-christmas-flop. Spectator Australia: This Christmas, give the gift of supporting small business.\n\nSpectator Australia reports that christmas is a time for communities to come together, and for friends and family to show gratitude by recognising the… The post This Christmas, give the gift of supporting small business appeared first on The Spectator Australia .\n\nWhat to read next: <a href=\"https://www.spectator.com.au/2026/12/the.",
+          "summary": "The digest title raises the question of why new Christmas music is bad, but the only linked report does not address that subject. The Spectator Australia excerpt instead discusses political change in Victoria and the possibility of a new democratic era.",
           "links": [
             {
-              "url": "https://www.spectator.com.au/2026/12/this-christmas-give-the-gift-of-supporting-small-business/",
+              "url": "https://www.spectator.com.au/2026/12/victoria-brings-glimmer-of-hope-for-a-new-democratic-era/",
               "source": "Spectator Australia",
-              "headline": "This Christmas, give the gift of supporting small business",
-              "excerpt": "Christmas is a time for communities to come together, and for friends and family to show gratitude by recognising the… The post This Christmas, give the gift of supporting small business appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/the",
-              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-158320223.jpg",
-              "imageAlt": "This Christmas, give the gift of supporting small business",
+              "headline": "Victoria brings glimmer of hope for a new democratic era",
+              "excerpt": "It’s hard to believe that less than a month ago, Victoria experienced a transformation that might, just might, restore the… The post Victoria brings glimmer of hope for a new democratic era appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/t",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/GettyImages-2307227109.jpg",
+              "imageAlt": "Victoria brings glimmer of hope for a new democratic era",
               "outlet": "Spectator Australia",
               "sourceBias": "Lean Right",
               "sourceReliability": "medium",
-              "bias": "Right",
-              "alignment": "Right",
-              "alignmentBasis": "article-text: Right cue(s): (tax cuts|red tape|small business|property rights|free speech)",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
               "confidence": "medium",
               "reliability": "medium",
               "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[7]",
-          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-158320223.jpg",
-          "imageAlt": "This Christmas, give the gift of supporting small business",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/11/GettyImages-2307227109.jpg",
+          "imageAlt": "Victoria brings glimmer of hope for a new democratic era",
           "imageCredit": "Spectator Australia"
         },
         {
-          "title": "The Coalition wanted to pass six bills before Christmas. It managed three",
-          "summary": "The Coalition wanted to pass six bills before Christmas. It managed three.\n\nThe Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.",
+          "title": "39yo allegedly struck police officer with car in Alice Springs",
+          "summary": "A 39-year-old man has been charged after allegedly striking a police officer with a car in Alice Springs on Christmas Eve. ABC News says the nine charges include recklessly endangering life and drink-driving.",
           "links": [
             {
-              "url": "https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466",
+              "url": "https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770",
               "source": "ABC Australia",
-              "headline": "The Coalition wanted to pass six bills before Christmas. It managed three",
-              "excerpt": "The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.",
-              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/821afa5e9ff0b4f83b6aeccf10f3310d?impolicy=wcms_crop_resize&cropH=1687&cropW=2999&xPos=0&yPos=0&width=862&height=485",
-              "imageAlt": "The Coalition wanted to pass six bills before Christmas. It managed three",
+              "headline": "39yo allegedly struck police officer with car in Alice Springs",
+              "excerpt": "A 39-year-old man who allegedly struck a police officer with his car in Alice Springs on Christmas Eve has been charged with nine offences, including recklessly endangering life and drink-driving.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/67435a05abd58aa88be866eec990cde2?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+              "imageAlt": "39yo allegedly struck police officer with car in Alice Springs",
               "outlet": "ABC News",
               "sourceBias": "Center",
               "sourceReliability": "high",
@@ -453,15 +444,14 @@
               "quality": "Public broadcaster"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[8]",
-          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/821afa5e9ff0b4f83b6aeccf10f3310d?impolicy=wcms_crop_resize&cropH=1687&cropW=2999&xPos=0&yPos=0&width=862&height=485",
-          "imageAlt": "The Coalition wanted to pass six bills before Christmas. It managed three",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/67435a05abd58aa88be866eec990cde2?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+          "imageAlt": "39yo allegedly struck police officer with car in Alice Springs",
           "imageCredit": "ABC News"
         },
         {
           "title": "'You have shown us the meaning of community': Anthony Albanese speaks at Bondi anniversary – video",
-          "summary": "'You have shown us the meaning of community': Anthony Albanese speaks at Bondi anniversary – video. A Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack on 14 December last year.\n\nOn Sunday, the same place was home to the largest Jewish gathering in the country’s history.\n\nAbout 15,000 people came together at Bondi Beach Park on Sunday evening for the event, which was given the title of We Are One – From Darkness to Light. Thousands of others gathered in areas outside the park <a href=\"https://www.theguardian.com/australia-news/video/2026/dec/06.",
+          "summary": "Anthony Albanese addressed a gathering marking the anniversary of the Bondi Beach terror attack, telling attendees they had shown the meaning of community. The Guardian reports that about 15,000 people attended the “We Are One – From Darkness to Light” Hanukkah event at Bondi Beach Park, with thousands more outside the park.",
           "links": [
             {
               "url": "https://www.theguardian.com/australia-news/video/2026/dec/06/anthony-albanese-bondi-beach-terror-attack-anniversary-video",
@@ -482,15 +472,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[9]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/3e02375d2fbcaa000d71f84c79af81adc6e00352/350_0_4585_3667/master/4585.jpg?width=140&quality=85&auto=format&fit=max&s=2a2cd54c0eef3613dc428de9f219ad0e",
           "imageAlt": "'You have shown us the meaning of community': Anthony Albanese speaks at Bondi anniversary – video",
           "imageCredit": "The Guardian"
         },
         {
           "title": "On toy soldiers and minibikes, Christmas 1977",
-          "summary": "On toy soldiers and minibikes, Christmas 1977. Does anyone remember the inside back cover of 1970s comic books that had a beach landing battle scene?\n\nIt was… The post On toy soldiers and minibikes, Christmas 1977 appeared first on The Spectator Australia .\n\nWhat to read next: <a href=\"https://www.spectator.com.au/2026/12/why-im-sick-of-christmas-deniers-in-o. Spectator Australia: Blasphemy laws are back in all but name.\n\nSpectator Australia reports that welcome to the Islamic State of Great Britain, where saying uncomfortable things about the Prophet Muhammad is now a punishable… The post Blasphemy laws are back in all but name appeared first on The Spectator Australia .\n\nWhat to read next: <a href=\"https://www.spectator.com.au/2026/12/andy-burnham-is-the-new-keir-s.",
+          "summary": "The digest title refers to memories of toy soldiers and minibikes at Christmas in 1977, but the only linked report concerns a different subject. The Spectator Australia excerpt argues that restrictions resembling blasphemy laws have returned in Britain.",
           "links": [
             {
               "url": "https://www.spectator.com.au/2026/12/blasphemy-laws-are-back-in-all-but-name/",
@@ -511,8 +500,7 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[10]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages_2192923938_1.jpg",
           "imageAlt": "Blasphemy laws are back in all but name",
           "imageCredit": "Spectator Australia"
@@ -523,16 +511,16 @@
       "name": "Technology",
       "stories": [
         {
-          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-          "summary": "Roblox to pay $75M to settle Texas child safety lawsuit. Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "summary": "TechCrunch says 2026 brought the rise of “AI pace-quitting,” with researchers leaving because they fear development is moving faster than safety work. The trend is fuelling calls for regulation that could shape the race toward superintelligence in 2027 and beyond.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+              "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
               "source": "TechCrunch",
-              "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
-              "excerpt": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
-              "imageAlt": "Roblox to pay $75M to settle Texas child safety lawsuit",
+              "headline": "2026 was the year AI pace-quitting became a thing",
+              "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+              "imageAlt": "2026 was the year AI pace-quitting became a thing",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -545,15 +533,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[11]",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
-          "imageAlt": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+          "imageAlt": "2026 was the year AI pace-quitting became a thing",
           "imageCredit": "TechCrunch"
         },
         {
           "title": "Volkswagen is the canary in China’s automotive coal mine",
-          "summary": "Volkswagen is the canary in China’s automotive coal mine. <img alt=\"VW electric vehicles\" data-caption=\"A VW ID. Polo electric automobile and a VW ID.\n\nCross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty Images\" data-portal-copyright=\"Photo: Bloomberg via Getty Images\" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,.",
+          "summary": "The Verge describes Volkswagen as the “canary in China’s automotive coal mine,” presenting the company as a signal of wider conditions in the country's car market. The linked excerpt supplies no further reporting beyond image metadata for Volkswagen electric vehicles.",
           "links": [
             {
               "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
@@ -574,15 +561,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[12]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
           "imageAlt": "Volkswagen is the canary in China’s automotive coal mine",
           "imageCredit": "The Verge"
         },
         {
           "title": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-          "summary": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026.\n\nDominik and family run down their year in video games, from time-sapping phone roguelikes to GTA VI, via the imminent thread of AI-accelerated creative collapse It’s been strange writing this year’s Diamond Family Review of the Year.\n\nFor much of 2026 I have felt like we’re teetering on the edge of a gaming abyss, with AI poised to ruin everything that EA, shouty YouTubers and microtransactions hadn’t ruined already. I can foresee the emergence of two-tier gaming, split between those ded.",
+          "summary": "Dominik Diamond and his family review their year in video games, ranging from time-consuming phone roguelikes to GTA VI. The Guardian piece voices concern that AI-accelerated creative collapse could deepen existing problems associated with major publishers, online influencers and microtransactions.",
           "links": [
             {
               "url": "https://www.theguardian.com/games/2026/dec/25/dominik-diamond-gaming-review-of-2026",
@@ -603,15 +589,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[13]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/370452b882924d87ef8b8488724f3678f23726d5/0_43_1752_1402/master/1752.jpg?width=140&quality=85&auto=format&fit=max&s=064881ea20014abb1430b9dfdb156e82",
           "imageAlt": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
           "imageCredit": "The Guardian"
         },
         {
           "title": "Experience: I turned myself into a human chatbot",
-          "summary": "Experience: I turned myself into a human chatbot. It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI.\n\nSoon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI.\n\nThat’s normal for the city – nowadays, it’s a sort of a playground for tech bros and their backers. It declared: “ChatTJB.org: The leading chat interface powered by AI”.\n\nBut if you looked a bit closer, you’d notice an asterisk, which explained in<stro.",
+          "summary": "A joke about having a person answer questions instead of AI became ChatTJB.org, advertised on a San Francisco billboard as an AI-powered chat interface. The human behind it soon found himself handling thousands of prompts an hour.",
           "links": [
             {
               "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
@@ -632,15 +617,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[14]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/55640d5a004d1eb1fc088e4e805250b93ab41b5c/658_0_6670_5336/master/6670.jpg?width=140&quality=85&auto=format&fit=max&s=e1636828c4400f89491cfb9bd9d9b9da",
           "imageAlt": "Experience: I turned myself into a human chatbot",
           "imageCredit": "The Guardian"
         },
         {
           "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-          "summary": "Former head of civil service says he is ‘big into’ power of AI to transform state.\n\nTechnology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said.\n\nGus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber thre.",
+          "summary": "Former UK civil service head Gus O'Donnell says Whitehall should embrace AI to modernise outdated computer systems and improve productivity. He called for sustained attention to that work as concern grows about resilience to cyberattacks.",
           "links": [
             {
               "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
@@ -661,8 +645,7 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[15]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
           "imageAlt": "Former head of civil service says he is ‘big into’ power of AI to transform state",
           "imageCredit": "The Guardian"
@@ -673,17 +656,45 @@
       "name": "Asia Pacific",
       "stories": [
         {
-          "title": "Naia upgrades keep moving forward with new infra investments",
-          "summary": "Naia upgrades keep moving forward with new infra investments. MANILA, Philippines — Significant improvements were made at the Ninoy Aquino International Airport (NAIA) this year through continued investments in infrastructure and facilities.\n\n“There were many improvements, especially among the terminals,” Manila International Airport Authority (MIAA) General Manager Eric Ines told the Philippine News Agency on Thursday. MIAA became the airport regulator when the consortium.",
+          "title": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+          "summary": "More than seven years after three-year-old Kateleen Myca Ulpina was killed in a buy-bust operation in Rodriguez, Rizal, her mother Lee is keeping her memory alive. She wants people to remember her daughter beyond the circumstances of her death.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2363422/naia-upgrades-keep-moving-forward-with-new-infra-investments",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Naia upgrades keep moving forward with new infra investments",
-              "excerpt": "MANILA, Philippines — Significant improvements were made at the Ninoy Aquino International Airport (NAIA) this year through continued investments in infrastructure and facilities. “There were many improvements, especially among the terminals,” Manila International Airport Authority (MIAA) General Manager Eric Ines told the Philippine News Agency on Thursday. MIAA became the airport regulator when the consortium",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2025/12/naia-24-dec-2025.jpg",
-              "imageAlt": "Naia upgrades keep moving forward with new infra investments",
-              "outlet": "Philippine Daily Inquirer",
+              "url": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
+              "source": "Rappler World",
+              "headline": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+              "excerpt": "More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg",
+              "imageAlt": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/MYCA-ULPINA-DEC-19-2026.jpg",
+          "imageAlt": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Sotto positions himself as bridge between executive, legislative",
+          "summary": "Vice President Tito Sotto is positioning himself as a bridge between the executive and legislative branches. He says he will study what to do with about 100 employees whose appointments were tied to his ousted predecessor, Sara Duterte.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/vice-president-tito-sotto-liaison-palace-congress/",
+              "source": "Rappler World",
+              "headline": "Sotto positions himself as bridge between executive, legislative",
+              "excerpt": "(1st UPDATE) Vice President Tito Sotto says he will study what to do with around 100 employees whose appointments are coterminous with his ousted predecessor, Sara Duterte",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
+              "imageAlt": "Sotto positions himself as bridge between executive, legislative",
+              "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
               "bias": "Center",
@@ -691,28 +702,27 @@
               "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
               "confidence": "high",
               "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[16]",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2025/12/naia-24-dec-2025.jpg",
-          "imageAlt": "Naia upgrades keep moving forward with new infra investments",
-          "imageCredit": "Philippine Daily Inquirer"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
+          "imageAlt": "Sotto positions himself as bridge between executive, legislative",
+          "imageCredit": "Rappler"
         },
         {
-          "title": "Senators call for faith, family and hope in Christmas messages",
-          "summary": "Senators call for faith, family and hope in Christmas messages. MANILA, Philippines — Senators on Friday urged Filipinos to draw strength from their families, faith, and the spirit of compassion as the country celebrates Christmas amid ongoing challenges.\n\nIn their holiday messages, several lawmakers emphasized the importance of spending time with loved ones and appreciating life’s blessings, while others called for generosity, unity, and continued.",
+          "title": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+          "summary": "President Marcos used his Christmas message to preach kindness, while Sara Duterte rejected reconciliation with him. Duterte said she could not be friends with a president she called corrupt and criticised him for still refusing to take a drug test.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2363300/senators-call-for-faith-family-and-hope-in-christmas-messages",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Senators call for faith, family and hope in Christmas messages",
-              "excerpt": "MANILA, Philippines — Senators on Friday urged Filipinos to draw strength from their families, faith, and the spirit of compassion as the country celebrates Christmas amid ongoing challenges. In their holiday messages, several lawmakers emphasized the importance of spending time with loved ones and appreciating life’s blessings, while others called for generosity, unity, and continued",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/gatchalian-hotiveros-zubiri-25dec2026.jpg",
-              "imageAlt": "Senators call for faith, family and hope in Christmas messages",
-              "outlet": "Philippine Daily Inquirer",
+              "url": "https://www.rappler.com/philippines/christmas-day-2026-messages-marcos-jr-sara-duterte-tito-sotto/",
+              "source": "Rappler World",
+              "headline": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+              "excerpt": "'I cannot be friends with a corrupt president, and I cannot be friends with a president who, to this day, still refuses to take a drug test,' Sara Duterte says of Marcos",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/2026-12-24T222238Z_294816196_RC2LEPA447BQ_RTRMADP_3_CHRISTMAS-SEASON-POPE-EVE.jpg",
+              "imageAlt": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+              "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
               "bias": "Center",
@@ -724,24 +734,23 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[17]",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/gatchalian-hotiveros-zubiri-25dec2026.jpg",
-          "imageAlt": "Senators call for faith, family and hope in Christmas messages",
-          "imageCredit": "Philippine Daily Inquirer"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/2026-12-24T222238Z_294816196_RC2LEPA447BQ_RTRMADP_3_CHRISTMAS-SEASON-POPE-EVE.jpg",
+          "imageAlt": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+          "imageCredit": "Rappler"
         },
         {
-          "title": "Holiday ferry cancellations affect Iloilo sea routes",
-          "summary": "Holiday ferry cancellations affect Iloilo sea routes. ILOILO CITY — Passengers traveling between Iloilo, Guimaras, Negros Occidental and Cebu face trip cancellations and reduced ferry services during the Christmas and New Year holidays as shipping companies temporarily adjust their operations.\n\nThe Philippine Coast Guard (PCG), through Coast Guard Station Iloilo, issued a sea travel advisory detailing changes in vessel schedules from Dec.",
+          "title": "In the language of home: Palanca Awards winners keep regional voices alive",
+          "summary": "Four Palanca Awards winners are using their native languages to keep regional voices and cultures alive. Their writing captures nuances that resist translation and helps pass local wisdom to future generations.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2363294/holiday-ferry-cancellations-affect-iloilo-sea-routes",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Holiday ferry cancellations affect Iloilo sea routes",
-              "excerpt": "ILOILO CITY — Passengers traveling between Iloilo, Guimaras, Negros Occidental and Cebu face trip cancellations and reduced ferry services during the Christmas and New Year holidays as shipping companies temporarily adjust their operations. The Philippine Coast Guard (PCG), through Coast Guard Station Iloilo, issued a sea travel advisory detailing changes in vessel schedules from Dec.",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2022/09/Iloilo-map-filephoto-091322.jpg",
-              "imageAlt": "Holiday ferry cancellations affect Iloilo sea routes",
-              "outlet": "Philippine Daily Inquirer",
+              "url": "https://www.rappler.com/people/artists/palanca-awards-literature-winners-keep-regional-voices-languages-alive/",
+              "source": "Rappler World",
+              "headline": "In the language of home: Palanca Awards winners keep regional voices alive",
+              "excerpt": "Four Palanca winners show how writing in native languages preserves regional culture, captures untranslatable nuances, and passes wisdom to future generations",
+              "imageUrl": "http://www.rappler.com/tachyon/2026/12/%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%97%99%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B6%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%BC-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%A0%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%95%F0%9D%97%B2-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B1-%F0%9D%97%B6%F0%9D%97%BB-%F0%9D%97%A2%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%A2%F0%9D%98%84%F0%9D%97%BB-%F0%9D%97%AA%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B1%F0%9D%98%80.jpg",
+              "imageAlt": "In the language of home: Palanca Awards winners keep regional voices alive",
+              "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
               "bias": "Center",
@@ -753,24 +762,23 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[18]",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2022/09/Iloilo-map-filephoto-091322.jpg",
-          "imageAlt": "Holiday ferry cancellations affect Iloilo sea routes",
-          "imageCredit": "Philippine Daily Inquirer"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "http://www.rappler.com/tachyon/2026/12/%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%97%99%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B6%F0%9D%97%BD%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%BC-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%A0%F0%9D%98%82%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%95%F0%9D%97%B2-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%97%B9%F0%9D%97%B1-%F0%9D%97%B6%F0%9D%97%BB-%F0%9D%97%A2%F0%9D%98%82%F0%9D%97%BF-%F0%9D%97%A2%F0%9D%98%84%F0%9D%97%BB-%F0%9D%97%AA%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B1%F0%9D%98%80.jpg",
+          "imageAlt": "In the language of home: Palanca Awards winners keep regional voices alive",
+          "imageCredit": "Rappler"
         },
         {
-          "title": "NCRPO on Christmas standby; emergency services ready",
-          "summary": "NCRPO on Christmas standby; emergency services ready. MANILA, Philippines — The National Capital Region Police Office (NCRPO) has reminded the public that they may always call 911 during emergencies, noting that police stations remain open for assistance throughout the Christmas season.\n\nNCRPO Regional Director Police Major General Christopher Abrahano said he directed district directors and city station commanders to ensure that police. Philippine Daily Inquirer: NCRPO gears up security for Traslación 2027.\n\nPhilippine Daily Inquirer reports that mANILA, Philippines — The National Capital Region Police Office (NCRPO) said on Friday, Dec. 25, that it is doing security preparations for the Feast of Jesus Nazareno, or Traslación 2027.\n\nNCRPO Regional Director Police Major General Christopher Abrahano and other police officials met with religious organizers and other stakeholders on Wednesd",
+          "title": "[Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel",
+          "summary": "A Rappler Vantage Point article examines JG Summit's petrochemical move and Ayala's IMI exit as signs of strain in Philippine industry. It argues that the decisions by two conglomerates warrant scrutiny as a test of the country's manufacturing ambitions.",
           "links": [
             {
-              "url": "https://newsinfo.inquirer.net/2363357/ncrpo-gears-up-security-for-traslacion-2027",
-              "source": "Philippine Daily Inquirer",
-              "headline": "NCRPO gears up security for Traslación 2027",
-              "excerpt": "MANILA, Philippines — The National Capital Region Police Office (NCRPO) said on Friday, Dec. 25, that it is doing security preparations for the Feast of Jesus Nazareno, or Traslación 2027. NCRPO Regional Director Police Major General Christopher Abrahano and other police officials met with religious organizers and other stakeholders on Wednesday, Dec. 23, to discuss security",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2026/01/nazareno.jpg",
-              "imageAlt": "NCRPO gears up security for Traslación 2027",
-              "outlet": "Philippine Daily Inquirer",
+              "url": "https://www.rappler.com/voices/thought-leaders/vantage-point-jg-summit-petrochem-ayala-imi-exits-ph-industrial-ambitions-unravel/",
+              "source": "Rappler World",
+              "headline": "[Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel",
+              "excerpt": "When two conglomerates decide to step away, their choices warrant scrutiny as a referendum on the Philippines' manufacturing ambitions",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-9.35.20-AM.png",
+              "imageAlt": "[Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel",
+              "outlet": "Rappler",
               "sourceBias": "Center",
               "sourceReliability": "medium",
               "bias": "Center",
@@ -782,40 +790,10 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[19]",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2026/01/nazareno.jpg",
-          "imageAlt": "NCRPO gears up security for Traslación 2027",
-          "imageCredit": "Philippine Daily Inquirer"
-        },
-        {
-          "title": "Borongan logs ‘danger’ level heat index on Christmas Day",
-          "summary": "Borongan logs ‘danger’ level heat index on Christmas Day. MANILA, Philippines — One area, specifically Borongan in Eastern Samar, recorded a “danger” level heat index on Christmas Day, the state weather bureau said.\n\nAccording to the Philippine Atmospheric, Geophysical and Astronomical Services Administration’s (Pagasa), Borongan registered a peak heat index of 44°C on Friday, Dec. 25.\n\nREAD: PH Weather Updates Today: Storm News and. Philippine Daily Inquirer: Amihan to cause rain over Northern Luzon on Dec.\n\n26. Philippine Daily Inquirer reports that mANILA, Philippines — The northeast monsoon, locally known as amihan, is expected to bring rain showers to provinces in Northern Luzon on Saturday, Dec.\n\n26, according to the state weather bureau.\n\nIn its 5 p.m. weather update on Friday, the Philippine Atmospheric, Geophysical and Astronomical Services Administration (Pagasa) said the follo",
-          "links": [
-            {
-              "url": "https://newsinfo.inquirer.net/2363432/amihan-to-cause-rain-over-northern-luzon-on-dec-26",
-              "source": "Philippine Daily Inquirer",
-              "headline": "Amihan to cause rain over Northern Luzon on Dec. 26",
-              "excerpt": "MANILA, Philippines — The northeast monsoon, locally known as amihan, is expected to bring rain showers to provinces in Northern Luzon on Saturday, Dec. 26, according to the state weather bureau. In its 5 p.m. weather update on Friday, the Philippine Atmospheric, Geophysical and Astronomical Services Administration (Pagasa) said the following areas are forecast to",
-              "imageUrl": "https://newsinfo.inquirer.net/files/2021/05/weather-update-rain1.jpg",
-              "imageAlt": "Amihan to cause rain over Northern Luzon on Dec. 26",
-              "outlet": "Philippine Daily Inquirer",
-              "sourceBias": "Center",
-              "sourceReliability": "medium",
-              "bias": "Center",
-              "alignment": "Center",
-              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
-              "confidence": "high",
-              "reliability": "high",
-              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
-              "ratingMethod": "deterministic-local-article-heuristic-v2"
-            }
-          ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[20]",
-          "imageUrl": "https://newsinfo.inquirer.net/files/2021/05/weather-update-rain1.jpg",
-          "imageAlt": "Amihan to cause rain over Northern Luzon on Dec. 26",
-          "imageCredit": "Philippine Daily Inquirer"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-9.35.20-AM.png",
+          "imageAlt": "[Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel",
+          "imageCredit": "Rappler"
         }
       ]
     },
@@ -824,7 +802,7 @@
       "stories": [
         {
           "title": "Palestinians Stream Back to Northern Gaza on Foot",
-          "summary": "Palestinians Stream Back to Northern Gaza on Foot. Israel allowed displaced Gazans to begin crossing a military zone that bisects the enclave after a deadlock over hostage releases was broken.",
+          "summary": "Palestinians displaced from northern Gaza began returning on foot after Israel allowed them to cross the military zone dividing the enclave. The move followed a breakthrough in a deadlock over hostage releases.",
           "links": [
             {
               "url": "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db",
@@ -845,20 +823,19 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[21]"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         },
         {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "summary": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "summary": "Roblox has agreed to pay $75 million to settle a Texas lawsuit concerning child safety. The settlement requires changes intended to protect children from sexual predators, inappropriate content and other online harms.",
           "links": [
             {
-              "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+              "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
               "source": "TechCrunch",
-              "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-              "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-              "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
-              "imageAlt": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+              "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+              "excerpt": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+              "imageAlt": "Roblox to pay $75M to settle Texas child safety lawsuit",
               "outlet": "TechCrunch",
               "sourceBias": "Center",
               "sourceReliability": "medium",
@@ -871,15 +848,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[22]",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
-          "imageAlt": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+          "imageAlt": "Roblox to pay $75M to settle Texas child safety lawsuit",
           "imageCredit": "TechCrunch"
         },
         {
           "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-          "summary": "Most Britons uncomfortable over use of smart glasses, poll finds. Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.\n\nThe tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. <a href=\"https://www.theguardian.",
+          "summary": "Most Britons are uncomfortable with smart glasses, according to a poll reported by The Guardian. Only about a third are at ease with camera-equipped spectacles being used by neighbours or in local shops, amid broader concern about devices that can record and analyse what wearers see.",
           "links": [
             {
               "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
@@ -900,15 +876,14 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[23]",
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
           "imageUrl": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
           "imageAlt": "Most Britons uncomfortable over use of smart glasses, poll finds",
           "imageCredit": "The Guardian"
         },
         {
           "title": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
-          "summary": "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes. Troubles at Vanke raise questions about the continued spread of the property crisis and whether the Chinese state will step in.",
+          "summary": "Leading Chinese property developer Vanke has reported a huge loss, underscoring widening distress in the country's real-estate sector. Its troubles raise questions about how far the property crisis may spread and whether the Chinese state will intervene.",
           "links": [
             {
               "url": "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863",
@@ -929,12 +904,11 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[24]"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         },
         {
           "title": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
-          "summary": "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack.\n\nSome of the women were held alone for extended periods and spent eight months in tunnels, an Israeli medical official said.",
+          "summary": "Some Israeli women freed from captivity still had shrapnel in their bodies from the October 7 attack, according to an Israeli medical official. The official said some had been held alone for long periods and spent eight months in tunnels.",
           "links": [
             {
               "url": "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e",
@@ -955,8 +929,7 @@
               "ratingMethod": "deterministic-local-article-heuristic-v2"
             }
           ],
-          "summaryMethod": "deterministic-multi-source-mini-story-fallback-v1",
-          "summaryFallbackReason": "lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a model in the developer page or use the 'lms load' command.\",         \"type\":; retryError=lm-studio-summary-http-error: 400: {     \"error\": {         \"message\": \"No models loaded. Please load a mod; summaryBatchSize=1; chunkIndexes=[25]"
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
         }
       ]
     }
