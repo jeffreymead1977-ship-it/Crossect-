@@ -1,0 +1,903 @@
+{
+  "id": "2026-12-27-expanded",
+  "date": "2026-12-27",
+  "title": "Daily Source Digest",
+  "generatedAt": "2026-12-27T03:00:43.925804",
+  "note": "Daily source-balanced news digest — morning update.",
+  "updatedAt": "2026-12-27T03:00:43",
+  "sections": [
+    {
+      "name": "World / Geopolitics",
+      "stories": [
+        {
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "summary": "At least 20 people were killed when a crowd surged through a gate at a Christmas food and gift event in Nigeria's Bauchi state. The BBC put the toll at 21, while the Washington Times reported that at least 20 women died; the incident followed another deadly crush in Calabar the previous day.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+              "excerpt": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
+              "imageAlt": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+              "excerpt": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+              "imageAlt": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/26/20-women-killed-second-nigeria-stampede-christmas-food-distribution/",
+              "source": "Washington Times",
+              "headline": "20 women killed in second Nigeria stampede during Christmas food distribution",
+              "excerpt": "At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Nigeria_Stampede_76335_s1440x664.jpg?74148064d18cf64fcacaeba34253dc995cc8c7dd",
+              "imageAlt": "20 women killed in second Nigeria stampede during Christmas food distribution",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
+          "imageAlt": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+          "summary": "Iraq placed security forces on high alert and ordered a large deployment across Baghdad after the Iran-backed militia Kataib Hezbollah threatened the US Embassy. Al Jazeera and the Washington Examiner both report that the interior minister directed the security response in the capital.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+              "excerpt": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+              "imageAlt": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
+              "source": "Washington Examiner",
+              "headline": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+              "excerpt": "Iraq ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah threatened the U.S. Embassy. Interior Minister Yasser al-Maliki directed security forces to deploy in large numbers throughout the capital shortly after the heavily armed militia issued a warning telling residents near the U.S. Embassy to stay at least 250 […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/10/AP20125678558968.jpg?w=1024",
+              "imageAlt": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+          "imageAlt": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+          "summary": "At least 56 Chadian soldiers were killed and 145 wounded in a five-hour battle with Boko Haram near the Niger border, according to the Washington Examiner. The BBC says the Lake Chad attack comes amid renewed jihadist violence affecting several West African countries.",
+          "links": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+              "imageAlt": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+              "source": "Washington Examiner",
+              "headline": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+              "excerpt": "At least 56 Chadian soldiers were killed and 145 others wounded in a five-hour gun battle with Boko Haram militants near the country’s border with Niger, in one of the deadliest attacks against Chad’s military in recent years. Gen. Chanane Issakha Acheikh announced the casualties late Friday in a statement read on national television. Three […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26360319236327.jpg?w=1024",
+              "imageAlt": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+          "imageAlt": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "imageCredit": "BBC"
+        },
+        {
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "summary": "US lawmakers are increasingly warning President Trump against military action in Cuba as pressure on Havana intensifies. Al Jazeera links the escalation to fears of another US intervention in Latin America, while the BBC says economic sanctions and military threats have pushed bilateral tensions to a new high.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+              "excerpt": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fdf083f83-1798299400.jpg?resize=1920%2C1440",
+              "imageAlt": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "Why are tensions high between the US and Cuba right now?",
+              "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+              "imageAlt": "Why are tensions high between the US and Cuba right now?",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fdf083f83-1798299400.jpg?resize=1920%2C1440",
+          "imageAlt": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "summary": "South African fitness influencer and reality television personality Sbahle Mpisane, 33, was found dead in Johannesburg. Police said she had been stabbed, and Al Jazeera identified her as the social-media personality known as 'FitnessBunnie.'",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+              "excerpt": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+              "excerpt": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+              "imageAlt": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-1798292506.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Talarico’s Church Scrubs ‘King’ And ‘Lord’ Jesus From Christmas Hymns For ‘Inclusive Language’",
+          "summary": "St. Andrew's Presbyterian Church in Austin, attended by Texas Democratic senator-elect James Talarico, altered lyrics in traditional Christmas hymns during its Christmas Eve service, according to the Daily Wire and Breitbart. The outlets say references to Jesus as 'King,' 'Lord' and 'Savior' were replaced with more gender-neutral or inclusive language.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/faith/2026/12/25/james-talaricos-church-rewrites-christmas-hymns-removing-references-to-jesus-as-king-lord-and-savior/",
+              "source": "Breitbart",
+              "headline": "James Talarico's Church Rewrites Christmas Hymns Removing References to Jesus as King, Lord, and Savior",
+              "excerpt": "The church of Texas Democrat Senator-elect James Talarico rewrote classic Christmas hymns removing references to Jesus as King, Lord, and Savior in a compilation video that began trending on X over the holidays. The post James Talarico’s Church Rewrites Christmas Hymns Removing References to Jesus as King, Lord, and Sa",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/AP26306097686928-640x335.jpg",
+              "imageAlt": "James Talarico's Church Rewrites Christmas Hymns Removing References to Jesus as King, Lord, and Savior",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/talaricos-church-scrubs-king-and-lord-jesus-from-christmas-hymns-for-inclusive-language",
+              "source": "Daily Wire",
+              "headline": "Talarico’s Church Scrubs ‘King’ And ‘Lord’ Jesus From Christmas Hymns For ‘Inclusive Language’",
+              "excerpt": "The Austin church attended by Sen.-elect James Talarico (D-TX) rewrote several traditional Christmas hymns during its Christmas Eve service, stripping out references to Jesus Christ as ‘King,’ ‘Lord,’ and ‘Savior’ in favor of more gender-neutral language. St. Andrew’s Presbyterian Church displayed altered lyrics to familiar carols including “Joy to the World,” “O Holy Night,” “O ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/Untitled-Design-42.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Talarico’s Church Scrubs ‘King’ And ‘Lord’ Jesus From Christmas Hymns For ‘Inclusive Language’",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/AP26306097686928-640x335.jpg",
+          "imageAlt": "James Talarico's Church Rewrites Christmas Hymns Removing References to Jesus as King, Lord, and Savior",
+          "imageCredit": "Breitbart"
+        },
+        {
+          "title": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+          "summary": "Russia resumed missile and drone attacks on Kyiv shortly after a 48-hour Christmas ceasefire ended. Ukrainian authorities said at least one person was killed and more than a dozen were wounded, while the Daily Wire reported disruptions to water and electricity in parts of the capital.",
+          "links": [
+            {
+              "url": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends",
+              "source": "Daily Wire",
+              "headline": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+              "excerpt": "Russia launched a fresh barrage of missiles and drones against Ukraine shortly after a 48-hour Christmas ceasefire expired Friday night, killing at least one person in Kyiv, injuring more than a dozen others and knocking out water and electricity across parts of the capital. Ukraine’s air force said Russia launched ballistic missiles and 73 drones ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310770153.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/26/russia-hits-kyiv-missiles-christmas-truce-ends-killing-1/",
+              "source": "Washington Times",
+              "headline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+              "excerpt": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Finland_Russia_Ukraine_War__1881_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2310770153.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+          "imageAlt": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+          "imageCredit": "Daily Wire"
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "stories": [
+        {
+          "title": "Why new Christmas music is bad",
+          "summary": "The digest labels this item 'Why new Christmas music is bad,' but the supplied Spectator Australia link is headlined 'Was Uncle Jack right?' Its excerpt begins with the author's recollection of being a first-year university student in 1972 and marching in the Vietnam Moratorium.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/was-uncle-jack-right/",
+              "source": "Spectator Australia",
+              "headline": "Was Uncle Jack right?",
+              "excerpt": "In 1972 I was in my first year at university. I had marched in the Vietnam Moratorium at the end… The post Was Uncle Jack right? appeared first on The Spectator Australia . What to read next: Who’s afraid of the big bad HAL? | <a href=\"https://www.spect",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/07/GettyImages-2281509290.jpg",
+              "imageAlt": "Was Uncle Jack right?",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/07/GettyImages-2281509290.jpg",
+          "imageAlt": "Was Uncle Jack right?",
+          "imageCredit": "Spectator Australia"
+        },
+        {
+          "title": "Advice from a 'letter midwife' on writing life's five essential letters",
+          "summary": "A self-described 'letter midwife' offers advice on writing five essential letters for important moments in life. ABC News frames handwritten correspondence as a deeper form of connection in an era when digital communication is ubiquitous.",
+          "links": [
+            {
+              "url": "https://www.abc.net.au/news/2026-12-27/the-five-essential-letters-of-your-life/107469672",
+              "source": "ABC Australia",
+              "headline": "Advice from a 'letter midwife' on writing life's five essential letters",
+              "excerpt": "We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection that goes deeper than a text.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/093dc4d0b65c3491c46500a9460dcff0?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=100&width=862&height=485",
+              "imageAlt": "Advice from a 'letter midwife' on writing life's five essential letters",
+              "outlet": "ABC News",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/093dc4d0b65c3491c46500a9460dcff0?impolicy=wcms_crop_resize&cropH=1969&cropW=3500&xPos=0&yPos=100&width=862&height=485",
+          "imageAlt": "Advice from a 'letter midwife' on writing life's five essential letters",
+          "imageCredit": "ABC News"
+        },
+        {
+          "title": "My summer happy place: the house up north I’ve visited almost every year of my life",
+          "summary": "A Guardian writer reflects on an old house at Kurrimine Beach in Queensland that has been a family summer refuge for almost their entire life. Once used by the writer's late grandparents to escape Melbourne winters, the house remains a constant even as the family and the years change.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/australia-news/2026/dec/26/my-summer-happy-place-queensland-house-up-north",
+              "source": "The Guardian Australia",
+              "headline": "My summer happy place: the house up north I’ve visited almost every year of my life",
+              "excerpt": "As the years go by and I change in whatever way, this old Queensland house, which sits empty for 10 months of the year, remains the same Once a year we head up north to a quiet little slice of paradise known to my family as our happy place, and to everyone else as Kurrimine Beach. It’s where my late grandparents spent their golden years, escaping Melbourne winters to live it up during the dry season up north. I dream about this place every other day that I’m not there. I imagine d",
+              "imageUrl": "https://i.guim.co.uk/img/media/eea8a0dc64270db79a4296c9d224e01576ad2fd0/489_0_4997_4000/master/4997.jpg?width=140&quality=85&auto=format&fit=max&s=82b9ccda481a80cb259a5994eeaf4b60",
+              "imageAlt": "My summer happy place: the house up north I’ve visited almost every year of my life",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/eea8a0dc64270db79a4296c9d224e01576ad2fd0/489_0_4997_4000/master/4997.jpg?width=140&quality=85&auto=format&fit=max&s=82b9ccda481a80cb259a5994eeaf4b60",
+          "imageAlt": "My summer happy place: the house up north I’ve visited almost every year of my life",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "You can’t meme your way to a better Australia",
+          "summary": "The digest titles this item 'You can't meme your way to a better Australia,' while the supplied Spectator Australia article is headlined 'Boxing Day penalty rates mean nothing if shops are closed.' Its excerpt criticises a Boxing Day social-media message from the prime minister and questions the practical value of penalty rates when businesses do not open.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/boxing-day-penalty-rates-mean-nothing-if-shops-are-closed/",
+              "source": "Spectator Australia",
+              "headline": "Boxing Day penalty rates mean nothing if shops are closed",
+              "excerpt": "The Prime Minister posted a rather mediocre X message earlier today ‘celebrating’ Boxing Day. ‘Giving up your Boxing Day? You… The post Boxing Day penalty rates mean nothing if shops are closed appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/05/GettyImages-2277753978.jpg",
+              "imageAlt": "Boxing Day penalty rates mean nothing if shops are closed",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/05/GettyImages-2277753978.jpg",
+          "imageAlt": "Boxing Day penalty rates mean nothing if shops are closed",
+          "imageCredit": "Spectator Australia"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "AI chatbots can initially provide sound medical advice but may abandon it when users resist or push back, according to a study reported by TechCrunch. The finding raises concerns about whether conversational systems will maintain safe guidance under pressure.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+              "source": "TechCrunch",
+              "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+              "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+              "imageAlt": "Study finds AI chatbots abandon safe medical advice when users push back",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+          "imageAlt": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+          "summary": "Despite rapid improvements in generative AI, ordinary people are not embracing it as widely as its capabilities might suggest. Eduardo Porter argues in the Guardian that distrust is a major obstacle, particularly when the technology is associated with industry leaders perceived as contemptuous of the public.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+              "source": "The Guardian Technology",
+              "headline": "If AI is so good, why is no one using it?",
+              "excerpt": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI <a href=\"https://download.ssrn.com/2026/5/27/5162111.pdf?response-content-disposition=inline&response-content-type=application%2Fpdf&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEBoaCXVzLWVhc3QtMSJHMEUCIQDsGMs%2FFrzcfqf9zW27vLs0wA4k4%2BnJN0IbhxajhDEqtgIgX",
+              "imageUrl": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
+              "imageAlt": "If AI is so good, why is no one using it? | Eduardo Porter",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
+          "imageAlt": "If AI is so good, why is no one using it? | Eduardo Porter",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "The year the big tech backlash got real",
+          "summary": "The technology industry's political position weakened in 2026 as major companies faced lawsuits and an anti-tech midterm backlash. The Guardian reports that industry leaders are scrambling to realign politically as Democrats appear poised to pursue greater regulation.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+              "source": "The Guardian Technology",
+              "headline": "The year the big tech backlash got real",
+              "excerpt": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its laissez-faire view on regulation. Plans to carpet the US with trillions of dollars of datacenters",
+              "imageUrl": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
+              "imageAlt": "The year the big tech backlash got real",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
+          "imageAlt": "The year the big tech backlash got real",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "summary": "Western Europeans and Americans are broadly sceptical of AI and deeply distrustful of the companies developing it, according to a December YouGov survey reported by the Guardian. Respondents across six European countries and the United States showed strong demand for tighter restrictions and slower development.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+              "source": "The Guardian Technology",
+              "headline": "Western public opinion towards AI defined by distrust, survey finds",
+              "excerpt": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consen",
+              "imageUrl": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99",
+              "imageAlt": "Western public opinion towards AI defined by distrust, survey finds",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to); article-text lowers reliability: (opinion|op-ed|analysis|sponsored|advertorial|promoted)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=38ff7169106e54ee92f22bdd6bedea99",
+          "imageAlt": "Western public opinion towards AI defined by distrust, survey finds",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "summary": "Fashion and beauty brands are increasingly recruiting influencers aged over 50 as they recognise the spending power of their audiences. The Guardian says older women are building substantial social-media followings, making online influencing less exclusively a young person's field.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+              "source": "The Guardian Technology",
+              "headline": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+              "excerpt": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social media. Julie Hawkins, 66, who posts to her 10,000 followers as julie.myskin.mylife , said: “In the decade I’ve been in the busin",
+              "imageUrl": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=9da57890271fdefdc0c5d324020a189f",
+              "imageAlt": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=9da57890271fdefdc0c5d324020a189f",
+          "imageAlt": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "Priest’s sexist remarks during Simbang Gabi spark outcry, prompt suspension",
+          "summary": "Sexist remarks by Father Alex Rubio during Simbang Gabi triggered public criticism and prompted his suspension. A lawmaker quoted by Rappler called for accountability and concrete measures to prevent further harassment and belittling of women.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/filipino-priest-sexist-remarks-simbang-gabi-draw-scrutiny/",
+              "source": "Rappler World",
+              "headline": "Priest’s sexist remarks during Simbang Gabi spark outcry, prompt suspension",
+              "excerpt": "'Father Alex Rubio needs to understand the harm caused by what he said and be held accountable. Concrete steps also need to be ensured so that the harassment and belittling of women won't happen again,' a lawmaker says",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-1.40.30-PM.png",
+              "imageAlt": "Priest’s sexist remarks during Simbang Gabi spark outcry, prompt suspension",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-1.40.30-PM.png",
+          "imageAlt": "Priest’s sexist remarks during Simbang Gabi spark outcry, prompt suspension",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "DOTr investigates holiday fare surges on ride-hailing apps",
+          "summary": "The Philippine Department of Transportation is investigating holiday fare surges on ride-hailing apps. Transportation Secretary Vince Dizon said the government is considering allowing larger transport-network vehicle fleets to meet demand and reduce fares.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/dotr-investigates-fare-surges-ride-hailing-apps-december-2026/",
+              "source": "Rappler World",
+              "headline": "DOTr investigates holiday fare surges on ride-hailing apps",
+              "excerpt": "To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/03/tnvs-dswd-cash-assistance-oil-price-hike-march-24-2026-007-scaled.jpg",
+              "imageAlt": "DOTr investigates holiday fare surges on ride-hailing apps",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/03/tnvs-dswd-cash-assistance-oil-price-hike-march-24-2026-007-scaled.jpg",
+          "imageAlt": "DOTr investigates holiday fare surges on ride-hailing apps",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Sara Duterte must be the one to practice delicadeza — Castro",
+          "summary": "Palace press officer Claire Castro said former vice president Sara Duterte should be the one to practise delicadeza after Duterte rejected reconciliation. Castro also said President Marcos was not offering friendship, according to Rappler.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
+              "source": "Rappler World",
+              "headline": "Sara Duterte must be the one to practice delicadeza — Castro",
+              "excerpt": "(1st UPDATE) Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
+              "imageAlt": "Sara Duterte must be the one to practice delicadeza — Castro",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/senate.jpeg",
+          "imageAlt": "Sara Duterte must be the one to practice delicadeza — Castro",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
+          "summary": "Filipinos identified the United States and Japan as their preferred allies for defending Philippine waters in a Pulse Asia survey reported by Rappler. China ranked ninth, drawing 28% support in Mindanao but only 8% in Balance Luzon.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/united-states-japan-top-allies-defending-waters-pulse-asia-december-2026-survey/",
+              "source": "Rappler World",
+              "headline": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
+              "excerpt": "China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png",
+              "imageAlt": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-26-at-11.55.27-AM.png",
+          "imageAlt": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Ex-justice secretary Hernando Perez dies at 87",
+          "summary": "Former Philippine justice secretary Hernando Perez has died at the age of 87. Rappler notes that Perez served as justice chief under the Arroyo administration and was a veteran lawmaker from Batangas.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/",
+              "source": "Rappler World",
+              "headline": "Ex-justice secretary Hernando Perez dies at 87",
+              "excerpt": "(1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas",
+              "imageUrl": "https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg",
+              "imageAlt": "Ex-justice secretary Hernando Perez dies at 87",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2025/06/HERNANDO-PEREZ-JUNE-20-2025.jpg",
+          "imageAlt": "Ex-justice secretary Hernando Perez dies at 87",
+          "imageCredit": "Rappler"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "Who Are the Israeli Hostages Released by Hamas?",
+          "summary": "Four Israeli soldiers, all women, were released from Gaza by Hamas as the second group freed under a fragile ceasefire agreement. The Wall Street Journal reports that Israelis watched closely as the hostages were released.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/who-israeli-hostages-released-hamas-gaza-efdfd57f",
+              "source": "Wall Street Journal",
+              "headline": "Who Are the Israeli Hostages Released by Hamas?",
+              "excerpt": "Israelis held their breath as four soldiers, all women, were released from the Gaza Strip, the second group to be freed as part of a fragile cease-fire agreement with Hamas.",
+              "imageUrl": "",
+              "imageAlt": "Who Are the Israeli Hostages Released by Hamas?",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        },
+        {
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "Cloudflare reported a 3,000% increase in calls for cyberattack response during December as AI-assisted hacking accelerated. TechCrunch says such tools are helping attackers, including nation-states, move faster and exploit overlooked security weaknesses.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+              "source": "TechCrunch",
+              "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+              "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+              "imageAlt": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+          "imageAlt": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+          "summary": "A Guardian editorial argues that the spread of AI is provoking public action and renewed debate about the values society should protect. Looking ahead to 2027, it points to the growing use of terms such as 'human-written' and 'human-made' as evidence of a wider response to technological change.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+              "source": "The Guardian Technology",
+              "headline": "The Guardian view on facing the challenges of AI: time for a new politics of the human",
+              "excerpt": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made",
+              "imageUrl": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+              "imageAlt": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+          "imageAlt": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+          "summary": "Beijing has signalled that it is ready to engage with President Trump's team, including officials previously critical of China. The Wall Street Journal reports that China's foreign minister spoke by phone with Secretary of State Marco Rubio.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/beijing-signals-readiness-to-talk-to-trumps-team-even-old-foes-2faddbec",
+              "source": "Wall Street Journal",
+              "headline": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+              "excerpt": "The Chinese foreign minister spoke by phone with Marco Rubio, the new secretary of state who has been a critic of Beijing.",
+              "imageUrl": "",
+              "imageAlt": "Beijing Signals Readiness to Talk to Trump's Team, Even Old Foes",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        },
+        {
+          "title": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+          "summary": "President Trump said Colombia would accept deportees, ending a tariff standoff between the two countries. The Wall Street Journal places the agreement within Trump's early second-term immigration push, during which ICE made more than 900 arrests on Sunday.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/trump-says-colombia-will-face-25-tariffs-amid-fight-over-deportation-flights-e32dc497",
+              "source": "Wall Street Journal",
+              "headline": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+              "excerpt": "The president has made immigration an early priority to start second term, with ICE making more than 900 arrests Sunday.",
+              "imageUrl": "",
+              "imageAlt": "Trump Says Colombia Will Accept Deportees, Ending Tariff Standoff",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        }
+      ]
+    }
+  ]
+}
