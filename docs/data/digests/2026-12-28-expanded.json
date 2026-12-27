@@ -1,0 +1,921 @@
+{
+  "id": "2026-12-28-expanded",
+  "date": "2026-12-28",
+  "title": "Daily Source Digest",
+  "generatedAt": "2026-12-28T03:00:43.285121",
+  "note": "Daily source-balanced news digest — morning update.",
+  "updatedAt": "2026-12-28T03:00:43",
+  "sections": [
+    {
+      "name": "World / Geopolitics",
+      "stories": [
+        {
+          "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+          "summary": "Russian attacks across Ukraine killed at least 10 people as drone and aerial-bomb strikes continued, according to the linked reports. Al Jazeera reported at least 12 deaths and said Ukraine claimed to have struck a Russian missile-components factory, while the Washington Times said neighbouring countries reported drone incursions and crashes.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Russian attacks kill at least 12 across Ukraine",
+              "excerpt": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b312de3-1798385123.jpg?resize=1920%2C1440",
+              "imageAlt": "Russian attacks kill at least 12 across Ukraine",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/27/russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
+              "source": "Washington Times",
+              "headline": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+              "excerpt": "Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/27/Russia_Ukraine_War_32965_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b312de3-1798385123.jpg?resize=1920%2C1440",
+          "imageAlt": "Russian attacks kill at least 12 across Ukraine",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+          "summary": "Crowds of Hezbollah supporters gathered for the funeral of the group's top military commander after he was killed in an Israeli air strike south of Beirut. The procession was described as a show of defiance.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Hezbollah holds funeral for commander killed in Israeli strike",
+              "excerpt": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798388152.jpg?resize=1920%2C1080&quality=80",
+              "imageAlt": "Hezbollah holds funeral for commander killed in Israeli strike",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "headline": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+              "excerpt": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+              "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
+              "imageAlt": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+              "outlet": "BBC",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798388152.jpg?resize=1920%2C1080&quality=80",
+          "imageAlt": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Ebola in Congo tops 14,000 confirmed cases",
+          "summary": "Confirmed Ebola cases in the Democratic Republic of the Congo have exceeded 14,000, according to government data cited by the Washington Times. Al Jazeera described a sharp daily surge in what it called the country's fastest-growing Ebola outbreak.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Ebola cases soar to 14,000 in DR Congo",
+              "excerpt": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314c81-1798392961.jpg?resize=1920%2C1440",
+              "imageAlt": "Ebola cases soar to 14,000 in DR Congo",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/27/ebola-congo-tops-14000-confirmed-cases/",
+              "source": "Washington Times",
+              "headline": "Ebola in Congo tops 14,000 confirmed cases",
+              "excerpt": "The number of confirmed cases in Congo's Ebola outbreak has exceeded 14,000, government data showed Sunday.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/21/Congo_Ebola_351_6_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "Ebola in Congo tops 14,000 confirmed cases",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314c81-1798392961.jpg?resize=1920%2C1440",
+          "imageAlt": "Ebola cases soar to 14,000 in DR Congo",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
+          "summary": "A helicopter crashed on a mountain in Nepal on Sunday, killing all four people aboard, officials said. The aircraft had been carrying workers and construction supplies to a hydroelectric power project.",
+          "links": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+              "source": "Al Jazeera",
+              "headline": "Helicopter crash in Nepal kills all four on board",
+              "excerpt": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+              "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31470e3479-1798391566.jpg?resize=1920%2C1440",
+              "imageAlt": "Helicopter crash in Nepal kills all four on board",
+              "outlet": "Al Jazeera",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "medium",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtontimes.com/news/2026/dec/27/crash-nepal-mountain-kills-4-aboard-helicopter/",
+              "source": "Washington Times",
+              "headline": "A helicopter crash on a Nepal mountain kills all 4 aboard",
+              "excerpt": "A helicopter crashed on a mountain in Nepal on Sunday, killing all four people on board, officials said.",
+              "imageUrl": "https://twt-thumbs.washtimes.com/media/image/2026/12/27/Nepal_Helicopter_Crash_943_5_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+              "imageAlt": "A helicopter crash on a Nepal mountain kills all 4 aboard",
+              "outlet": "Washington Times",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31470e3479-1798391566.jpg?resize=1920%2C1440",
+          "imageAlt": "Helicopter crash in Nepal kills all four on board",
+          "imageCredit": "Al Jazeera"
+        },
+        {
+          "title": "Trump Administration Offers Help To Americans As Maldives Christmas Ban Sparks Outcry",
+          "summary": "The US State Department offered consular help to Americans in the Maldives after a government directive called for Christmas celebrations to be halted, including activities that could affect tourists. The department also urged travellers to exercise increased caution, while one linked report said the ministry document included an image of a noose.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/asia/2026/12/27/state-department-acts-after-muslim-country-popular-with-u-s-tourists-bans-christmas-with-deadly-threat/",
+              "source": "Breitbart",
+              "headline": "State Department Acts After Muslim Country Popular with U.S. Tourists Bans Christmas with Deadly Threat",
+              "excerpt": "The State Department offered to help U.S. tourists after a Maldives government ministry issued a document calling for a ban on Christmas celebrations across the island country -- the warning also coming with an image of a noose on Christmas Day. The post State Department Acts After Muslim Country Popular with U.S. Tou",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/maldives-640x335.jpg",
+              "imageAlt": "State Department Acts After Muslim Country Popular with U.S. Tourists Bans Christmas with Deadly Threat",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/trump-administration-offers-help-to-americans-as-maldives-christmas-ban-sparks-outcry",
+              "source": "Daily Wire",
+              "headline": "Trump Administration Offers Help To Americans As Maldives Christmas Ban Sparks Outcry",
+              "excerpt": "The Trump administration is offering consular assistance to Americans visiting the Maldives after a government directive called for Christmas celebrations to be halted across the Muslim island nation, including activities that could affect foreign tourists. Under Secretary of State Sarah B. Rogers said Friday that American travelers deserve to know the restrictions they could face ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2235633456.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Trump Administration Offers Help To Americans As Maldives Christmas Ban Sparks Outcry",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://nypost.com/2026/12/27/lifestyle/maldives-outlaws-christmas-festivities-and-permanently-bans-israeli-passport-holders/",
+              "source": "New York Post",
+              "headline": "What to know about the US travel advisory as popular tourist destination bans Christmas celebrations",
+              "excerpt": "The U.S. State Department is urging tourists to exercise increased caution if traveling to the Maldives",
+              "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153147333.jpg?w%3D1024",
+              "imageAlt": "What to know about the US travel advisory as popular tourist destination bans Christmas celebrations",
+              "outlet": "New York Post",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (public broadcaster|regulator|court|ministry|department)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/maldives-640x335.jpg",
+          "imageAlt": "State Department Acts After Muslim Country Popular with U.S. Tourists Bans Christmas with Deadly Threat",
+          "imageCredit": "Breitbart"
+        },
+        {
+          "title": "Feds have issued at least 80 subpoenas in sprawling Ilhan Omar investigation: Report",
+          "summary": "Federal prosecutors in Minnesota have reportedly issued at least 80 grand-jury subpoenas in an investigation into Representative Ilhan Omar's immigration history and possible immigration fraud. The linked reports say one subpoena went to Virginia resident Hindi Omar Mohamed, who is contesting it.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/politics/2026/12/26/report-feds-issue-80-subpoenas-in-ilhan-omar-citizenship-fraud-probe/",
+              "source": "Breitbart",
+              "headline": "Report: Feds Issue 80 Subpoenas in Ilhan Omar Citizenship Fraud Probe",
+              "excerpt": "Federal prosecutors in Minnesota have issued at least 80 grand jury subpoenas in the criminal investigation of Rep. Ilhan Omar's immigration history, according to a report published Saturday. The post Report: Feds Issue 80 Subpoenas in Ilhan Omar Citizenship Fraud Probe appeared first on Breit",
+              "imageUrl": "https://media.breitbart.com/media/2026/11/Ilhan-Omar-1-640x335.jpg",
+              "imageAlt": "Report: Feds Issue 80 Subpoenas in Ilhan Omar Citizenship Fraud Probe",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=low; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.dailywire.com/news/feds-issue-dozens-of-subpoenas-cast-wide-net-in-ilhan-omar-probe",
+              "source": "Daily Wire",
+              "headline": "Feds Issue Dozens Of Subpoenas, Cast Wide Net In Ilhan Omar Probe",
+              "excerpt": "The Department of Justice has issued at least 80 subpoenas in the probe digging into Rep. Ilhan Omar’s (D-MN) immigration history. According to a new report from Fox News Digital, at least one woman connected to Omar — whose real name, according to the Justice Department, is Ilhan Nur Said Elmi — is fighting the ...",
+              "imageUrl": "https://dw-wp-production.imgix.net/2026/10/GettyImages-2258194517.jpg?ar=16%3A9&auto=compress&crop=faces&cs=origin&fit=crop&w=1200&h=800&ixlib=react-9.11.0",
+              "imageAlt": "Feds Issue Dozens Of Subpoenas, Cast Wide Net In Ilhan Omar Probe",
+              "outlet": "Daily Wire",
+              "sourceBias": "Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/house/4845022/feds-issue-80-subpoenas-ilhan-omar-investigation/",
+              "source": "Washington Examiner",
+              "headline": "Feds have issued at least 80 subpoenas in sprawling Ilhan Omar investigation: Report",
+              "excerpt": "The Department of Justice has issued dozens of subpoenas connected to its investigation into whether Rep. Ilhan Omar (D-MN) committed immigration fraud, according to a new report. The government subpoenaed Hindi Omar Mohamed, a Virginia resident, last month, with the filing indicating it was the 80th issued by the U.S. attorney’s office in Minnesota as […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/10/AP26285444534618.jpg?w=1024",
+              "imageAlt": "Feds have issued at least 80 subpoenas in sprawling Ilhan Omar investigation: Report",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to), (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/11/Ilhan-Omar-1-640x335.jpg",
+          "imageAlt": "Report: Feds Issue 80 Subpoenas in Ilhan Omar Citizenship Fraud Probe",
+          "imageCredit": "Breitbart"
+        },
+        {
+          "title": "January Supplemental Security direct payment up to $1,029 goes out in four days",
+          "summary": "January's Supplemental Security Income payment, worth up to $1,029, is due early because of the New Year's federal holiday. A separate linked report says January 2027 Social Security retirement payments begin on January 13 for recipients born on or before the 10th of a month.",
+          "links": [
+            {
+              "url": "https://www.breitbart.com/economy/2026/12/26/january-payment-coming-early-for-ssi-recipients-because-of-federal-holiday/",
+              "source": "Breitbart",
+              "headline": "January Payment Coming Early for SSI Recipients Because of Federal Holiday",
+              "excerpt": "Those who receive Supplemental Security Income (SSI) because of low income or qualifying conditions like blindness and other disabilities will have their first 2027 payment a day early because of the New Year's holiday. The post January Payment Coming Early for SSI Recipients Because of Federal Holiday appeared first on <a rel=\"nofollow\"",
+              "imageUrl": "https://media.breitbart.com/media/2026/12/AP24079459358377-640x335.png",
+              "imageAlt": "January Payment Coming Early for SSI Recipients Because of Federal Holiday",
+              "outlet": "Breitbart",
+              "sourceBias": "Right",
+              "sourceReliability": "low",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Right",
+              "confidence": "low",
+              "reliability": "low",
+              "reliabilityBasis": "source-prior=low; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            },
+            {
+              "url": "https://www.washingtonexaminer.com/news/4817233/first-round-of-january-social-security-payments-goes-out-in-17-days/",
+              "source": "Washington Examiner",
+              "headline": "First round of January Social Security payments goes out in 17 days",
+              "excerpt": "The first round of January 2027 Social Security payments for retirees, now capped at $5,358, will be issued in 17 days. When will payments arrive? Retirees born on or before the 10th of a month will receive this payment on Wednesday, Jan. 13. The second round will go out on Wednesday, Jan. 20, 2027, to […]",
+              "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/10/iStock-1586267240-e1793129275280.jpg?w=1024",
+              "imageAlt": "First round of January Social Security payments goes out in 17 days",
+              "outlet": "Washington Examiner",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://media.breitbart.com/media/2026/12/AP24079459358377-640x335.png",
+          "imageAlt": "January Payment Coming Early for SSI Recipients Because of Federal Holiday",
+          "imageCredit": "Breitbart"
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "stories": [
+        {
+          "title": "Why new Christmas music is bad",
+          "summary": "A Spectator Australia item carries the title “Why new Christmas music is bad,” but the available linked headline and excerpt discuss supporting small businesses at Christmas. The supplied material says Christmas is a time for communities to come together and for people to show gratitude.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/this-christmas-give-the-gift-of-supporting-small-business/",
+              "source": "Spectator Australia",
+              "headline": "This Christmas, give the gift of supporting small business",
+              "excerpt": "Christmas is a time for communities to come together, and for friends and family to show gratitude by recognising the… The post This Christmas, give the gift of supporting small business appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/the",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-158320223.jpg",
+              "imageAlt": "This Christmas, give the gift of supporting small business",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Right",
+              "alignment": "Right",
+              "alignmentBasis": "article-text: Right cue(s): (tax cuts|red tape|small business|property rights|free speech)",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2026/12/GettyImages-158320223.jpg",
+          "imageAlt": "This Christmas, give the gift of supporting small business",
+          "imageCredit": "Spectator Australia"
+        },
+        {
+          "title": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
+          "summary": "Day two of the Boxing Day Test produced an unusual reversal of roles, with a bowler emerging as one of the series' most reliable batters and a batter topping the wicket-taking charts. Glenn Phillips also took what ABC News described as the catch of the summer.",
+          "links": [
+            {
+              "url": "https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788",
+              "source": "ABC Australia",
+              "headline": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
+              "excerpt": "A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.",
+              "imageUrl": "https://live-production.wcms.abc-cdn.net.au/3e92b1eac5a831420ce67f3d638d52b2?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485",
+              "imageAlt": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
+              "outlet": "ABC News",
+              "sourceBias": "Center",
+              "sourceReliability": "high",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2",
+              "quality": "Public broadcaster"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/3e92b1eac5a831420ce67f3d638d52b2?impolicy=wcms_crop_resize&cropH=450&cropW=800&xPos=0&yPos=0&width=862&height=485",
+          "imageAlt": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
+          "imageCredit": "ABC News"
+        },
+        {
+          "title": "Ian Richardson obituary",
+          "summary": "Ian Richardson, a longtime BBC World Service news manager and head of correspondents, has died aged 89. Born in the coal-mining town of Wonthaggi in Australia, he spent most of his career in Britain across the BBC's international radio and television news services.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/media/2026/dec/27/ian-richardson-obituary",
+              "source": "The Guardian Australia",
+              "headline": "Ian Richardson obituary",
+              "excerpt": "My friend Ian Richardson, who has died aged 89, was for many years a news manager and head of correspondents at the BBC World Service. Ian was born in Wonthaggi, a coal-mining town about 85 miles south of Melbourne in Australia. Although he spent most of his working life in Britain and in myriad sections of the BBC’s world radio and TV news services, he remained and sounded to the last the incorrigible, laconic Aussie. <a href=\"https://www.theguardian.com/media/2026/dec/27/ian-richa",
+              "imageUrl": "https://i.guim.co.uk/img/media/954142d53cd4d25ac039aee714705f171d449bdf/169_187_913_730/master/913.jpg?width=140&quality=85&auto=format&fit=max&s=703618aec656cc9ca19435f819b0b7be",
+              "imageAlt": "Ian Richardson obituary",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/954142d53cd4d25ac039aee714705f171d449bdf/169_187_913_730/master/913.jpg?width=140&quality=85&auto=format&fit=max&s=703618aec656cc9ca19435f819b0b7be",
+          "imageAlt": "Ian Richardson obituary",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "You can’t meme your way to a better Australia",
+          "summary": "A Spectator Australia item is titled “You can’t meme your way to a better Australia,” but the supplied link headline and excerpt instead look back at toy soldiers, minibikes and comic-book advertising around Christmas 1977. The available excerpt asks readers whether they remember a beach-landing battle scene printed on the inside back cover of 1970s comics.",
+          "links": [
+            {
+              "url": "https://www.spectator.com.au/2026/12/on-toy-soldiers-and-minibikes-christmas-1977/",
+              "source": "Spectator Australia",
+              "headline": "On toy soldiers and minibikes, Christmas 1977",
+              "excerpt": "Does anyone remember the inside back cover of 1970s comic books that had a beach landing battle scene? It was… The post On toy soldiers and minibikes, Christmas 1977 appeared first on The Spectator Australia . What to read next: <a href=\"https://www.spectator.com.au/2026/12/why-im-sick-of-christmas-deniers-in-o",
+              "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2022/12/christmas2.jpg",
+              "imageAlt": "On toy soldiers and minibikes, Christmas 1977",
+              "outlet": "Spectator Australia",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "medium",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.spectator.com.au/wp-content/uploads/2022/12/christmas2.jpg",
+          "imageAlt": "On toy soldiers and minibikes, Christmas 1977",
+          "imageCredit": "Spectator Australia"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "summary": "The Asia-Pacific region is ending 2026 on heightened cyber alert after a suspected AI-assisted attack targeted China's payments sector. TechCrunch also reports that a series of regional data breaches put the personal information of millions of people at risk.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+              "source": "TechCrunch",
+              "headline": "Asia-Pacific ends 2026 on high cyber alert",
+              "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+              "imageAlt": "Asia-Pacific ends 2026 on high cyber alert",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=medium; article-text raises reliability: (data|study|report|filing|statement|interview|confirmed|verified)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+          "imageAlt": "Asia-Pacific ends 2026 on high cyber alert",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+          "summary": "LGBTQ+ films including La Bola Negra, Elsinore and Club Kid have become commercial and critical successes. The Guardian says their reception could set the stage for an unusually queer Oscars field, while noting that many acclaimed LGBTQ+ films of the 2020s have remained under-seen.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+              "source": "The Guardian Technology",
+              "headline": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+              "excerpt": "With La Bola Negra, Elsinore and Club Kid becoming commercial and critical sensations, we are likely on the brink of the queerest Oscars to date In some ways, every year is a great year for queer cinema, whether Hollywood recognises it or not. There have been heaps of masterful, under-seen examples of the genre in the 2020s alone: I’ve loved Paul B Preciado’s bewitching documentary-essay <a href=\"https://www.theguardian.com/film/article/2024/jul/02/orlando-my-political-biography-review-",
+              "imageUrl": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=0c82469b82ab30be9dbd1cf2d1905345",
+              "imageAlt": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/7afb5a75027b4a3dbbf2062e0e20929155fb599b/494_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=0c82469b82ab30be9dbd1cf2d1905345",
+          "imageAlt": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+          "summary": "A Guardian commentary challenges claims that an AI-dominated future is inevitable and proposes refusal or inaction as an alternative. It argues that some of the loudest advocates of unstoppable technological progress also stand to gain financially from it.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+              "source": "The Guardian Technology",
+              "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+              "excerpt": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go",
+              "imageUrl": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
+              "imageAlt": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=140&quality=85&auto=format&fit=max&s=0601e009b4a0f76b4760928d7a1a5aa4",
+          "imageAlt": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "summary": "Fashion and beauty brands are increasingly working with digital creators aged over 50 to reach older women with substantial spending power. The Guardian highlights 66-year-old Julie Hawkins, who posts under julie.myskin.mylife to about 10,000 followers.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+              "source": "The Guardian Technology",
+              "headline": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+              "excerpt": "Brands are turning to older digital creators as they realise the spending power of the women they reach Online influencing is not only a young person’s game as fashion and beauty brands increasingly turn to older women to promote their products thanks to their huge numbers of followers on social media. Julie Hawkins, 66, who posts to her 10,000 followers as julie.myskin.mylife , said: “In the decade I’ve been in the busin",
+              "imageUrl": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=9da57890271fdefdc0c5d324020a189f",
+              "imageAlt": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/81415253a01ef989936145b078fd97c8a1d75fbb/0_0_3163_2530/master/3163.jpg?width=140&quality=85&auto=format&fit=max&s=9da57890271fdefdc0c5d324020a189f",
+          "imageAlt": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+          "summary": "A Guardian editorial argues that AI's growing influence is prompting public resistance and renewed debate about human values. It points to the Cambridge Dictionary's selection of “human” as its 2026 word of the year and the growing use of terms such as “human-written” and “human-made.”",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+              "source": "The Guardian Technology",
+              "headline": "The Guardian view on facing the challenges of AI: time for a new politics of the human",
+              "excerpt": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of the year for 2026, editors noted the rising use of compounds such as human-written and human-made",
+              "imageUrl": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+              "imageAlt": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+          "imageAlt": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    },
+    {
+      "name": "Asia Pacific",
+      "stories": [
+        {
+          "title": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
+          "summary": "Analysts Julio Teehankee and Mark Thompson say Sara Duterte's conviction may resolve a potential constitutional crisis in the Philippine Senate but will not erase the Duterte political base. They argue that deep divisions between Manila and the south remain unresolved.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/analysts-warn-sara-ouster-does-not-extinguish-duterte-base-map-scenarios-2028/",
+              "source": "Rappler World",
+              "headline": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
+              "excerpt": "'Sara Duterte’s conviction resolves a potential constitutional crisis in the Senate, but it does nothing to heal the deep cleavages between Imperial Manila and the south,' academics Julio Teehankee and Mark Thompson write",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/SARA-DOWNFALL.jpg",
+              "imageAlt": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/SARA-DOWNFALL.jpg",
+          "imageAlt": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Senate urged to pass measure abolishing travel tax",
+          "summary": "Tax reform advocate Mon Abrea is urging the Philippine Senate to pass proposed legislation abolishing the travel tax. He questioned the delay and called on senators to honour their commitment to scrap the levy.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/",
+              "source": "Rappler World",
+              "headline": "Senate urged to pass measure abolishing travel tax",
+              "excerpt": "Tax reform advocate Mon Abrea questions the delay in passing the proposed legislation, and urges senators to honor their commitment to scrap the travel tax",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/02/image2.jpeg",
+              "imageAlt": "Senate urged to pass measure abolishing travel tax",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/02/image2.jpeg",
+          "imageAlt": "Senate urged to pass measure abolishing travel tax",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
+          "summary": "A Rappler commentary argues that Mindanao's identity cannot be reduced to support for the Duterte family. It says equating the region with one political dynasty denies the diversity of its people.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/mindanao/beyond-duterte-family-regional-identity/",
+              "source": "Rappler World",
+              "headline": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
+              "excerpt": "To insist that being Mindanaoan means standing with one political family is to deny the very diversity that makes the region what it is",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/BBM-MIGZ-SARA.jpg",
+              "imageAlt": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/BBM-MIGZ-SARA.jpg",
+          "imageAlt": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Sotto seeks smaller vice presidential security detail",
+          "summary": "Vice President Tito Sotto wants a smaller security detail than the contingent assigned to Sara Duterte. Duterte had faced criticism over the size of her security team.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/tito-sotto-vice-president-security/",
+              "source": "Rappler World",
+              "headline": "Sotto seeks smaller vice presidential security detail",
+              "excerpt": "Vice President Tito Sotto prefers a smaller security detail than Sara Duterte, who faced criticism over the size of her contingent",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/tito-sotto-vice-president-oath-taking-presser-december-24-2026-004-scaled.jpg",
+              "imageAlt": "Sotto seeks smaller vice presidential security detail",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/tito-sotto-vice-president-oath-taking-presser-december-24-2026-004-scaled.jpg",
+          "imageAlt": "Sotto seeks smaller vice presidential security detail",
+          "imageCredit": "Rappler"
+        },
+        {
+          "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+          "summary": "Vice President Tito Sotto says the former Office of the Vice President administration must account for P70.2 million in disallowed spending. He said the disputed funds and other issues must be addressed so the new office can begin with a clean slate.",
+          "links": [
+            {
+              "url": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
+              "source": "Rappler World",
+              "headline": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+              "excerpt": "Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate",
+              "imageUrl": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
+              "imageAlt": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+              "outlet": "Rappler",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://www.rappler.com/tachyon/2026/12/tito-sotto-December-23-2026-2.jpg",
+          "imageAlt": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+          "imageCredit": "Rappler"
+        }
+      ]
+    },
+    {
+      "name": "Business / Finance",
+      "stories": [
+        {
+          "title": "Jeju Air Crash Probe Focuses On Engine Damage After Bird Strike",
+          "summary": "Investigators examining the Jeju Air crash are focusing on engine damage following a bird strike. The pilots' actions after the strike are also an early focus of the probe, according to people familiar with the investigation.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/jeju-air-crash-probe-focuses-on-engine-damage-after-bird-strike-3bafc2ff",
+              "source": "Wall Street Journal",
+              "headline": "Jeju Air Crash Probe Focuses On Engine Damage After Bird Strike",
+              "excerpt": "Pilots’ actions after that strike are an early focus of the investigation, according to people familiar with the probe.",
+              "imageUrl": "",
+              "imageAlt": "Jeju Air Crash Probe Focuses On Engine Damage After Bird Strike",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text raises reliability: (reuters|associated press|ap news|court documents|officials said|according to)",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "summary": "A TechCrunch retrospective argues that the technology industry's eccentricities became less amusing in 2026. It links that shift to artificial intelligence becoming more widespread beyond purely online settings.",
+          "links": [
+            {
+              "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+              "source": "TechCrunch",
+              "headline": "Why tech made us feel insane this year",
+              "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+              "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+              "imageAlt": "Why tech made us feel insane this year",
+              "outlet": "TechCrunch",
+              "sourceBias": "Center",
+              "sourceReliability": "medium",
+              "bias": "Center",
+              "alignment": "Center",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Center",
+              "confidence": "medium",
+              "reliability": "medium",
+              "reliabilityBasis": "source-prior=medium; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+          "imageAlt": "Why tech made us feel insane this year",
+          "imageCredit": "TechCrunch"
+        },
+        {
+          "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+          "summary": "Silicon Valley moguls are financing cash-strapped fashion and film ventures as they seek influence and legitimacy in creative industries disrupted by AI. The Guardian points to the forthcoming film Artificial, about Sam Altman's 2023 experience, as part of the trend.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+              "source": "The Guardian Technology",
+              "headline": "Cash for cachet: tech bros are buying their way into fashion and film",
+              "excerpt": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino’s film about Sam Altman’s 2023 f",
+              "imageUrl": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=21ac8c697509f22ff79f7610c9f98ade",
+              "imageAlt": "Cash for cachet: tech bros are buying their way into fashion and film",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/87fe7eceeb30d0dd671cfc6b0c19f4f17d5fc7b2/622_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=21ac8c697509f22ff79f7610c9f98ade",
+          "imageAlt": "Cash for cachet: tech bros are buying their way into fashion and film",
+          "imageCredit": "The Guardian"
+        },
+        {
+          "title": "Hamas Took More Than 200 Hostages From Israel. Here's What We Know.",
+          "summary": "Hamas took more than 200 hostages from Israel on October 7. Israel says 91 abductees remain in captivity, including the bodies of at least 34 people.",
+          "links": [
+            {
+              "url": "https://www.wsj.com/articles/hamas-hostages-israel-gaza-41432124",
+              "source": "Wall Street Journal",
+              "headline": "Hamas Took More Than 200 Hostages From Israel. Here's What We Know.",
+              "excerpt": "Israel says 91 hostages abducted on Oct. 7 remain in captivity, including the bodies of at least 34.",
+              "imageUrl": "",
+              "imageAlt": "Hamas Took More Than 200 Hostages From Israel. Here's What We Know.",
+              "outlet": "Wall Street Journal",
+              "sourceBias": "Lean Right",
+              "sourceReliability": "high",
+              "bias": "Lean Right",
+              "alignment": "Lean Right",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Right",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1"
+        },
+        {
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "summary": "King Charles used his Christmas address to warn that artificial intelligence could bring both tremendous good and great harm, urging that its “white heat” not eclipse the “light of humanity.” The broadcast was the first seasonal address recorded at Highgrove House, while Queen Camilla missed the Christmas Day service at Sandringham as she recovered from flu.",
+          "links": [
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+              "source": "The Guardian Technology",
+              "headline": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+              "excerpt": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional Christmas Day service at Sandringham as she recovered from the flu .",
+              "imageUrl": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
+              "imageAlt": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+              "outlet": "The Guardian",
+              "sourceBias": "Lean Left",
+              "sourceReliability": "high",
+              "bias": "Lean Left",
+              "alignment": "Lean Left",
+              "alignmentBasis": "source-default-fallback: no article alignment cues; source prior=Lean Left",
+              "confidence": "high",
+              "reliability": "high",
+              "reliabilityBasis": "source-prior=high; article-text: no reliability modifier cues",
+              "ratingMethod": "deterministic-local-article-heuristic-v2"
+            }
+          ],
+          "summaryMethod": "barry-openai-codex-multi-source-mini-story-v1",
+          "imageUrl": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
+          "imageAlt": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "imageCredit": "The Guardian"
+        }
+      ]
+    }
+  ]
+}
