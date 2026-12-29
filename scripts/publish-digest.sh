@@ -46,7 +46,7 @@ DIGEST_PATH="$REPO_ROOT/docs/data/digests/${DIGEST_DATE}-expanded.json"
 TODAY_FILE="$REPO_ROOT/docs/data/digests/today-expanded.json"
 # A scheduled publish must never turn a fallback or stale edition into today's news.
 if [ -f "$TODAY_FILE" ]; then
-  python3 "$REPO_ROOT/scripts/editorial-digest.py" verify --output "$TODAY_FILE"
+  python3 "$REPO_ROOT/scripts/editorial-digest.py" verify --check-prior --output "$TODAY_FILE"
   python3 - "$TODAY_FILE" "$DIGEST_DATE" <<'PYEDITORIAL'
 import json,sys
 d=json.load(open(sys.argv[1]))
@@ -88,7 +88,7 @@ if [ -f "$DIGEST_PATH" ]; then
     exit 1
   fi
   echo "Digest freshness validated OK."
-  python3 "$REPO_ROOT/scripts/editorial-digest.py" verify --output "$DIGEST_PATH"
+  python3 "$REPO_ROOT/scripts/editorial-digest.py" verify --check-prior --output "$DIGEST_PATH"
 else
   echo ""
   echo "No expanded digest found at $DIGEST_PATH — skipping freshness check."

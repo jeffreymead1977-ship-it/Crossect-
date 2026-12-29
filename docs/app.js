@@ -464,7 +464,8 @@ function renderCoverageStrip(story) {
 
   const label = document.createElement("span");
   label.className = "coverage-label";
-  label.textContent = `${sourceCount(story)} sources`;
+  const core = (story.links || []).filter(link => link.coverageRole === "core").length;
+  label.textContent = core ? `${core} core · ${sourceCount(story)} sources` : `${sourceCount(story)} sources`;
   wrapper.title = "Coverage colours show outlet tendencies; article assessments appear on each link."
   wrapper.append(label);
   return wrapper;
@@ -502,6 +503,12 @@ function renderSourceRow(link) {
   outlet.textContent = link.headline ? linkOutlet(link) : "";
   if (outlet.textContent && link.ratingMethod === "editorial-article-evidence-v1" && link.sourceBias) {
     outlet.textContent += ` · Outlet tendency: ${normalizeBias(link.sourceBias)}`;
+  }
+
+  if (link.coverageRole) {
+    outlet.textContent += link.coverageRole === "core" ? " · Core reporting" : " · Related context";
+    if (link.reportingOrigin && ["Reuters", "Associated Press", "Australian Associated Press", "AFP"].includes(link.reportingOrigin)) outlet.textContent += ` · ${link.reportingOrigin}`;
+    if (link.eventConnection) outlet.title = link.eventConnection;
   }
 
   const excerpt = document.createElement("span");

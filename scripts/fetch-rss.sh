@@ -216,6 +216,7 @@ def parse_rss(xml_file):
             except:
                 pub_date = clean_text(pubdate_elem.text)
         
+        author = clean_text(item.findtext("author") or item.findtext("{http://purl.org/dc/elements/1.1/}creator") or "")
         # Extract image from media tags or HTML description
         image_url = extract_image_from_media(item)
         if not image_url and desc_elem is not None and desc_elem.text:
@@ -227,6 +228,7 @@ def parse_rss(xml_file):
                 "title": title,
                 "url": url,
                 "source": source_name,
+                "author": author,
                 "pubDate": pub_date,
                 "summary": summary[:850] if len(summary) > 850 else summary,
                 "imageUrl": image_url if image_url and not image_url.startswith('data:') else ""
@@ -238,8 +240,10 @@ def parse_rss(xml_file):
         for entry in root.findall('.//atom:entry', atom_ns):
             title_elem = entry.find('atom:title', atom_ns)
             link_elem = entry.find('atom:link', atom_ns)
-            summary_elem = entry.find('atom:summary', atom_ns) or entry.find('atom:content', atom_ns)
-            pubdate_elem = entry.find('atom:published', atom_ns) or entry.find('atom:updated', atom_ns)
+            summary_elem = entry.find('atom:summary', atom_ns)
+            if summary_elem is None: summary_elem = entry.find('atom:content', atom_ns)
+            pubdate_elem = entry.find('atom:published', atom_ns)
+            if pubdate_elem is None: pubdate_elem = entry.find('atom:updated', atom_ns)
             
             title = clean_text(title_elem.text) if title_elem is not None and title_elem.text else ""
             url = clean_text(link_elem.get('href', '')) if link_elem is not None else ""
@@ -260,6 +264,7 @@ def parse_rss(xml_file):
                     "title": title,
                     "url": url,
                     "source": source_name,
+                    "author": clean_text(entry.findtext("atom:author/atom:name", namespaces=atom_ns) or ""),
                     "pubDate": pub_date,
                     "summary": summary[:850] if len(summary) > 850 else summary,
                     "imageUrl": ""

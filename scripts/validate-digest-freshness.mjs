@@ -1,5 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import {execFileSync} from "node:child_process";
+import {fileURLToPath} from "node:url";
 
 const currentPath = path.resolve(process.argv[2] || "");
 const digestsDir = path.resolve(process.argv[3] || path.dirname(currentPath));
@@ -72,6 +74,9 @@ function hostname(value = "") {
 }
 
 function sourceFamily(link) {
+  if (["France 24", "RFI"].includes(link.sourceFamily)) return "France Médias Monde";
+  if (["Philstar", "BusinessWorld"].includes(link.sourceFamily)) return "Philstar Media Group";
+  if (link.sourceFamily) return link.sourceFamily;
   const host = hostname(link.url);
   if (host.endsWith("abc.net.au")) return "ABC Australia";
   if (host.endsWith("sbs.com.au")) return "SBS";
@@ -107,6 +112,18 @@ function isPreviousDigest(digest, current) {
 }
 
 async function findPreviousDigest(current) {
+  // The last successfully pushed candidate is the previous publication even
+  // when the morning and noon editions share the same Perth date and ID.
+  // Never compare a historical fixture to a newer or identical live edition.
+  try {
+    const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+    const lastPublished = JSON.parse(execFileSync("git", ["show", "origin/main:docs/data/digests/today-expanded.json"], {cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"]}));
+    if (lastPublished.generatedAt && current.generatedAt &&
+        Date.parse(lastPublished.generatedAt) < Date.parse(current.generatedAt) &&
+        lastPublished.date <= current.date) return lastPublished;
+  } catch {
+    // Historical editions use the dated archive.
+  }
   const indexPath = path.join(digestsDir, "index.json");
   const index = await readJson(indexPath).catch(() => ({ digests: [] }));
   const indexEntries = (index.digests || [])
@@ -165,7 +182,7 @@ const topFamily = [...familyCounts.entries()].sort((a, b) => b[1] - a[1])[0] || 
 const topFamilyRatio = topFamily[1] / Math.max(journalismLinkCount, 1);
 
 const report = [
-  `Freshness check ${current.id} vs ${previous.id}`,
+  `Freshness check ${current.id} (${current.generatedAt}) vs ${previous.id} (${previous.generatedAt})`,
   `Repeated URLs: ${repeatedUrls.length}/${currentUrls.size} (${Math.round(urlOverlap * 100)}%)`,
   `Similar story titles: ${repeatedStories.length}/${currentStories.length} (${Math.round(storyOverlap * 100)}%)`,
   `Australia stories: ${ausStories.length}/${currentStories.length} (${Math.round(australiaStoryRatio * 100)}%)`,

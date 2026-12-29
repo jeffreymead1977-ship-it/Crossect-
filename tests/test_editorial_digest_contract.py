@@ -16,9 +16,9 @@ class Contract(unittest.TestCase):
     fam=families[(3*n+j)%len(families)];ident=f"{n:02d}{j}"
     url="https://"+ed.DOMAINS[fam][0]+f"/news/event-{n}-{j}"
     self.records[ident]={"id":ident,"family":fam,"source":fam,"url":url,"title":f"Source report {n} version {j}","excerpt":f"Different independently sourced report {j} on event {n}","publishedAt":self.ref.isoformat(),"imageUrl":""}
-    entries.append({"id":ident,"preview":f"A concise independent report about important event {n}.","rating":{"alignment":"Unknown/Mixed","confidence":"low","reliability":"medium","alignmentBasis":"Limited evidence in the public excerpt","reliabilityBasis":"Attributed report; cannot independently verify full context"}})
-   self.stories.append({"section":ed.SECTIONS[0] if n<9 else ed.SECTIONS[1] if n<13 else ed.SECTIONS[4],"headline":f"Neutral editorial coverage of event {n}","summary":"The reporting describes a significant development in the ongoing event. Independent outlets reported the development and gave their respective context.","event":f"event {n}","articles":entries})
-  self.payload={"feed_sha256":"example","stories":self.stories}
+    entries.append({"id":ident,"coverageRole":"core","eventEvidence":f"independently sourced report {j} on event {n}","eventConnection":"Reports the same underlying event.","reportingOrigin":ed.independent_family(fam),"preview":f"A concise independent report about important event {n}.","rating":{"alignment":"Unknown/Mixed","confidence":"low","reliability":"medium","alignmentBasis":"Limited evidence in the public excerpt","reliabilityBasis":"Attributed report; cannot independently verify full context"}})
+   self.stories.append({"section":ed.SECTIONS[0] if n<9 else ed.SECTIONS[1] if n<13 else ed.SECTIONS[4],"headline":f"Neutral editorial coverage of event {n}","summary":"The reporting describes a significant development in the ongoing event. Independent outlets reported the development and gave their respective context.","event":f"event {n}","eventAnchors":[f"event {n}","report"],"articles":entries})
+  self.payload={"feed_sha256":"example","regionalReview":{"Australia":"Four important Australian stories with independent reports.","Philippines":"No additional corroborated Philippine candidate in fixture.","topicConcentration":"All stories cover distinct events in this fixture."},"stories":self.stories}
  def build(self,p=None):
   return ed.build(p or self.payload,"example",self.ref,self.records)
  def test_valid_full_edition(self):
@@ -45,6 +45,43 @@ class Contract(unittest.TestCase):
   with self.assertRaises(ValueError):self.build(p)
  def test_same_parent_publisher_counts_once(self):
   self.assertEqual(ed.independent_family("France 24"),ed.independent_family("RFI"))
+ def test_core_and_context_are_different(self):
+  p=copy.deepcopy(self.payload)
+  for entry in p["stories"][0]["articles"][1:]:entry["coverageRole"]="context"
+  with self.assertRaisesRegex(ValueError,"two independent core"):self.build(p)
+ def test_background_source_does_not_corroborate_event(self):
+  p=copy.deepcopy(self.payload)
+  p["stories"][0]["eventAnchors"]=["Kashmir","avalanche"]
+  for j in range(3):
+   a=self.records[f"00{j}"]
+   a["title"]="Heavy snowfall in Kashmir"
+   a["excerpt"]="Heavy winter snowfall affects roads across Kashmir."
+   p["stories"][0]["articles"][j]["eventEvidence"]="Heavy winter snowfall affects roads across Kashmir"
+  with self.assertRaisesRegex(ValueError,"does not support both"):self.build(p)
+ def test_duplicate_wire_reporting_rejected(self):
+  p=copy.deepcopy(self.payload)
+  for entry in p["stories"][0]["articles"][:2]:entry["reportingOrigin"]="Reuters"
+  with self.assertRaisesRegex(ValueError,"Duplicate or missing reporting origin"):self.build(p)
+ def test_shared_philstar_parent(self):
+  self.assertEqual(ed.independent_family("Philstar"),ed.independent_family("BusinessWorld"))
+ def test_real_regional_fixture_rejects_shared_parent(self):
+  p=copy.deepcopy(self.payload)
+  rows=[("Philstar","Trade deficit widens to $6.9 billion in November","The country recorded a wider trade deficit in November compared to a year ago."),
+        ("BusinessWorld","Philippine trade deficit balloons in November","Higher imports contributed to the widening of the trade deficit in November.")]
+  for j,(family,title,excerpt) in enumerate(rows):
+   ident=f"00{j}";self.records[ident].update(family=family,source=family,url="https://"+ed.DOMAINS[family][0]+f"/business/{ident}",title=title,excerpt=excerpt)
+   p["stories"][0]["articles"][j].update(eventEvidence="trade deficit in November",reportingOrigin=ed.independent_family(family))
+  p["stories"][0].update(eventAnchors=["trade deficit","November"],headline="Philippines reports a wider November goods deficit",articles=p["stories"][0]["articles"][:2])
+  with self.assertRaisesRegex(ValueError,"independent outlet families"):self.build(p)
+ def test_prior_same_day_requires_new_core_and_explanation(self):
+  old,_=self.build()
+  p=copy.deepcopy(self.payload);p["priorEditionGeneratedAt"]=old["generatedAt"]
+  with self.assertRaisesRegex(ValueError,"material development"):ed.build(p,"example",self.ref,self.records,old)
+  for row in p["stories"]:row["materialDevelopment"]="New details reported in a subsequent edition."
+  with self.assertRaisesRegex(ValueError,"newly published core"):ed.build(p,"example",self.ref,self.records,old)
+ def test_rejects_invented_excerpt(self):
+  p=copy.deepcopy(self.payload);p["stories"][0]["articles"][0]["eventEvidence"]="Absolutely invented source evidence"
+  with self.assertRaisesRegex(ValueError,"short exact phrase"):self.build(p)
  def test_fails_invalid_article_rating(self):
   p=copy.deepcopy(self.payload);p["stories"][0]["articles"][0]["rating"]["alignment"]="Official"
   with self.assertRaises(ValueError):self.build(p)
