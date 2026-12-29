@@ -88,6 +88,7 @@ if [ -f "$DIGEST_PATH" ]; then
     exit 1
   fi
   echo "Digest freshness validated OK."
+  python3 "$REPO_ROOT/scripts/editorial-digest.py" verify --output "$DIGEST_PATH"
 else
   echo ""
   echo "No expanded digest found at $DIGEST_PATH — skipping freshness check."
@@ -132,7 +133,7 @@ for df in digest_files[:10]:  # Keep last 10
             "note": data.get("note", ""),
             "sectionCount": len(sections),
             "storyCount": total_stories,
-            "sourceCount": sum(len(s.get("stories", [])) for s in sections),
+            "sourceCount": sum(len(story.get("links", [])) for section in sections for story in section.get("stories", [])),
             "sections": [{"name": s.get("name", ""), "storyCount": len(s.get("stories", []))} for s in sections]
         })
     except:
