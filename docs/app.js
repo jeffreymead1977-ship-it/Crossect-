@@ -156,7 +156,7 @@ function confidenceValue(value) {
 }
 
 function linkConfidence(link) {
-  return confidenceValue(link?.confidence || link?.reliability || link?.quality || sourceMeta(link).confidence);
+  return confidenceValue(link?.reliability || link?.confidence || link?.quality || sourceMeta(link).confidence);
 }
 
 function linkOutlet(link) {
@@ -219,9 +219,13 @@ function allLinks(digest = state.currentDigest) {
   return allStories(digest).flatMap((story) => story.links || []);
 }
 
+function outletBias(link) {
+  return normalizeBias(link?.sourceBias || sourceMeta(link).bias || linkBias(link));
+}
+
 function countBias(links) {
   return links.reduce((counts, link) => {
-    const key = linkBias(link);
+    const key = outletBias(link);
     counts[key] = (counts[key] || 0) + 1;
     return counts;
   }, {});
@@ -453,13 +457,15 @@ function renderCoverageStrip(story) {
 
   for (const link of links) {
     const segment = document.createElement("div");
-    segment.className = `seg ${segmentClass(linkBias(link))}`;
+    segment.className = `seg ${segmentClass(outletBias(link))}`;
+    segment.title = `${linkOutlet(link)}: ${outletBias(link)} (outlet tendency)`;
     wrapper.append(segment);
   }
 
   const label = document.createElement("span");
   label.className = "coverage-label";
   label.textContent = `${sourceCount(story)} sources`;
+  wrapper.title = "Coverage colours show outlet tendencies; article assessments appear on each link."
   wrapper.append(label);
   return wrapper;
 }
@@ -494,6 +500,9 @@ function renderSourceRow(link) {
   const outlet = document.createElement("span");
   outlet.className = "source-outlet";
   outlet.textContent = link.headline ? linkOutlet(link) : "";
+  if (outlet.textContent && link.ratingMethod === "editorial-article-evidence-v1" && link.sourceBias) {
+    outlet.textContent += ` · Outlet tendency: ${normalizeBias(link.sourceBias)}`;
+  }
 
   const excerpt = document.createElement("span");
   excerpt.className = "source-excerpt";
@@ -508,10 +517,11 @@ function renderSourceRow(link) {
   const confidence = linkConfidence(link);
   const indicators = document.createElement("div");
   indicators.className = "source-indicators";
-  indicators.append(
-    renderIndicatorScale("Alignment", alignmentScale, bias, "bias", alignmentActiveValues(bias)),
-    renderIndicatorScale("Reliability", reliabilityScale, confidence, "reliability")
-  );
+  const articleAlignment = renderIndicatorScale("Alignment", alignmentScale, bias, "bias", alignmentActiveValues(bias));
+  const articleReliability = renderIndicatorScale("Reliability", reliabilityScale, confidence, "reliability");
+  if (link.alignmentBasis) articleAlignment.title = `Article assessment (${link.confidence || "unknown"} confidence): ${link.alignmentBasis}`;
+  if (link.reliabilityBasis) articleReliability.title = link.reliabilityBasis;
+  indicators.append(articleAlignment, articleReliability);
 
   const quality = document.createElement("span");
   quality.className = "quality";

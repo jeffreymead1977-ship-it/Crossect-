@@ -44,6 +44,17 @@ echo ""
 # If today-expanded.json exists, copy it over the dated digest (always use fresh data)
 DIGEST_PATH="$REPO_ROOT/docs/data/digests/${DIGEST_DATE}-expanded.json"
 TODAY_FILE="$REPO_ROOT/docs/data/digests/today-expanded.json"
+# A scheduled publish must never turn a fallback or stale edition into today's news.
+if [ -f "$TODAY_FILE" ]; then
+  python3 "$REPO_ROOT/scripts/editorial-digest.py" verify --output "$TODAY_FILE"
+  python3 - "$TODAY_FILE" "$DIGEST_DATE" <<'PYEDITORIAL'
+import json,sys
+d=json.load(open(sys.argv[1]))
+if d["date"]!=sys.argv[2] or not d.get("accessScreenedAt"):
+    raise SystemExit("Refusing stale or unscreened editorial edition")
+PYEDITORIAL
+fi
+
 if [ -f "$TODAY_FILE" ]; then
   echo "Found today-expanded.json — copying to $DIGEST_DATE-expanded.json..."
   cp "$TODAY_FILE" "$DIGEST_PATH"

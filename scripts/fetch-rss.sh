@@ -110,6 +110,24 @@ def clean_text(text):
     text = re.sub(r'\s+', ' ', text).strip()
     return text
 
+def clean_summary(text):
+    # Strip embedded markup before truncating, so image tags and newsletter
+    # markup do not consume the editor's entire source excerpt.
+    from html.parser import HTMLParser
+    import html
+    class TextParser(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.parts = []
+        def handle_data(self, data):
+            self.parts.append(data)
+    parser = TextParser()
+    try:
+        parser.feed(html.unescape(text or ""))
+        return clean_text(" ".join(parser.parts))
+    except Exception:
+        return clean_text(text)
+
 def extract_image_from_html(html_content):
     """Extract first image URL from HTML content."""
     if not html_content:
@@ -186,7 +204,7 @@ def parse_rss(xml_file):
         
         title = clean_text(title_elem.text) if title_elem is not None and title_elem.text else ""
         url = clean_text(link_elem.text) if link_elem is not None and link_elem.text else ""
-        summary = clean_text(desc_elem.text) if desc_elem is not None and desc_elem.text else ""
+        summary = clean_summary(desc_elem.text) if desc_elem is not None and desc_elem.text else ""
         
         # Parse pubDate
         pub_date = ""
@@ -210,7 +228,7 @@ def parse_rss(xml_file):
                 "url": url,
                 "source": source_name,
                 "pubDate": pub_date,
-                "summary": summary[:500] if len(summary) > 500 else summary,
+                "summary": summary[:850] if len(summary) > 850 else summary,
                 "imageUrl": image_url if image_url and not image_url.startswith('data:') else ""
             })
     
@@ -225,7 +243,7 @@ def parse_rss(xml_file):
             
             title = clean_text(title_elem.text) if title_elem is not None and title_elem.text else ""
             url = clean_text(link_elem.get('href', '')) if link_elem is not None else ""
-            summary = clean_text(summary_elem.text) if summary_elem is not None and summary_elem.text else ""
+            summary = clean_summary(summary_elem.text) if summary_elem is not None and summary_elem.text else ""
             
             pub_date = ""
             if pubdate_elem is not None and pubdate_elem.text:
@@ -243,7 +261,7 @@ def parse_rss(xml_file):
                     "url": url,
                     "source": source_name,
                     "pubDate": pub_date,
-                    "summary": summary[:500] if len(summary) > 500 else summary,
+                    "summary": summary[:850] if len(summary) > 850 else summary,
                     "imageUrl": ""
                 })
     

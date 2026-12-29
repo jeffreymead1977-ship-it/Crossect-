@@ -96,6 +96,21 @@ CONFIDENCE_SCORE = {"low": 0, "medium": 1, "high": 2}
 SCORE_CONFIDENCE = {0: "low", 1: "medium", 2: "high"}
 
 SOURCE_METADATA = {
+    # Source priors are not article scores. AllSides online news ratings checked
+    # 29 Dec 2026; unrated international outlets remain Unknown/Mixed.
+    "abcnews.go.com": {"outlet":"ABC News US","bias":"Lean Left","confidence":"medium","quality":"Broadcaster"},
+    "abcnews.com": {"outlet":"ABC News US","bias":"Lean Left","confidence":"medium","quality":"Broadcaster"},
+    "npr.org": {"outlet":"NPR","bias":"Lean Left","confidence":"high","quality":"Public radio news"},
+    "cbc.ca": {"outlet":"CBC","bias":"Lean Left","confidence":"high","quality":"Public broadcaster"},
+    "france24.com": {"outlet":"France 24","bias":"Unknown/Mixed","confidence":"medium","quality":"Public international broadcaster"},
+    "rfi.fr": {"outlet":"RFI","bias":"Unknown/Mixed","confidence":"medium","quality":"Public international broadcaster"},
+    "news.sky.com": {"outlet":"Sky News","bias":"Unknown/Mixed","confidence":"medium","quality":"News broadcaster"},
+    "channelnewsasia.com": {"outlet":"CNA","bias":"Unknown/Mixed","confidence":"medium","quality":"International broadcaster"},
+    "philstar.com": {"outlet":"Philstar","bias":"Unknown/Mixed","confidence":"medium","quality":"News publisher"},
+    "arstechnica.com": {"outlet":"Ars Technica","bias":"Unknown/Mixed","confidence":"medium","quality":"Technology specialist"},
+    "thedrive.com": {"outlet":"The Drive","bias":"Unknown/Mixed","confidence":"medium","quality":"Automotive specialist"},
+    "sciencedaily.com": {"outlet":"ScienceDaily","bias":"Unknown/Mixed","confidence":"medium","quality":"Science news aggregator"},
+    "cnbc.com": {"outlet":"CNBC","bias":"Unknown/Mixed","confidence":"medium","quality":"Business news broadcaster"},
     # Domains used by current RSS sources / dashboard fallback.
     "abc.net.au": {
         "outlet": "ABC News",
