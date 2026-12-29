@@ -10,8 +10,8 @@ metric.
 import json
 import os
 import re
-from collections import defaultdict
-from datetime import datetime
+from collections import defaultdict, Counter
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse, urlunparse
 
 from link_metadata import (
@@ -37,8 +37,20 @@ os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
 with open(FEED_PATH) as f:
     feeds = json.load(f)
 
-items = feeds.get("items", [])
-print(f"Loaded {len(items)} feed items")
+raw_items = feeds.get("items", [])
+def publication_time(item):
+    try:
+        dt = datetime.fromisoformat(str(item.get("pubDate") or "").replace("Z", "+00:00"))
+        return dt if dt.tzinfo is not None else None
+    except (TypeError, ValueError):
+        return None
+
+# A daily bulletin must not rank old, undated, or future-dated articles as news.
+now_utc = datetime.now(timezone.utc)
+items = [item for item in raw_items
+         if (stamp := publication_time(item)) is not None
+         and now_utc - timedelta(hours=72) <= stamp <= now_utc + timedelta(minutes=15)]
+print(f"Loaded {len(items)} fresh items; rejected {len(raw_items) - len(items)} stale/undated items")
 
 
 STOPWORDS = {
@@ -134,7 +146,7 @@ def strip_html(value):
 def item_text(item):
     return " ".join(
         strip_html(item.get(field))
-        for field in ("title", "summary", "description", "source")
+        for field in ("title", "summary", "description")
         if item.get(field)
     )
 
@@ -176,7 +188,8 @@ def is_sports_item(item):
     return bool(
         re.search(r"/(sports?|football|soccer|nfl|nba|mlb|nhl|cricket|rugby|afl)(/|$)", url, flags=re.IGNORECASE)
         or re.search(r"\b(sport|sports|football|soccer|nfl|nba|mlb|nhl|cricket|rugby|afl)\b", source, flags=re.IGNORECASE)
-        or re.search(r"\b(world cup|premier league|grand prix|tennis|football|soccer|nfl|nba|cricket|rugby|afl|arsenal|gooner|gooners)\b", title, flags=re.IGNORECASE)
+        or re.search(r"[-/](?:tennis|wrestling|football|soccer|cricket|rugby|afl|nba|nfl|mlb|nhl|wwe|ufc)(?:[-/]|$)", url, flags=re.IGNORECASE)
+        or re.search(r"\b(world cup|premier league|grand prix|tennis|football|soccer|nfl|nba|cricket|rugby|afl|arsenal|gooner|gooners|wrestling|tag team|wwe|ufc|knicks)\b", title, flags=re.IGNORECASE)
     )
 
 
@@ -234,6 +247,7 @@ def item_to_link(item, fallback_domain):
         "url": item.get("url", ""),
         "source": item.get("source") or fallback_domain,
         "headline": title,
+        "publishedAt": item.get("pubDate", ""),
         "excerpt": desc,
         "imageUrl": item.get("imageUrl", ""),
         "imageAlt": item.get("imageAlt", "") or title,
@@ -242,7 +256,7 @@ def item_to_link(item, fallback_domain):
 
 def perspective_for_link(link):
     """Return coarse left/center/right perspective for a digest link, if known."""
-    bias = str(link.get("bias") or link.get("alignment") or link.get("sourceBias") or "").strip()
+    bias = str(link.get("sourceBias") or link.get("bias") or link.get("alignment") or "").strip()
     for perspective, labels in PERSPECTIVE_GROUPS.items():
         if bias in labels:
             return perspective
@@ -296,68 +310,100 @@ def cluster_items(candidates):
         best_index = None
         best_score = 0.0
         for idx, cluster in enumerate(clusters):
-            score, _overlap = story_similarity(tokens, cluster["tokens"])
-            if score > best_score and likely_same_story(tokens, cluster["tokens"]):
+            score, _overlap = story_similarity(tokens, cluster["anchor_tokens"])
+            if score > best_score and likely_same_story(tokens, cluster["anchor_tokens"]):
                 best_index = idx
                 best_score = score
         if best_index is None:
-            clusters.append({"items": [item], "tokens": set(tokens)})
+            clusters.append({"items": [item], "tokens": set(tokens), "anchor_tokens": set(tokens)})
         else:
             clusters[best_index]["items"].append(item)
             clusters[best_index]["tokens"].update(tokens)
     return clusters
 
 
+def story_outlets(story):
+    return {str(link.get("outlet") or link.get("source") or "").strip().lower()
+            for link in story.get("links", []) if isinstance(link, dict)}
+
+def story_perspectives(story):
+    return {perspective_for_link(link) for link in story.get("links", [])
+            if isinstance(link, dict)} & {"left", "center", "right"}
+
+def story_recency(story):
+    stamps = [publication_time({"pubDate": link.get("publishedAt")})
+              for link in story.get("links", []) if isinstance(link, dict)]
+    return max((dt.timestamp() for dt in stamps if dt is not None), default=0)
+
 def cluster_score(story):
-    links = [link for link in story.get("links", []) if isinstance(link, dict)]
-    perspectives = {perspective_for_link(link) for link in links}
-    unique_sources = {str(link.get("outlet") or link.get("source") or "").strip().lower() for link in links}
-    balance_score = sum(1 for p in ("left", "center", "right") if p in perspectives)
-    right_bonus = 1 if "right" in perspectives else 0
-    return (balance_score, min(len(unique_sources), 3), right_bonus, len(unique_sources), len(links), len(story.get("summary", "")))
+    # No political side earns any bonus. Independent perspectives, freshness,
+    # and publisher diversity are the signals; raw excerpt length is not.
+    return (len(story_perspectives(story)), story_recency(story),
+            min(len(story_outlets(story)), 3))
+
+def is_commentary(link):
+    path = urlparse(str(link.get("url") or "")).path
+    source = str(link.get("source") or "")
+    headline = str(link.get("headline") or "")
+    # Opinion-heavy publications remain eligible corroborating links; don't
+    # use their commentary to fill a daily news slot simply for ideological balance.
+    return (source in {"National Review", "Spectator Australia"}
+            or bool(re.search(r"/(?:opinion|commentisfree|editorials?|reviews?|letters)(?:/|$)", path, re.I))
+            or bool(re.search(r"\s\|\s[A-Z][a-z]+\s[A-Z][a-z]+$", headline)))
+
+def factual_news_rank(story):
+    links = story.get("links", [])
+    reporting = [link for link in links if not is_commentary(link)]
+    return bool(reporting), max(({"high": 2, "medium": 1, "low": 0}.get(
+        str(link.get("sourceReliability")), 0) for link in reporting), default=0)
 
 
 def select_balanced_stories(stories, count):
-    """Select section stories while preserving perspective diversity.
-
-    This does not fabricate left/center/right balance within a story. It simply
-    stops high-volume left/center feeds from crowding out available right-leaning
-    coverage when all remaining clusters are single-source.
+    """Prefer cross-perspective reporting, then fill gaps symmetrically.
+    When a section has only one publisher/side available, don't invent balance.
     """
-    ordered = sorted(stories, key=cluster_score, reverse=True)
+    remaining = sorted(stories, key=lambda story: str(story.get("title") or ""))
     selected = []
-    selected_ids = set()
-
-    def story_id(story):
-        links = [link for link in story.get("links", []) if isinstance(link, dict)]
-        return normalize_url(links[0].get("url", "")) if links else story.get("title", "")
-
-    def add_story(story):
-        sid = story_id(story)
-        if not sid or sid in selected_ids or len(selected) >= count:
-            return False
-        selected.append(story)
-        selected_ids.add(sid)
-        return True
-
-    # First take any genuinely balanced/multi-perspective clusters.
-    for story in ordered:
-        perspectives = {perspective_for_link(link) for link in story.get("links", []) if isinstance(link, dict)}
-        if len(story.get("links", [])) >= 3 and all(p in perspectives for p in ("left", "center", "right")):
-            add_story(story)
-
-    # Then ensure at least one story from each broad perspective where available.
-    for perspective in ("right", "center", "left"):
-        for story in ordered:
-            perspectives = {perspective_for_link(link) for link in story.get("links", []) if isinstance(link, dict)}
-            if perspective in perspectives and add_story(story):
-                break
-
-    for story in ordered:
-        if len(selected) >= count:
-            break
-        add_story(story)
+    exposure = Counter()
+    outlets = Counter()
+    while remaining and len(selected) < count:
+        def rank(story):
+            perspectives = story_perspectives(story)
+            # One mixed story counts fractionally in each side, not as several
+            # partisan stories. Equal-weight sides and no fixed priority order.
+            diversity = len(perspectives)
+            projected = exposure.copy()
+            if perspectives:
+                for perspective in perspectives:
+                    projected[perspective] += 1 / diversity
+            spread = sum(projected[p] ** 2 for p in ("left", "center", "right"))
+            repeated = sum(outlets[o] for o in story_outlets(story))
+            return (factual_news_rank(story)[0], diversity, -spread, factual_news_rank(story)[1],
+                    min(len(story_outlets(story)), 3), -repeated, story_recency(story))
+        chosen = max(remaining, key=rank)
+        selected.append(chosen)
+        remaining.remove(chosen)
+        ps = story_perspectives(chosen)
+        for perspective in ps:
+            exposure[perspective] += 1 / len(ps)
+        outlets.update(story_outlets(chosen))
     return selected
+
+def headline_choice(links):
+    """Choose an existing news headline, not the most verbose partisan one.
+    Retain publisher headlines verbatim at link level. Clearly attribute
+    non-centre reports instead of presenting their framing as our own.
+    """
+    def rank(link):
+        title = str(link.get("headline") or "")
+        # Symmetric editorial framing markers (not a claim of objective bias).
+        loaded = len(re.findall(r"\b(?:left[- ]wing|right[- ]wing|far[- ]left|far[- ]right|radical|woke|traitor|outrage|disgrace|slams|blasts|rips|stuns|shocking)\b", title, re.I))
+        rel = {"high": 2, "medium": 1, "low": 0}.get(str(link.get("sourceReliability")), 0)
+        return (not is_commentary(link), -loaded, perspective_for_link(link) == "center", rel, -len(title))
+    best = max(links, key=rank)
+    original = str(best.get("headline") or "")
+    source = str(best.get("outlet") or best.get("source") or "")
+    return (original if perspective_for_link(best) == "center" else f"{source}: {original}"), best
 
 
 def make_section(name, domains, count=5, allowed_sources=None):
@@ -402,12 +448,11 @@ def make_section(name, domains, count=5, allowed_sources=None):
         links = [item_to_link(item, source_domain(item)) for item in cluster["items"]]
         if not links:
             continue
-        # Use the most central/longest headline in the cluster as the display title.
-        title_item = max(cluster["items"], key=lambda item: (len(title_tokens(item) & cluster["tokens"]), len(strip_html(item.get("title", "")))))
-        title = strip_html(title_item.get("title", ""))[:180]
-        summary = strip_html(title_item.get("description", "") or title_item.get("summary", ""))[:700]
-        story = make_story_from_links(title, summary, links)
+        story = make_story_from_links("", "", links)
         if story["links"]:
+            story["title"], primary = headline_choice(story["links"])
+            story["summary"] = str(primary.get("excerpt") or primary.get("headline") or "")
+            story["headlineSource"] = str(primary.get("outlet") or primary.get("source") or "")
             stories.append(story)
 
     selected = select_balanced_stories(stories, count)
@@ -488,8 +533,17 @@ def report_source_balance(digest):
         "  Link perspective totals: "
         + ", ".join(f"{key}={total_links_by_perspective.get(key, 0)}" for key in PERSPECTIVE_ORDER)
     )
-    if total_links_by_perspective.get("right", 0) == 0:
-        print("  WARNING: no right/lean-right coverage is present in this generated digest.")
+    for perspective in ("left", "center", "right"):
+        if total_links_by_perspective.get(perspective, 0) == 0:
+            print(f"  WARNING: no {perspective} coverage is present in this generated digest.")
+    political = [story for section in digest.get("sections", [])
+                 if section.get("name") == "World / Geopolitics"
+                 for story in section.get("stories", [])]
+    counts = Counter(next(iter(ps)) for story in political
+                     if len(ps := story_perspectives(story)) == 1)
+    for p in ("left", "center", "right"):
+        if political and counts[p] > len(political) / 2:
+            print(f"  WARNING: {counts[p]}/{len(political)} world stories rely exclusively on {p} sources.")
     if short_stories:
         print(f"  WARNING: {len(short_stories)} stories have fewer than 3 source links.")
     if missing_perspective_stories:
