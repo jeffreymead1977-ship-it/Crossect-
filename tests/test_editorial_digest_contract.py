@@ -62,6 +62,20 @@ class Contract(unittest.TestCase):
   p=copy.deepcopy(self.payload)
   for entry in p["stories"][0]["articles"][:2]:entry["reportingOrigin"]="Reuters"
   with self.assertRaisesRegex(ValueError,"Duplicate or missing reporting origin"):self.build(p)
+ def test_abc_article_end_wire_credit_not_photo_or_generic_footer(self):
+  share='<footer><div class="ShareUtility_container" data-component="ShareUtility">Share</div></footer>'
+  genuine='<p>Last body paragraph.</p><p class="paragraph_paragraph___QITb"><strong>Reuters</strong></p></div>'+share
+  self.assertEqual(ed.abc_end_credit(genuine),"Reuters")
+  for other in ('<figure><figcaption>Reuters: Photo credit</figcaption></figure></div>'+share,
+                '<p>Reuters said the president spoke.</p></div>'+share,
+                '<p><strong>Reuters</strong></p></div><footer><div>Generic site copyright</div></footer>',
+                '<p><strong>Reuters</strong></p><p>More original reporting.</p></div>'+share):
+   self.assertIsNone(ed.abc_end_credit(other))
+ def test_wire_citation_is_review_hint_not_whole_article_credit(self):
+  article='<p>The pilot reported a threat, <a href="https://apnews.com/article/example">according</a> to the Associated Press.</p><p>The airline confirmed the outcome.</p>'
+  self.assertEqual(ed.cited_wires(article),["Associated Press"])
+  self.assertIsNone(ed.abc_end_credit(article))
+  self.assertEqual(ed.cited_wires('<figure><figcaption>AP Photo</figcaption></figure><p>Reuters has a bureau here.</p>'),[])
  def test_shared_philstar_parent(self):
   self.assertEqual(ed.independent_family("Philstar"),ed.independent_family("BusinessWorld"))
  def test_real_regional_fixture_rejects_shared_parent(self):

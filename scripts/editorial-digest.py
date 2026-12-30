@@ -153,8 +153,10 @@ def check_access(a):
                     authors.append(clean(tag,200))
             for author in re.findall(r'"author"\s*:\s*\{[^{}]{0,300}?"name"\s*:\s*"([^"]+)"',body,re.I):
                 authors.append(author)
+            abc_wire=abc_end_credit(body) if a["family"]=="ABC Australia" else None
+            if abc_wire: authors.append(abc_wire)
             author_wires={w for author in authors if (w:=wire_origin(author))}
-            return {"id":a["id"],"state":"screened","reason":"Anonymous HTTP 200, headline evidence, no explicit paywall marker","bylineWire":next(iter(author_wires)) if len(author_wires)==1 else None}
+            return {"id":a["id"],"state":"screened","reason":"Anonymous HTTP 200, headline evidence, no explicit paywall marker","bylineWire":next(iter(author_wires)) if len(author_wires)==1 else None,"citedWires":cited_wires(body)}
     except urllib.error.HTTPError as e:
         # France Médias Monde publicly provides its RFI and France 24 journalism
         # free of charge; its sites block automated fetching. Use their public
@@ -176,6 +178,24 @@ def wire_origin(author):
  for pattern,wire in ((r"\breuters\b","Reuters"),(r"\baustralian associated press\b|\baap\b","Australian Associated Press"),(r"\bassociated press\b|^ap$","Associated Press"),(r"\bagence france-presse\b|\bafp\b","AFP")):
   if re.search(pattern,text): return wire
  return None
+
+def abc_end_credit(body):
+ # ABC News AU places a standalone wire credit in the last article paragraph
+ # directly before the ShareUtility footer. Do not use picture captions,
+ # in-body references or the site's generic copyright/footer text as bylines.
+ pattern=r'<p\b[^>]*>\s*(?:<strong\b[^>]*>\s*)?(Reuters|Associated Press|Australian Associated Press|AAP|AFP|Agence France-Presse|AP)\s*(?:</strong>\s*)?</p>\s*(?:</div>\s*){1,4}<footer\b[^>]*>\s*<div\b[^>]*data-component=["\']ShareUtility["\']'
+ origins={wire_origin(m.group(1)) for m in re.finditer(pattern,body,re.I)}
+ return next(iter(origins)) if len(origins)==1 else None
+
+def cited_wires(body):
+ # A report can cite a wire for one claim while supplying original reporting
+ # elsewhere. Return review hints, NOT a syndicated-byline verdict.
+ pattern=r"\b(?:according to|as reported by|reported by|told)\s+(?:the\s+)?(Reuters|Associated Press|Australian Associated Press|Agence France-Presse|AAP|AFP|AP)\b"
+ origins=set()
+ for paragraph in re.findall(r'<p\b[^>]*>(.*?)</p>',body,re.I|re.S):
+  for match in re.finditer(pattern,clean(paragraph,10000),re.I):
+   origins.add(wire_origin(match.group(1)))
+ return sorted(x for x in origins if x)
 
 def tokens(value):
  return re.findall(r"[a-z0-9]+",clean(value,1000).lower())
@@ -404,6 +424,7 @@ def main():
       raise ValueError("Article byline identifies "+screened["bylineWire"]+"; correct reporting origin or choose a different report: "+link["headline"])
      link["accessCheck"]=screened["reason"]
      if screened.get("bylineWire"):link["wireByline"]=screened["bylineWire"]
+     if screened.get("citedWires"):link["citedWires"]=screened["citedWires"]
   digest["accessScreenedAt"]=datetime.now(PERTH).isoformat()
  # Validate against the genuine prior digest before replacing the current edition.
  with tempfile.TemporaryDirectory() as tmp:
