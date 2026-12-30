@@ -2,17 +2,49 @@
   "digests": [
     {
       "id": "today-expanded.json",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Daily Source Digest",
-      "generatedAt": "2026-12-30T12:37:28.562007+08:00",
+      "generatedAt": "2026-12-31T03:12:27.601235+08:00",
       "note": "Neutral editorial summaries; compare independently sourced coverage. Article ratings are estimates based on available reporting, not definitive judgments.",
       "sectionCount": 5,
-      "storyCount": 16,
-      "sourceCount": 41,
+      "storyCount": 17,
+      "sourceCount": 46,
       "sections": [
         {
           "name": "World / US / Geopolitics",
-          "storyCount": 8
+          "storyCount": 9
+        },
+        {
+          "name": "Australia",
+          "storyCount": 2
+        },
+        {
+          "name": "Business / Finance",
+          "storyCount": 1
+        },
+        {
+          "name": "Asia Pacific",
+          "storyCount": 2
+        },
+        {
+          "name": "Technology / Science / Aviation",
+          "storyCount": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-expanded.json",
+      "date": "2026-12-31",
+      "title": "Daily Source Digest",
+      "generatedAt": "2026-12-31T03:12:27.601235+08:00",
+      "note": "Neutral editorial summaries; compare independently sourced coverage. Article ratings are estimates based on available reporting, not definitive judgments.",
+      "sectionCount": 5,
+      "storyCount": 17,
+      "sourceCount": 46,
+      "sections": [
+        {
+          "name": "World / US / Geopolitics",
+          "storyCount": 9
         },
         {
           "name": "Australia",
@@ -287,39 +319,7 @@
           "storyCount": 5
         }
       ]
-    },
-    {
-      "id": "2026-12-22-expanded.json",
-      "date": "2026-12-22",
-      "title": "Daily Source Digest",
-      "generatedAt": "2026-12-22T12:30:46.095825",
-      "note": "Daily source-balanced news digest \u2014 morning update.",
-      "sectionCount": 5,
-      "storyCount": 26,
-      "sourceCount": 32,
-      "sections": [
-        {
-          "name": "World / Geopolitics",
-          "storyCount": 7
-        },
-        {
-          "name": "Australia",
-          "storyCount": 4
-        },
-        {
-          "name": "Technology",
-          "storyCount": 5
-        },
-        {
-          "name": "Asia Pacific",
-          "storyCount": 5
-        },
-        {
-          "name": "Business / Finance",
-          "storyCount": 5
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-30"
+  "lastUpdated": "2026-12-31"
 }
