@@ -47,6 +47,7 @@ const sourceMetadata = {
   "bbc.co.uk": { bias: "Center", confidence: "high", outlet: "BBC" },
   "bbc.com": { bias: "Center", confidence: "high", outlet: "BBC" },
   "cnn.com": { bias: "Lean Left", confidence: "medium", outlet: "CNN" },
+  "gmanetwork.com": { bias: "Unknown/Mixed", confidence: "low", outlet: "GMA News" },
   "inquirer.net": { bias: "Center", confidence: "medium", outlet: "Philippine Daily Inquirer" },
   "rappler.com": { bias: "Center", confidence: "medium", outlet: "Rappler" },
   "techcrunch.com": { bias: "Center", confidence: "medium", outlet: "TechCrunch" },

@@ -39,7 +39,7 @@ FAMILY_RULES={
  "The Guardian Business":"The Guardian","The Guardian Technology":"The Guardian",
  "NPR News":"NPR","NPR World":"NPR","France 24":"France 24","RFI English":"RFI",
  "CBC World":"CBC","Sky News World":"Sky News","CNA Latest":"CNA","Philstar":"Philstar", "Philstar Business":"Philstar", "Interaksyon":"Philstar", "BusinessWorld":"BusinessWorld",
- "Rappler World":"Rappler", "Rappler Latest":"Rappler", "Rappler Business":"Rappler","Philippine Daily Inquirer":"Philippine Daily Inquirer",
+ "GMA News":"GMA News", "Rappler World":"Rappler", "Rappler Latest":"Rappler", "Rappler Business":"Rappler","Philippine Daily Inquirer":"Philippine Daily Inquirer",
  "CNBC Top News":"CNBC","CNBC World News":"CNBC","TechCrunch":"TechCrunch",
  "The Verge":"The Verge","Ars Technica":"Ars Technica","The Drive":"The Drive",
  "ScienceDaily":"ScienceDaily","CNN Top Stories":"CNN"
@@ -51,7 +51,7 @@ DOMAINS={
  "Washington Times":("washingtontimes.com",),"Breitbart":("breitbart.com",),"Daily Wire":("dailywire.com",),
  "The Guardian":("theguardian.com",),"NPR":("npr.org",),"France 24":("france24.com",),
  "RFI":("rfi.fr",),"CBC":("cbc.ca",),"Sky News":("news.sky.com",),"CNA":("channelnewsasia.com",),
- "Philstar":("philstar.com",),"BusinessWorld":("bworldonline.com",),"Rappler":("rappler.com",),"Philippine Daily Inquirer":("inquirer.net",),
+ "GMA News":("gmanetwork.com",),"Philstar":("philstar.com",),"BusinessWorld":("bworldonline.com",),"Rappler":("rappler.com",),"Philippine Daily Inquirer":("inquirer.net",),
  "CNBC":("cnbc.com",),"TechCrunch":("techcrunch.com",),"The Verge":("theverge.com",),
  "Ars Technica":("arstechnica.com",),"The Drive":("thedrive.com",),"ScienceDaily":("sciencedaily.com",),
  "CNN":("cnn.com",)
@@ -99,6 +99,9 @@ def read_pool(feed,live=False):
  for item in data.get("items",[]):
   family=FAMILY_RULES.get(item.get("source")); url=str(item.get("url") or ""); title=clean(item.get("title"),240); excerpt=clean(item.get("summary"),500); published=dt(item.get("pubDate"))
   if not family or not host_matches(url,family) or not title or not excerpt or not published or not -timedelta(minutes=15)<=ref-published<=timedelta(hours=48) or is_noise(title,url): continue
+  # GMA general news RSS also carries Filipino-language Balitambayan.
+  # The English editorial pool uses only its known English topstories section.
+  if family=="GMA News" and not urlsplit(url).path.startswith("/news/topstories/"): continue
   norm=canonical(url)
   if norm in seen: continue
   seen.add(norm); ident=hashlib.sha256(norm.encode()).hexdigest()[:12]
@@ -395,7 +398,7 @@ def main():
  if args.action=="catalog":
   print(json.dumps({"feed_sha256":sha,"fetched_at":ref.isoformat(),"candidates":len(records),"sources":catalog(records)},ensure_ascii=False));return
  if args.action=="regional":
-  regions={"Australia":{"ABC Australia","SBS","7NEWS","The Guardian"},"Philippines":{"Philstar","Rappler","BusinessWorld","Philippine Daily Inquirer","CNA"}}
+  regions={"Australia":{"ABC Australia","SBS","7NEWS","The Guardian"},"Philippines":{"GMA News","Philstar","Rappler","BusinessWorld","Philippine Daily Inquirer","CNA"}}
   regional={}
   for region,families in regions.items():
    regional[region]={}

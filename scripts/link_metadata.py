@@ -106,6 +106,7 @@ SOURCE_METADATA = {
     "rfi.fr": {"outlet":"RFI","bias":"Unknown/Mixed","confidence":"medium","quality":"Public international broadcaster"},
     "news.sky.com": {"outlet":"Sky News","bias":"Unknown/Mixed","confidence":"medium","quality":"News broadcaster"},
     "channelnewsasia.com": {"outlet":"CNA","bias":"Unknown/Mixed","confidence":"medium","quality":"International broadcaster"},
+    "gmanetwork.com": {"outlet":"GMA News","bias":"Unknown/Mixed","confidence":"low","quality":"Philippine news broadcaster"},
     "philstar.com": {"outlet":"Philstar","bias":"Unknown/Mixed","confidence":"medium","quality":"News publisher"},
     "arstechnica.com": {"outlet":"Ars Technica","bias":"Unknown/Mixed","confidence":"medium","quality":"Technology specialist"},
     "thedrive.com": {"outlet":"The Drive","bias":"Unknown/Mixed","confidence":"medium","quality":"Automotive specialist"},

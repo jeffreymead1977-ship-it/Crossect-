@@ -87,6 +87,27 @@ class Contract(unittest.TestCase):
    p["stories"][0]["articles"][j].update(eventEvidence="trade deficit in November",reportingOrigin=ed.independent_family(family))
   p["stories"][0].update(eventAnchors=["trade deficit","November"],headline="Philippines reports a wider November goods deficit",articles=p["stories"][0]["articles"][:2])
   with self.assertRaisesRegex(ValueError,"independent outlet families"):self.build(p)
+ def test_gma_feed_english_fresh_unique_and_host_bound(self):
+  base="https://www.gmanetwork.com/news/topstories/nation/12345/example/story/"
+  def row(url,age=1):return {"source":"GMA News","url":url,"title":"Philippine authorities announce investigation","summary":"Fresh news report on the investigation.","pubDate":(self.ref-timedelta(hours=age)).isoformat()}
+  rows=[row(base),row(base+"?utm_source=rss"),row(base.replace("gmanetwork.com","gmanetwork.com.fake.example")),row(base.replace("topstories/nation","balitambayan/balita")),row(base.replace("12345","12346"),50)]
+  with tempfile.TemporaryDirectory() as d:
+   feed=Path(d)/"feed.json";feed.write_text(json.dumps({"fetchedAt":self.ref.isoformat(),"items":rows}));_,_,records=ed.read_pool(feed)
+  self.assertEqual(len(records),1);record=next(iter(records.values()));self.assertEqual(record["family"],"GMA News");self.assertTrue(record["fresh24h"])
+  self.assertEqual(ed.independent_family("GMA News"),"GMA News");self.assertNotEqual(ed.independent_family("GMA News"),ed.independent_family("Philstar"))
+ def test_gma_philstar_same_event_with_attributed_claim(self):
+  p=copy.deepcopy(self.payload)
+  rows=[("GMA News","PNP probes perjury, obstruction of justice in Basti Roque's death","Police say the investigation examines possible perjury and obstruction of justice.","Joviland Rita"),
+        ("Philstar","Basti Roque death: PNP eyes perjury, obstruction raps","Police said possible perjury and obstruction of justice are under investigation.","Philstar staff")]
+  for j,(family,title,excerpt,author) in enumerate(rows):
+   ident=f"00{j}";self.records[ident].update(family=family,source=family,url="https://"+ed.DOMAINS[family][0]+f"/news/topstories/nation/{ident}",title=title,excerpt=excerpt,author=author)
+   p["stories"][0]["articles"][j].update(eventEvidence="possible perjury and obstruction of justice",reportingOrigin=ed.independent_family(family),eventConnection="Separate report of the police investigation; the allegation itself is not independently proven.",preview="The outlet reports that police are examining suspected offences.")
+  p["stories"][0].update(section=ed.SECTIONS[3],eventAnchors=["Basti Roque","perjury"],headline="Police investigate possible offences in Basti Roque case",summary="Police say they are investigating possible perjury and obstruction following the death of Basti Roque. The two outlets report the police account; the suspected offences have not been independently established.",articles=p["stories"][0]["articles"][:2])
+  digest,report=self.build(p);self.assertEqual(report["links"],44)
+  gma=next(l for sec in digest["sections"] for story in sec["stories"] for l in story["links"] if l["sourceFamily"]=="GMA News")
+  self.assertEqual(gma["outlet"],"GMA News");self.assertEqual(gma["alignment"],"Unknown/Mixed")
+  for entry in p["stories"][0]["articles"]:entry["reportingOrigin"]="Reuters"
+  with self.assertRaisesRegex(ValueError,"Duplicate or missing reporting origin"):self.build(p)
  def test_prior_same_day_requires_new_core_and_explanation(self):
   old,_=self.build()
   p=copy.deepcopy(self.payload);p["priorEditionGeneratedAt"]=old["generatedAt"]
