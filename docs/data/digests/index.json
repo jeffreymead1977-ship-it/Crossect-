@@ -2,29 +2,65 @@
   "digests": [
     {
       "id": "today-expanded.json",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "Daily Source Digest",
-      "generatedAt": "2026-12-31T12:39:46.548576+08:00",
+      "generatedAt": "2027-01-01T12:37:57.643053+08:00",
       "note": "Neutral editorial summaries; compare independently sourced coverage. Article ratings are estimates based on available reporting, not definitive judgments.",
-      "sectionCount": 4,
-      "storyCount": 15,
-      "sourceCount": 43,
+      "sectionCount": 5,
+      "storyCount": 17,
+      "sourceCount": 46,
       "sections": [
         {
           "name": "World / US / Geopolitics",
-          "storyCount": 8
+          "storyCount": 10
         },
         {
           "name": "Australia",
-          "storyCount": 4
+          "storyCount": 3
         },
         {
           "name": "Business / Finance",
+          "storyCount": 2
+        },
+        {
+          "name": "Asia Pacific",
           "storyCount": 1
         },
         {
           "name": "Technology / Science / Aviation",
+          "storyCount": 1
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-expanded.json",
+      "date": "2027-01-01",
+      "title": "Daily Source Digest",
+      "generatedAt": "2027-01-01T12:37:57.643053+08:00",
+      "note": "Neutral editorial summaries; compare independently sourced coverage. Article ratings are estimates based on available reporting, not definitive judgments.",
+      "sectionCount": 5,
+      "storyCount": 17,
+      "sourceCount": 46,
+      "sections": [
+        {
+          "name": "World / US / Geopolitics",
+          "storyCount": 10
+        },
+        {
+          "name": "Australia",
+          "storyCount": 3
+        },
+        {
+          "name": "Business / Finance",
           "storyCount": 2
+        },
+        {
+          "name": "Asia Pacific",
+          "storyCount": 1
+        },
+        {
+          "name": "Technology / Science / Aviation",
+          "storyCount": 1
         }
       ]
     },
@@ -279,39 +315,7 @@
           "storyCount": 5
         }
       ]
-    },
-    {
-      "id": "2026-12-23-expanded.json",
-      "date": "2026-12-23",
-      "title": "Daily Source Digest",
-      "generatedAt": "2026-12-23T12:30:45.527470",
-      "note": "Daily source-balanced news digest \u2014 morning update.",
-      "sectionCount": 5,
-      "storyCount": 26,
-      "sourceCount": 44,
-      "sections": [
-        {
-          "name": "World / Geopolitics",
-          "storyCount": 7
-        },
-        {
-          "name": "Australia",
-          "storyCount": 4
-        },
-        {
-          "name": "Technology",
-          "storyCount": 5
-        },
-        {
-          "name": "Asia Pacific",
-          "storyCount": 5
-        },
-        {
-          "name": "Business / Finance",
-          "storyCount": 5
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-31"
+  "lastUpdated": "2027-01-01"
 }
